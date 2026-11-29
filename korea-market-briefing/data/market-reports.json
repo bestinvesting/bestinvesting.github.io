@@ -1,5 +1,70 @@
 [
   {
+    "id": "kospi200-daily-2026-11-30",
+    "reportType": "daily",
+    "date": "2026-11-30",
+    "title": "KOSPI200 Daily Report — 2026년 11월 30일",
+    "summary": "미국 반도체 반등의 국내 전이와 외국인 매수 지속성 점검. 중국 PMI·증안펀드 발표·월말 종가 수급을 구분합니다.",
+    "asOf": "국내 11/27 완료장·16:36 수정 보도 수급 / 미국 현지 11/27 단축장 마감·금리 공식치 / 11/30 05:57~05:58 KST 관측",
+    "publishedAt": "2026-11-29T20:58:56Z",
+    "originalCreatedAt": "2026-11-29T20:58:56Z",
+    "notice": "한국 정상 거래일. 미국 최근 완료장은 현지 11/27이며 주말 새 종가 없음. 미확인 VKOSPI·OI·스큐·RV 괴리 미산출. 선물 수급 원문 재조회 실패로 신규 판정 보류. 07:30 시황과 별도.",
+    "sources": [
+      {
+        "title": "cal",
+        "url": "https://traderda.com/market/market-holidays",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "krx",
+        "url": "https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "kr",
+        "url": "https://www.yna.co.kr/view/AKR20261127133100008",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "cash",
+        "url": "https://www.mt.co.kr/stock/2026/11/27/2026112716085591513",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "us",
+        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "fx",
+        "url": "https://www.yna.co.kr/view/AKR20261127127600002",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "rates",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "nbs",
+        "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "ism",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      },
+      {
+        "title": "prev",
+        "url": "https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-11-29.json",
+        "asOf": "11/30 장전 열람; 본문 기준일·시각·단위 참조"
+      }
+    ],
+    "body": "# KOSPI200 Daily Report — 2026년 11월 30일\n\n오늘은 **정상 거래일, 현물 정규장 09:00~15:30**입니다. 거래일 캘린더와 KRX 거래시간 공지를 확인했으며 수능 시간 변경은 11/19에 한정됩니다. [거래일](https://traderda.com/market/market-holidays) · [KRX 공지](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm)\n\n**관측 11/30 05:57~05:58 KST.** 국내 최근 완료장은 11/27, 미국도 현지 11/27 단축장 마감입니다. 미국 현지 일요일에는 새 정규장 종가가 없으며 아래 값을 ‘간밤 새 종가’로 재표기하지 않습니다.\n\n## P1 · 핵심 3개 — 사실 → 해석 → 검증\n\n1. **국내 반등의 연속성 점검.** 11/27 KOSPI200 **758.51p(+4.32%)**. 같은 날 머니투데이 **16:36 수정 보도**의 KOSPI 현물은 외국인 **+11,300억원**, 기관 **+2,372억원**, 개인 **-17,735억원**입니다. → 매수 복귀는 확인됐지만 지속 여부는 미정입니다. 오늘 현물 매수 연속성과 선물·프로그램 동조를 확인합니다. 집계시각·시장 범위가 다른 과거 수급과 단순 합산하지 않습니다. [지수](https://www.yna.co.kr/view/AKR20261127133100008) · [현물 보도](https://www.mt.co.kr/stock/2026/11/27/2026112716085591513)\n\n2. **국내 마감 뒤 미국 반도체가 추가 반등.** 현지 11/27 S&P500 **+1.60%**, Nasdaq **+2.31%**, SOX **+4.7%**로 마감했습니다. → 오늘 상승 갭의 우호 조건일 수 있으나 단축장 신호를 장중 추세 유지로 확장하지 않습니다. 이 결과를 한국 금요일 상승 원인으로 소급하지 않습니다. [Reuters 마감](https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/)\n\n3. **원화 강세와 미국 금리 반등이 엇갈림.** 11/27 서울 **15:30 원·달러 1,337.9원(-4.8원)**. 미국 공식 같은 날 **2년 4.69%·10년 4.94%**, 11/25 대비 **+8bp·+9bp**입니다. → 환율 하나로 위험선호를 판정하지 않습니다. 오늘 월말 달러 매도 흐름이 유지되는지, 국내 금리·외국인 수급이 동조하는지 확인합니다. 전일 환율은 오늘 NDF가 아닙니다. [환율](https://www.yna.co.kr/view/AKR20261127127600002) · [미 재무부](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026)\n\n## P2 · 반도체·자료 한계\n\n미국 반도체 회복이 삼성전자·SK하이닉스의 시가 이후 동반 강세와 업종 확산으로 이어지는지가 핵심입니다. 최신 공식 VKOSPI·OI·스큐·기간구조·RV 괴리, 옵션 델타·프로그램 확정치는 미확인입니다. 직전 보고서의 참고치를 오늘 확정치로 복사하지 않습니다. 선물 수급 원문의 재조회도 실패해 신규 방향 판정은 보류합니다. 업종·종합 점수는 N/A입니다.\n\n## P3 · 직전 가설: 유지·조건 추가\n\n- **One-line Thesis:** [직전 Weekly](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-11-29.json)의 ‘갭과 장중 방향 분리’를 유지하며 국내 매수 지속성을 검증합니다.\n- **Variant View:** 미국 반등보다 국내 현물·선물 동조가 추세 확인에 중요합니다.\n- **Blind Spot:** 장전 야간선물·NDF와 옵션 헤지 방향은 미확인입니다.\n- **Thesis Invalidation:** 상승 갭을 반납하며 반도체·외국인 현물이 약해지면 반등 연장 가설을 보류합니다.\n\n## P4 · 시나리오 — 검증된 확률 아님\n\nMY ORIGINAL VIEW v1: 수급 동조 개선이면 반등 연장, 신호 충돌이면 혼조, 갭 반납·매도 확대면 하방 재시험.\nFALSIFY: 정책 기대가 실매수로 연결되지 않거나 미국 반등이 국내에 전이되지 않으면 실패할 수 있습니다.\nCROWD VIEW: 미수집. MY REVISED VIEW v2: 원칙 유지, 중국 발표 이후 레짐 전환 가능성 추가.\n\n## P5 · 오늘 장중 확인 조건\n\n판단은 **Neutral·조건 확인 전**이며 아래 시간구간은 연구용 설계입니다.\n\n- **갭·장초 추세/반전:** 첫 15분 시가·VWAP 유지와 반도체 동조, 외국인 현물·선물 방향을 함께 확인합니다. 갭 크기만으로 추종하지 않습니다.\n- **오전·오후·변동성 돌파:** 중국 PMI 발표 전후를 분리하고, 첫 범위 돌파에 거래·수급이 동반되는지 확인합니다. 오후에는 독립 재평가하며 고정 돌파폭을 새로 만들지 않습니다.\n- **종가 수급·옵션 헤지:** 14:30 이후 비차익·선물·환율 동조를 재점검합니다. 월말 바스켓을 방향 베팅으로, OI를 딜러 감마·행사가 지지선으로 단정하지 않습니다.\n\n계좌·비용·검증 성과가 없어 주문·수량·목표가·승률은 제시하지 않습니다.\n\n## 이벤트 3개 — 한국시간\n\n- **오늘 10:30 중국 공식 PMI 예정:** 현지 09:30, 결과 미발표. [NBS 일정](https://www.stats.gov.cn/sj/fbrc/bnxxfb/)\n- **오늘 시장안정 긴급회의 예정 보도:** 증안펀드 규모·가동시점·실제 집행은 확인 전입니다. 공식 발표와 기대를 분리합니다. [11/27 보도](https://www.mt.co.kr/stock/2026/11/27/2026112716085591513)\n- **12/2 00:00 미국 ISM 제조업 예정:** 현지 12/1 10:00 EST. [ISM 일정](https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar)\n\n기존 07:30 한국 일일 시황과 별도인 전략 리포트입니다. 의사결정 보조·연구용이며 후행 결과를 장전 정보로 소급하지 않습니다.\n",
+    "originalBody": "# KOSPI200 Daily Report — 2026년 11월 30일\n\n오늘은 **정상 거래일, 현물 정규장 09:00~15:30**입니다. 거래일 캘린더와 KRX 거래시간 공지를 확인했으며 수능 시간 변경은 11/19에 한정됩니다. [거래일](https://traderda.com/market/market-holidays) · [KRX 공지](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm)\n\n**관측 11/30 05:57~05:58 KST.** 국내 최근 완료장은 11/27, 미국도 현지 11/27 단축장 마감입니다. 미국 현지 일요일에는 새 정규장 종가가 없으며 아래 값을 ‘간밤 새 종가’로 재표기하지 않습니다.\n\n## P1 · 핵심 3개 — 사실 → 해석 → 검증\n\n1. **국내 반등의 연속성 점검.** 11/27 KOSPI200 **758.51p(+4.32%)**. 같은 날 머니투데이 **16:36 수정 보도**의 KOSPI 현물은 외국인 **+11,300억원**, 기관 **+2,372억원**, 개인 **-17,735억원**입니다. → 매수 복귀는 확인됐지만 지속 여부는 미정입니다. 오늘 현물 매수 연속성과 선물·프로그램 동조를 확인합니다. 집계시각·시장 범위가 다른 과거 수급과 단순 합산하지 않습니다. [지수](https://www.yna.co.kr/view/AKR20261127133100008) · [현물 보도](https://www.mt.co.kr/stock/2026/11/27/2026112716085591513)\n\n2. **국내 마감 뒤 미국 반도체가 추가 반등.** 현지 11/27 S&P500 **+1.60%**, Nasdaq **+2.31%**, SOX **+4.7%**로 마감했습니다. → 오늘 상승 갭의 우호 조건일 수 있으나 단축장 신호를 장중 추세 유지로 확장하지 않습니다. 이 결과를 한국 금요일 상승 원인으로 소급하지 않습니다. [Reuters 마감](https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/)\n\n3. **원화 강세와 미국 금리 반등이 엇갈림.** 11/27 서울 **15:30 원·달러 1,337.9원(-4.8원)**. 미국 공식 같은 날 **2년 4.69%·10년 4.94%**, 11/25 대비 **+8bp·+9bp**입니다. → 환율 하나로 위험선호를 판정하지 않습니다. 오늘 월말 달러 매도 흐름이 유지되는지, 국내 금리·외국인 수급이 동조하는지 확인합니다. 전일 환율은 오늘 NDF가 아닙니다. [환율](https://www.yna.co.kr/view/AKR20261127127600002) · [미 재무부](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026)\n\n## P2 · 반도체·자료 한계\n\n미국 반도체 회복이 삼성전자·SK하이닉스의 시가 이후 동반 강세와 업종 확산으로 이어지는지가 핵심입니다. 최신 공식 VKOSPI·OI·스큐·기간구조·RV 괴리, 옵션 델타·프로그램 확정치는 미확인입니다. 직전 보고서의 참고치를 오늘 확정치로 복사하지 않습니다. 선물 수급 원문의 재조회도 실패해 신규 방향 판정은 보류합니다. 업종·종합 점수는 N/A입니다.\n\n## P3 · 직전 가설: 유지·조건 추가\n\n- **One-line Thesis:** [직전 Weekly](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-11-29.json)의 ‘갭과 장중 방향 분리’를 유지하며 국내 매수 지속성을 검증합니다.\n- **Variant View:** 미국 반등보다 국내 현물·선물 동조가 추세 확인에 중요합니다.\n- **Blind Spot:** 장전 야간선물·NDF와 옵션 헤지 방향은 미확인입니다.\n- **Thesis Invalidation:** 상승 갭을 반납하며 반도체·외국인 현물이 약해지면 반등 연장 가설을 보류합니다.\n\n## P4 · 시나리오 — 검증된 확률 아님\n\nMY ORIGINAL VIEW v1: 수급 동조 개선이면 반등 연장, 신호 충돌이면 혼조, 갭 반납·매도 확대면 하방 재시험.\nFALSIFY: 정책 기대가 실매수로 연결되지 않거나 미국 반등이 국내에 전이되지 않으면 실패할 수 있습니다.\nCROWD VIEW: 미수집. MY REVISED VIEW v2: 원칙 유지, 중국 발표 이후 레짐 전환 가능성 추가.\n\n## P5 · 오늘 장중 확인 조건\n\n판단은 **Neutral·조건 확인 전**이며 아래 시간구간은 연구용 설계입니다.\n\n- **갭·장초 추세/반전:** 첫 15분 시가·VWAP 유지와 반도체 동조, 외국인 현물·선물 방향을 함께 확인합니다. 갭 크기만으로 추종하지 않습니다.\n- **오전·오후·변동성 돌파:** 중국 PMI 발표 전후를 분리하고, 첫 범위 돌파에 거래·수급이 동반되는지 확인합니다. 오후에는 독립 재평가하며 고정 돌파폭을 새로 만들지 않습니다.\n- **종가 수급·옵션 헤지:** 14:30 이후 비차익·선물·환율 동조를 재점검합니다. 월말 바스켓을 방향 베팅으로, OI를 딜러 감마·행사가 지지선으로 단정하지 않습니다.\n\n계좌·비용·검증 성과가 없어 주문·수량·목표가·승률은 제시하지 않습니다.\n\n## 이벤트 3개 — 한국시간\n\n- **오늘 10:30 중국 공식 PMI 예정:** 현지 09:30, 결과 미발표. [NBS 일정](https://www.stats.gov.cn/sj/fbrc/bnxxfb/)\n- **오늘 시장안정 긴급회의 예정 보도:** 증안펀드 규모·가동시점·실제 집행은 확인 전입니다. 공식 발표와 기대를 분리합니다. [11/27 보도](https://www.mt.co.kr/stock/2026/11/27/2026112716085591513)\n- **12/2 00:00 미국 ISM 제조업 예정:** 현지 12/1 10:00 EST. [ISM 일정](https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar)\n\n기존 07:30 한국 일일 시황과 별도인 전략 리포트입니다. 의사결정 보조·연구용이며 후행 결과를 장전 정보로 소급하지 않습니다.\n"
+  },
+  {
     "id": "kospi200-weekly-2026-11-29",
     "reportType": "weekly",
     "date": "2026-11-29",
