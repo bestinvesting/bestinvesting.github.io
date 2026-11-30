@@ -7688,5 +7688,480 @@
       "상승·하락 5개씩은 11/27 대표주 사례입니다. 표기 수익률은 개별 종목 기준입니다. https://quant500.com/sp500-gainers-losers"
     ],
     "updatedAt": "2026-11-29T22:28:27.539Z"
+  },
+  {
+    "date": "2026-12-01",
+    "session": "미국장 2026-11-30 정규장 종가(16:00 ET) · 작성 2026-12-01 07:35 KST",
+    "summary": "사실: 11/30 미국 정규장에서 S&P 500 +0.65%, 나스닥 +1.45%, 다우 +0.10%, SOX +2.74%로 마감했습니다. 11월 전체로는 S&P 500 −3.1%, 나스닥 −3.8%였습니다. 당일 S&P 500의 11개 업종 중 6개가 하락했습니다. VIX는 21.96(−7.77%), 미 재무부 10년물은 4.93%(−1bp)입니다. COMEX 금 최근월물인 12월물 11/30 결제가는 작성 시점 확인 불가입니다. 해석: 대형 기술주와 반도체가 지수 반등을 이끌었지만 상승 범위는 좁았습니다. 미국 제조업 PMI와 고용 발표 뒤 국채 단기금리와 업종 확산을 확인할 필요가 있습니다.",
+    "archiveHighlights": [
+      "AI·반도체 강세 · 나스닥 +1.45% · SOX +2.74%",
+      "11월 누적 약세 · S&P 500 −3.1% · 나스닥 −3.8%",
+      "사이버먼데이 지출 전망 상향 · 152억~157억 달러"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,344.73",
+        "change": "+0.65%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,479.21",
+        "change": "+1.45%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,823.73",
+        "change": "+0.10%"
+      },
+      {
+        "name": "VIX",
+        "value": "21.96",
+        "change": "−7.77% · (11/30)"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "4.93%",
+        "change": "−1bp · (11/30)"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,438.71",
+        "change": "+2.74% · (11/30)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월)",
+        "value": "—",
+        "change": "결제가 확인 불가 · (11/30)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "AI·반도체 반등에도 11개 업종 중 6개 하락",
+        "highlight": {
+          "title": "미국 정규장 마감",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+0.65%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+1.45%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+0.10%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "+2.74%",
+              "status": "neutral"
+            }
+          ],
+          "note": "미국 11/30 정규장 · AP·Reuters 및 YCharts 집계."
+        },
+        "summary": "AP 마감치는 S&P 500 7,344.73, 나스닥 24,479.21, 다우 50,823.73입니다. 반도체지수 SOX는 9,438.71로 전 거래일보다 252.00포인트 올랐습니다.",
+        "changed": "11/27 급반등에 이어 S&P 500이 2거래일 연속 상승했습니다. 11월 전체로 S&P 500은 −3.1%, 나스닥은 −3.8%였습니다.",
+        "impact": "해석: 기술주 강세는 국내 반도체 심리에 우호적입니다. 다만 상승 참여 업종이 늘어나는지 확인해야 합니다.",
+        "analysis": "Reuters에 따르면 11개 S&P 500 업종 중 6개가 하락했고 필수소비재는 −1.58%, 부동산은 −0.97%였습니다.",
+        "follow": "12/1 정규장에서 상승 업종 수와 반도체 강세 지속 여부를 확인합니다.",
+        "source": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+        "sourceName": "Reuters · 11/30 마감 및 업종 집계"
+      },
+      {
+        "category": "거시·금리",
+        "title": "10년물 −1bp, 2년물 +5bp",
+        "highlight": {
+          "title": "국채와 변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미 10년물",
+              "value": "4.93%",
+              "status": "neutral"
+            },
+            {
+              "label": "미 2년물",
+              "value": "4.74%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "21.96",
+              "status": "neutral"
+            }
+          ],
+          "note": "11/30 미 재무부 공식 CMT 및 Yahoo Finance VIX 종가 집계."
+        },
+        "summary": "11/30 미 재무부 공식 국채금리는 10년물 4.93%, 2년물 4.74%입니다. VIX는 21.96으로 11/27의 23.81 대비 −7.77%였습니다.",
+        "changed": "10년물은 −1bp, 2년물은 +5bp로 서로 다른 방향으로 움직였습니다. 2년·10년 금리차는 25bp에서 19bp로 좁아졌습니다.",
+        "impact": "해석: 주식 변동성은 완화됐지만 단기금리가 올라 정책금리 기대는 별도로 점검할 필요가 있습니다.",
+        "analysis": "VIX는 11/30 16:15 ET 종료 시점의 Yahoo Finance 집계를 사용했습니다. 작성 시점 Cboe 일별 CSV의 최신 행은 11/27입니다.",
+        "follow": "12/4 고용 발표 뒤 2년·10년물 금리와 VIX에 변화가 생기는지 확인합니다.",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve",
+        "sourceName": "미 재무부 · 11/30 일별 국채 수익률"
+      },
+      {
+        "category": "거시·연준",
+        "title": "댈러스 제조업 생산 둔화, 신규주문 음전환",
+        "highlight": {
+          "title": "댈러스 연은 11월 조사",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "생산",
+              "value": "+4.4",
+              "status": "neutral"
+            },
+            {
+              "label": "신규주문",
+              "value": "−1.0",
+              "status": "neutral"
+            },
+            {
+              "label": "원재료 가격",
+              "value": "+41.7",
+              "status": "neutral"
+            }
+          ],
+          "note": "11/30 댈러스 연은 공식 지역 조사 · 확산지수."
+        },
+        "summary": "댈러스 연은 11월 조사에서 생산지수는 15.8에서 4.4로 하락했고 신규주문은 9.3에서 −1.0으로 돌아섰습니다.",
+        "changed": "원재료 가격지수는 55.3에서 41.7로 낮아졌으며 고용지수는 11.6으로 같았습니다.",
+        "impact": "해석: 텍사스 제조업 생산이 늘었다는 응답 우위는 유지됐으나 신규주문 약화가 이어지는지 확인할 필요가 있습니다.",
+        "analysis": "지역 제조업 설문입니다. 전국 ISM 제조업 PMI 결과는 12/2 00:00 KST에 공개될 예정입니다.",
+        "follow": "ISM 신규주문·가격과 12/4 고용을 확인합니다.",
+        "source": "https://www.dallasfed.org/research/surveys/tmos/2026/2611/2611summ",
+        "sourceName": "댈러스 연은 · 11/30 제조업 설문 원문"
+      },
+      {
+        "category": "거시·연준",
+        "title": "ISM과 고용 발표로 12월 FOMC 앞 경기 점검",
+        "highlight": {
+          "title": "미국 주요 발표 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "제조업 PMI",
+              "value": "12/2 예정",
+              "status": "pending"
+            },
+            {
+              "label": "서비스 PMI",
+              "value": "12/4 예정",
+              "status": "pending"
+            },
+            {
+              "label": "고용보고서",
+              "value": "12/4 예정",
+              "status": "pending"
+            },
+            {
+              "label": "FOMC 결과",
+              "value": "12/10 예정",
+              "status": "pending"
+            }
+          ],
+          "note": "모두 KST · ISM·BLS·연준 공식 일정 · 발표 수치와 결정 미정."
+        },
+        "summary": "11월 ISM 제조업·서비스 PMI는 각각 12/2 00:00·12/4 00:00 KST, 11월 고용은 12/4 22:30 KST 발표 예정입니다. 연준 정책결정은 12/10 04:00 KST 예정입니다.",
+        "changed": "댈러스 연은 지역 조사에 이어 전국 ISM과 고용 보고서가 예정돼 있습니다. 연준 결정은 미정입니다.",
+        "impact": "해석: 고용과 임금이 강할 경우 인상 기대가 강화될 수 있으며, 금리와 기술주의 동반 반응을 확인할 필요가 있습니다.",
+        "analysis": "PMI의 신규주문·가격, 고용의 임금·실업률을 함께 보면 경기와 물가 신호를 나눠 해석할 수 있습니다.",
+        "follow": "현지 12/8~9 FOMC와 12/10 04:30 KST 기자회견을 확인합니다.",
+        "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "sourceName": "연준 · 12월 FOMC 공식 일정"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "미 고성능 AI 칩 원격접근 규제 이행 주목",
+        "highlight": {
+          "title": "AI 칩 원격접근 규제",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "BIS 규칙 공개",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "엔비디아 이행 방침",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "업체별 적용 확인",
+              "value": "현재",
+              "status": "current"
+            }
+          ],
+          "note": "BIS 11/16 잠정 최종 규칙 · 11/30 AP의 엔비디아 이행 보도."
+        },
+        "summary": "미 상무부 BIS는 제3국 데이터센터를 통한 고성능 AI 칩·서버 원격접근을 다루는 잠정 최종 규칙을 공개했습니다. AP는 11/30 엔비디아가 규칙 이행 방침을 밝혔다고 보도했습니다.",
+        "changed": "11월 중순 발표된 규칙에 대한 기업 이행 방침이 11/30 보도됐습니다.",
+        "impact": "해석: 해외 클라우드 사업자의 수요나 배치 일정이 영향을 받을 수 있어 국내 메모리 공급망의 고객별 노출을 점검할 변수입니다.",
+        "analysis": "업체별 매출 영향이나 주문 취소 규모는 확인 불가입니다.",
+        "follow": "BIS 추가 지침과 기업별 판매·고객 심사 기준을 확인합니다.",
+        "source": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+        "sourceName": "미 상무부 BIS · AI 칩 원격접근 규칙"
+      },
+      {
+        "category": "거시·소비",
+        "title": "사이버먼데이 온라인 지출 전망 상향",
+        "highlight": {
+          "title": "Adobe Analytics 전망",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "기존",
+              "value": "151억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "수정",
+              "value": "152억~157억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "예상 전년비",
+              "value": "+7~10%",
+              "status": "neutral"
+            }
+          ],
+          "note": "11/30 Reuters가 인용한 Adobe 전망 · 최종 실적 미확정."
+        },
+        "summary": "Adobe는 11/30 미국 사이버먼데이 온라인 지출을 152억~157억 달러, 전년보다 7~10% 증가할 것으로 전망했습니다.",
+        "changed": "직전 브리핑의 초기 전망 151억 달러(+6.2%)보다 높아졌습니다.",
+        "impact": "해석: 전자제품과 게임의 할인 구매가 늘더라도 판매량과 소매 이익은 실제 집계로 봐야 합니다.",
+        "analysis": "작성 시점 미국 동부는 11/30 저녁으로 일일 최종 지출액은 확인 불가입니다.",
+        "follow": "Adobe 최종 집계와 주요 판매 품목을 따로 확인합니다.",
+        "source": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
+        "sourceName": "Reuters · 11/30 Adobe 수정 전망"
+      },
+      {
+        "category": "기업·임상",
+        "title": "Summit Therapeutics: 폐암 3상 주요 결과 발표",
+        "highlight": {
+          "title": "HARMONi-3 중간 공개",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "무진행생존 중앙값",
+              "value": "+4.0개월",
+              "status": "neutral"
+            },
+            {
+              "label": "위험비",
+              "value": "0.70",
+              "status": "neutral"
+            },
+            {
+              "label": "전체생존 최종치",
+              "value": "미확정",
+              "status": "neutral"
+            }
+          ],
+          "note": "11/30 Summit SEC 8-K 및 회사 발표 · 편평 비소세포폐암 코호트."
+        },
+        "summary": "Summit은 1차 치료 편평 비소세포폐암 환자 대상 3상에서 이보네시맙 병용군의 무진행생존 중앙값이 대조군보다 4.0개월 길었다고 공시했습니다.",
+        "changed": "11/30 공개된 주요 결과입니다. 전체생존은 중간 분석 단계입니다.",
+        "impact": "해석: 국내 항암 신약사의 병용 치료 경쟁 환경을 점검할 자료입니다. 국내 기업 실적 연결은 확인 불가입니다.",
+        "analysis": "회사 발표상 주요 평가변수 위험비는 0.70입니다. 최종 전체생존과 규제기관 결과를 확인해야 합니다.",
+        "follow": "세부 임상자료와 규제기관 협의 후속 발표를 확인합니다.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/smmt-20261130.htm",
+        "sourceName": "SEC · Summit Therapeutics 11/30 공시"
+      },
+      {
+        "category": "기업·실적",
+        "title": "Salesforce: 12월 3일 실적 발표 예정",
+        "highlight": {
+          "title": "Salesforce FY27 3분기",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "실적 공개",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "콘퍼런스콜",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "11/10 회사 IR 공지 · 12/3 KST · 실적 수치 미공개."
+        },
+        "summary": "Salesforce는 미국 현지 12/2 장 마감 후 FY27 3분기 실적을 공개합니다. 콘퍼런스콜은 12/3 07:00 KST 예정입니다.",
+        "changed": "11/29 KST 기준 공개 일정 확인. 실적과 가이던스 수치는 미정입니다.",
+        "impact": "해석: 기업의 AI 소프트웨어 지출과 실제 매출 전환을 확인하는 계기입니다.",
+        "analysis": "공개 후 AI 제품 매출, 계약 잔액과 다음 분기 가이던스를 점검합니다.",
+        "follow": "실적 발표와 콘퍼런스콜 원문을 확인합니다.",
+        "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+        "sourceName": "Salesforce IR · 11/10 실적 발표 일정"
+      },
+      {
+        "category": "국내정책",
+        "title": "증안펀드 출자 요청과 규모 확대 논의",
+        "highlight": {
+          "title": "금융위 시장안정 조치",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "11/29 출자 요청 의결",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "11/30 납입 개시 공지",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "확대 세부안",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "한국 11/30 금융위 공식 발표 · 증액 규모 및 집행 확인 필요."
+        },
+        "summary": "금융위에 따르면 증안펀드 투자관리위원회는 11/29 출자 요청을 의결했고 출자기관은 11/30부터 납입을 개시할 예정이라고 밝혔습니다.",
+        "changed": "금융권은 2020년 조성된 10.76조원 규모 펀드의 확대 방향에 합의했습니다. 증액 규모와 구체적 집행 시점은 확인 불가입니다.",
+        "impact": "해석: 국내 변동성 대응 준비가 구체화됐습니다. 시장 영향은 실제 납입과 매입 집행을 확인한 뒤 판단할 수 있습니다.",
+        "analysis": "출자 요청, 납입, 시장 매입은 별개의 절차입니다.",
+        "follow": "금융위 후속 공지와 실제 매입 공시를 확인합니다.",
+        "source": "https://www.fsc.go.kr/no010101/88266",
+        "sourceName": "금융위원회 · 11/30 긴급 점검회의"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 11/30 결제가 확인 대기",
+        "highlight": {
+          "title": "COMEX 금 12월물",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "11/27 결제",
+              "value": "$3,639.60",
+              "status": "neutral"
+            },
+            {
+              "label": "11/30 결제",
+              "value": "확인 불가",
+              "status": "neutral"
+            }
+          ],
+          "note": "CME · 2026년 12월물(GCZ26) · USD/트로이온스 · 작성 시점."
+        },
+        "summary": "11/30 COMEX 최근월물인 12월물(GCZ26) 공식 결제값을 작성 시점 확인하지 못했습니다. 같은 계약의 가장 최근 확인 결제는 11/27 3,639.60 USD/트로이온스입니다.",
+        "changed": "11/30 12월물 결제 전일비는 확인 불가입니다.",
+        "impact": "해석: 인도 통지 시작일 전후 거래 비중이 다른 계약으로 이동할 수 있어 월물별 결제가를 확인할 필요가 있습니다.",
+        "analysis": "CME 달력상 12월물 최초 인도 통지일은 11/30, 마지막 거래일은 12/29입니다.",
+        "follow": "11/30 12월물 최종 결제 공표 후 동일 월물 기준으로 비교합니다.",
+        "source": "https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/437/FUT?tradeDate=11%2F30%2F2026&pageSize=500",
+        "sourceName": "CME · 11/30 계약월별 결제 조회"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "데이터센터 전력",
+        "stocks": "BE +18.03%",
+        "reason": "11/30 정규장 대표주 수익률. Barron’s는 UBS의 긍정적 평가를 보도했습니다. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "데이터 저장장치",
+        "stocks": "STX +10.58% · WDC +10.11%",
+        "reason": "11/30 정규장 대표주 수익률. 상승 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "사이버보안",
+        "stocks": "PANW +10.14% · CRWD +8.31%",
+        "reason": "11/30 정규장 대표주 수익률. 상승 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "광통신 부품",
+        "stocks": "COHR +8.42%",
+        "reason": "11/30 정규장 대표주 수익률. 상승 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "빅테크·AI 플랫폼",
+        "stocks": "GOOGL +7.35%",
+        "reason": "11/30 정규장 대표주 수익률. Reuters는 AI 관련주 동반 강세를 전했습니다. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "기능성 의류",
+        "stocks": "LULU −6.43%",
+        "reason": "11/30 정규장 대표주 수익률. 하락 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "카지노·리조트",
+        "stocks": "LVS −5.78%",
+        "reason": "11/30 정규장 대표주 수익률. 하락 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "기업 IT 유통",
+        "stocks": "CDW −5.04%",
+        "reason": "11/30 정규장 대표주 수익률. 하락 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "모바일 반도체",
+        "stocks": "QCOM −4.76%",
+        "reason": "11/30 정규장 대표주 수익률. 하락 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      },
+      {
+        "theme": "결제 인프라",
+        "stocks": "FISV −4.72%",
+        "reason": "11/30 정규장 대표주 수익률. 하락 사실 확인, 당일 고유 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·반도체",
+        "stocks": "삼성전자(005930) · SK하이닉스(000660)",
+        "reason": "해석: SOX 상승과 스토리지·메모리 강세는 국내 심리에 우호적입니다. 외국인 수급과 대중 수출 규정 영향을 확인합니다."
+      },
+      {
+        "theme": "데이터센터 전력",
+        "stocks": "LS ELECTRIC(010120) · HD현대일렉트릭(267260)",
+        "reason": "해석: 미국 데이터센터 전력 수요는 국내 전력기기 주문의 참고 변수입니다. 연료전지와 전력기기는 사업 구조가 달라 수주를 따로 봐야 합니다."
+      },
+      {
+        "theme": "광통신",
+        "stocks": "오이솔루션(138080) · 대한광통신(010170)",
+        "reason": "해석: 미국 광부품 강세가 업종 심리에 영향을 줄 수 있습니다. 북미 데이터센터향 매출·수주를 확인합니다."
+      },
+      {
+        "theme": "증권·금융",
+        "stocks": "미래에셋증권(006800) · KB금융(105560)",
+        "reason": "해석: 증안펀드 확대 합의 이후 출자 세부안과 국내 거래대금, 변동성 변화가 확인 항목입니다."
+      },
+      {
+        "theme": "북미 온라인 소비재",
+        "stocks": "아모레퍼시픽(090430) · LG생활건강(051900)",
+        "reason": "해석: 사이버먼데이 실제 판매는 북미 채널에 대한 참고 자료입니다. 국내 기업의 개별 매출과 할인 강도를 따로 확인합니다."
+      }
+    ],
+    "watch": [
+      "12/1 23:30~12/2 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/2 00:00 KST ISM 제조업 PMI · 12/4 00:00 KST ISM 서비스 PMI. https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+      "12/3 07:00 KST Salesforce FY27 3분기 실적 콘퍼런스콜. https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+      "12/4 22:30 KST 미국 11월 고용보고서. https://www.bls.gov/schedule/news_release/empSit.htm",
+      "12/10 04:00 KST FOMC 결과, 04:30 기자회견. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "11/30 VIX 종가 21.96 실제 거래일 자료와 Cboe 공식 파일. https://finance.yahoo.com/quote/%5EVIX/history/ https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "미국 11/30 지수 종가 AP, SOX 집계 YCharts. https://apnews.com/article/01d37d1c7da807972b4c6e288369340b https://ycharts.com/indices/%5ESOX/level",
+      "11/30 사이버먼데이 최종 실제 지출 확인. https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
+      "COMEX 12월물 계약 달력과 11/27 비교 결제. https://www.cmegroup.com/markets/metals/precious/gold/calendar https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/437/FUT?tradeDate=11%2F27%2F2026&pageSize=500",
+      "엔비디아 원격접근 규칙 이행 방침 관련 11/30 AP 보도. https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9",
+      "Bloom Energy 등 종목 재료 보도. https://www.barrons.com/articles/stock-movers-25c333ef",
+      "상승·하락 각각 5개는 대표주의 11/30 종가 수익률 사례입니다. https://techcortex.net/biggest-stock-movers-today-november-30-2026"
+    ],
+    "updatedAt": "2026-11-30T22:35:42.444Z"
   }
 ]
