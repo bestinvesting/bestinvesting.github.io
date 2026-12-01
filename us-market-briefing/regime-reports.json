@@ -468,5 +468,54 @@
     ],
     "createdAt": "2026-11-30T20:55:46.906Z",
     "updatedAt": "2026-11-30T20:55:46.906Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261202-0536-kst-us-yield-five-korea-futures-reversal",
+    "date": "2026-12-02",
+    "title": "워시 이후 시장 추적 — 2026년 12월 2일 미국 10년물 5% 재돌파·한국 외국인 선물 매수 전환",
+    "summary": "미국 금리 급등과 50bp 인상 꼬리위험이 반등의 할인율 부담을 높이는 반면 한국은 외국인 현선물 동반 매수 및 기록적 반도체 수출이 확인됐다. 고변동성·단기 반등 유지, 금리 민감도와 양방향 위험 확대.",
+    "asOf": "2026-12-02 05:36 KST 점검 기준. 한국 12/1 정규장 종가·언론 집계 수급·15:30 환율, 미국 12/1 정규장 장중 지수 및 국채 시장 호가. 미국 확정 종가·공식 CMT 미확인.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 2일\n\n**판정: 고변동성·단기 반등 유지, 미국 할인율 위험 재확대와 한국 수급 개선의 병존.** 직전 12월 1일 보고서에서 지적한 외국인 현선물 괴리가 완화된 반면 미국 10년물 금리가 5% 위로 올라섰다. 이는 단순 일일 등락보다 의미 있는 변화다. 중기 추세 전환은 보류한다.\n\n관측 기준: 2026-12-02 05:36 KST. 한국 12/1 정규장 종가, 서울 외환시장 15:30 및 언론 집계 수급. 미국 12/1 정규장 마감 전 Reuters 장중 지수·시장 금리이며 확정 종가가 아니다.\n\n## 1. 직전 저장 보고서 대비\n\n| 지표 | 11/30 직전 관측 | 12/1 신규 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.743% | 4.833% |\n| 미국 10년물 | 4.938% | 5.036% |\n| Fed 12월 경로 | 25bp 인상 거의 전부 반영 | 인상 사실상 전부 반영, 50bp 인상 확률 5.4% |\n| S&P 500 | 7,350.50 (+0.73%, 장중) | 7,400.21 (+0.76%, 장중) |\n| Nasdaq | 24,451.08 (+1.33%, 장중) | 24,747.79 (+1.10%, 장중) |\n| Dow | 50,916.93 (+0.28%, 장중) | 51,003.39 (+0.35%, 장중) |\n| SOX | +3.6% (장중) | +4.3% (장중) |\n| KOSPI | 5,221.17 | 5,284.58 (+1.21%) |\n| KOSDAQ | 736.55 | 731.72 (-0.66%) |\n| 외국인 KOSPI 현물 | +28,952억원 | +9,331억원 (연합뉴스 잠정 집계) |\n| 외국인 KOSPI200 선물 | -12,840억원 | +2,213억원 (뉴스센터 KRX 인용) |\n| 삼성전자 | 191,700원 | 193,200원 (+0.78%) |\n| SK하이닉스 | 1,237,000원 | 1,260,000원 (+1.86%) |\n| 달러/원 15:30 | 1,324.8원 | 1,326.1원 (+1.3원) |\n\n금리는 Reuters의 당일 기준 2년물 +9.76bp, 10년물 +10.99bp 상승이다. 직전 저장 호가와 시각·출처가 달라 그 차이를 정확한 일일 변동으로 취급하지 않는다. 별도 오전 호가도 10년물 5.046%를 확인했다. 재무부 공식 CMT 수치 및 미국 확정 종가는 확보하지 못했다. Fed 확률은 Reuters의 CME 인용이며 1월 추가 인상 확률은 동일 기준으로 재확인하지 못했다. 선물 수급은 뉴스센터의 KRX 인용 자료로 직접 원장 확인은 못 했으며 현물 집계도 매체별 차이가 있다.\n\n## 2. 새로운 사실 및 해석\n\n- 미국: 10년물 5% 재돌파와 2년물 동반 상승은 반등 중 할인율 위험이 커졌다는 신호다. 12월 50bp 인상 가능성은 5.4%로 기본 시나리오는 아니지만 꼬리위험이다. 이전의 50bp 확률은 동일 기준 자료가 없어 상승 폭을 단정하지 않는다. BLS는 10월 구인건수를 773.9만 건(잠정), 9월 수정치를 752.5만 건으로 발표했으며 통계적 평가는 큰 변화 없음이다. SOX는 Nasdaq 대비 약 3.2%p 강세로 AI 반등은 유지된다.\n- 한국: 외국인 현물 매수는 3거래일째이나 규모가 축소됐고, 선물은 매수 전환한 것으로 보도됐다. 앞선 현선물 괴리가 완화됐지만 기존 헤지 청산인지 신규 방향성 매수인지는 불명확하다. KOSPI가 장중 5,393.06에서 5,284.58로 밀렸고 코스닥은 하락했다. 반도체 상대강도도 SK하이닉스는 KOSPI 대비 +0.65%p, 삼성전자는 -0.43%p로 차별화됐다.\n- 실물: 산업통상부 발표 11월 수출 1,216.4억 달러(전년 대비 +100.2%), 반도체 수출 629.8억 달러(+265%)는 월간 최고치다. HBM 및 데이터센터용 SSD 수요와 높은 단가가 배경으로 제시됐다. 이는 AI 실물 수요의 근거지만 개별 기업 이익이나 향후 성장률을 보장하지 않는다. 증안펀드 실제 주식 매입 규모·시점은 여전히 미확인이다.\n\n## 3. 시장 영향과 후속 점검\n\n미국: AI 반등의 연속성과 경제지표의 견조함은 이익 전망에 긍정적일 수 있으나 장기금리 5% 상회는 성장주 밸류에이션에 부담이다. 금리 인상 기대와 실적 기대가 경쟁하는 국면으로 본다.\n\n한국: 현선물 매수 동반 및 수출 호조는 단기 하방을 완충할 수 있다. 그러나 매수 규모 감소, 장중 상승폭 반납, 원화 강세 정체는 추격 매수의 위험을 높인다. KOSPI200은 단기 상방 편향을 유지하되 고변동성·양방향 위험을 확대 평가한다.\n\n후속 확인: 미국 10년물 5% 상회 지속 여부와 공식 CMT, 2년물 및 12월·1월 FedWatch 경로, 12/3 엔비디아 청문회와 12/4 고용보고서, 12/8~9 FOMC, 외국인 현선물 동반 매수 지속 및 KRX 원자료, 삼성전자·SK하이닉스 상대강도, 증안펀드 실제 집행을 점검한다.\n\n### 출처\n- [Reuters — 미국 국채금리 및 FedWatch](https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/)\n- [Reuters — 미국 주가지수·반도체 장중](https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/)\n- [연합뉴스 — 한국 종가·수급·환율](https://www.yna.co.kr/view/AKR20261201144051008)\n- [뉴스센터 — KRX 집계 인용 현선물 수급](https://www.newscenterkorea.com/news/articleView.html?idxno=2974)\n- [산업통상부 — 11월 수출](https://www.korea.kr/news/policyNewsView.do?newsId=148976919)\n- [미 노동통계국 — 10월 JOLTS](https://www.bls.gov/news.release/jolts.htm)\n- [연합뉴스 — 15:30 환율](https://www.yna.co.kr/view/AKR20261201145600002)\n- [Investing.com — 12/1 오전 금리 호가](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149)\n- [미 재무부 — 공식 CMT 조회](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve)",
+    "sources": [
+      {
+        "label": "Reuters — 미국 국채금리 및 FedWatch",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+      },
+      {
+        "label": "Reuters — 미국 주가지수·반도체 장중",
+        "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+      },
+      {
+        "label": "연합뉴스 — 한국 종가·수급·환율",
+        "url": "https://www.yna.co.kr/view/AKR20261201144051008"
+      },
+      {
+        "label": "뉴스센터 — KRX 집계 인용 현선물 수급",
+        "url": "https://www.newscenterkorea.com/news/articleView.html?idxno=2974"
+      },
+      {
+        "label": "산업통상부 — 11월 수출",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976919"
+      },
+      {
+        "label": "미 노동통계국 — 10월 JOLTS",
+        "url": "https://www.bls.gov/news.release/jolts.htm"
+      },
+      {
+        "label": "연합뉴스 — 15:30 환율",
+        "url": "https://www.yna.co.kr/view/AKR20261201145600002"
+      },
+      {
+        "label": "Investing.com — 12/1 오전 금리 호가",
+        "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
+      },
+      {
+        "label": "미 재무부 — 공식 CMT 조회",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+      }
+    ],
+    "createdAt": "2026-12-01T20:38:21.582Z",
+    "updatedAt": "2026-12-01T20:38:21.582Z"
   }
 ]
