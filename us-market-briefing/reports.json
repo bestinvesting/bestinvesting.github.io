@@ -8575,5 +8575,380 @@
       "상승·하락 각 5개는 대표종목의 정규장 수익률 사례입니다. https://techcortex.net/biggest-stock-movers-today-december-1-2026"
     ],
     "updatedAt": "2026-12-01T22:36:05.250Z"
+  },
+  {
+    "date": "2026-12-03",
+    "session": "미국장 2026-12-02 정규장 종가(16:00 ET) · 작성 2026-12-03 07:37 KST",
+    "summary": "사실: 12/2 미국 정규장에서 S&P 500 −0.04%, 나스닥 −0.45%, 다우 +0.63%, SOX −2.59%로 마감했습니다. AP에 따르면 S&P 500 종목의 약 3분의 2는 올랐고, 엔비디아는 약 3% 내렸습니다. Reuters 집계 미 국채 10년물은 5.076%, COMEX 금 12월물은 3,651.90 USD/트로이온스(+1.43%)였습니다. ADP 11월 민간고용은 7.6만 명 늘었고, 세일즈포스는 장 마감 후 실적을 발표했습니다. 해석: 대형 반도체주 약세 속에서도 상승 종목이 더 많았습니다. 국내에서는 반도체 수급과 헬스케어·전력기기 흐름을 따로 볼 필요가 있습니다. 미국 상원 청문회와 12/4 고용 발표가 다음 확인 지점입니다.",
+    "archiveHighlights": [
+      "반도체 약세·다우 상승 · SOX −2.59% · 다우 +0.63%",
+      "ADP 민간고용 +7.6만 명 · 예상 +8만 명",
+      "세일즈포스 장후 실적 · 조정 EPS $4.14 · 4Q 전망 하회"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,401.26",
+        "change": "−0.04%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,689.01",
+        "change": "−0.45%"
+      },
+      {
+        "name": "DOW",
+        "value": "51,257.32",
+        "change": "+0.63%"
+      },
+      {
+        "name": "VIX",
+        "value": "18.38",
+        "change": "−4.57% · (12/2)"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "5.076%",
+        "change": "+2.2bp · (12/2 시장)"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,626.80",
+        "change": "−2.59% · (12/2)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월)",
+        "value": "$3,651.90",
+        "change": "+1.43% · (12/2 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "다우 상승, 반도체와 나스닥 하락",
+        "highlight": {
+          "title": "12/2 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−0.04%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+0.63%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−0.45%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−2.59%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/2 AP 마감치 및 Yahoo Finance SOX 종가."
+        },
+        "summary": "S&P 500은 7,401.26, 다우는 51,257.32, 나스닥은 24,689.01에 마감했습니다. SOX는 9,626.80입니다.",
+        "changed": "SOX가 직전 거래일 +4.71%에서 −2.59%로 돌아섰고 S&P 500의 3거래일 상승이 끝났습니다.",
+        "impact": "해석: 대형 반도체주 약세가 국내 관련주 심리에 부담이 될 수 있습니다. 업종별로 지수와 다른 흐름이 나타날 수 있습니다.",
+        "analysis": "AP에 따르면 S&P 500 종목 약 3분의 2가 상승했습니다. 러셀 2000도 +0.55%였습니다.",
+        "follow": "12/3 정규장에서 반도체와 상승 종목 비중을 확인합니다.",
+        "source": "https://apnews.com/article/c1173ba9d2de1ad739902e9b68c62b5e",
+        "sourceName": "AP · 12/2 정규장 마감"
+      },
+      {
+        "category": "거시·금리",
+        "title": "10년물 상승, VIX 하락",
+        "highlight": {
+          "title": "금리와 변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미 10년물",
+              "value": "5.076%",
+              "status": "neutral"
+            },
+            {
+              "label": "미 2년물",
+              "value": "4.864%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "18.38",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/2 Reuters 시장금리 및 Yahoo Finance VIX 마감 집계 · 당일 공식 CMT 미확인."
+        },
+        "summary": "Reuters 시장 집계 10년물은 5.076%(+2.2bp), 2년물은 4.864%(+3.11bp)입니다. VIX는 18.38입니다.",
+        "changed": "VIX는 12/1 19.26에서 −4.57% 하락했습니다. 금리 등락은 Reuters가 제시한 직전 비교 기준입니다.",
+        "impact": "해석: 주가 변동성 지표가 하락해도 장기금리가 5%를 웃돌면 성장주 할인율 부담은 이어질 수 있습니다.",
+        "analysis": "12/2 미 재무부 공식 CMT 행과 Cboe 일별 CSV 행은 작성 시점 확인 불가입니다. VIX는 16:15 ET 종료 시점 집계입니다.",
+        "follow": "공식 금리와 변동성 자료, 고용 발표 전후 금리 반응을 확인합니다.",
+        "source": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+        "sourceName": "Reuters · 12/2 시장금리"
+      },
+      {
+        "category": "거시·고용",
+        "title": "ADP 민간고용 7.6만 명 증가",
+        "highlight": {
+          "title": "11월 ADP 민간고용",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "실제",
+              "value": "+7.6만 명",
+              "status": "neutral"
+            },
+            {
+              "label": "Reuters 예상",
+              "value": "+8.0만 명",
+              "status": "neutral"
+            },
+            {
+              "label": "10월 수정",
+              "value": "+6.7만 명",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/2 ADP 공식 자료 및 Reuters 설문 · 민간고용 집계."
+        },
+        "summary": "ADP는 11월 미국 민간고용이 7.6만 명 증가했고, 기본급은 전년비 3.3% 상승했다고 발표했습니다.",
+        "changed": "11월은 Reuters 예상 8만 명을 밑돌았습니다. 10월은 기존 8.6만 명에서 6.7만 명으로 하향 수정됐습니다.",
+        "impact": "해석: 고용 증가 폭은 하향 수정된 전월보다 커졌습니다. 금리 경로를 판단할 때는 공식 고용과 임금을 함께 확인해야 합니다.",
+        "analysis": "ADP는 급여 자료 기반 민간고용을 집계합니다. BLS 고용보고서는 별도 일정으로 나옵니다.",
+        "follow": "12/4 22:30 KST 미국 11월 고용보고서를 확인합니다.",
+        "source": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+        "sourceName": "ADP · 12/2 민간고용 원문"
+      },
+      {
+        "category": "거시·연준",
+        "title": "Reuters 설문에서 12월 인상 전망 우세",
+        "highlight": {
+          "title": "Reuters 이코노미스트 설문",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12월 인상 전망",
+              "value": "93명 중 93명",
+              "status": "neutral"
+            },
+            {
+              "label": "예상 목표 범위",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "12월 이후 추가 인상",
+              "value": "93명 중 52명",
+              "status": "neutral"
+            }
+          ],
+          "note": "11/30~12/2 Reuters 설문 · 응답 전망 · 연준 결정 미확정."
+        },
+        "summary": "Reuters 설문 응답자 93명 모두가 12월 회의에서 연방기금금리 목표 범위가 4.00~4.25%로 높아질 것으로 봤습니다.",
+        "changed": "응답자 52명이 12월 이후 추가 인상을 전망했습니다. Reuters에 따르면 직전 조사에서는 비슷한 비중이 12월 인상을 마지막으로 봤습니다.",
+        "impact": "해석: 예상보다 강한 고용이나 물가는 추가 인상 기대를 높일 수 있습니다.",
+        "analysis": "이코노미스트 설문 결과입니다. 실제 정책과 향후 금리 경로는 FOMC 발표를 확인해야 합니다.",
+        "follow": "12/10 04:00 KST FOMC 결과와 04:30 기자회견을 확인합니다.",
+        "source": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+        "sourceName": "Reuters · 12/2 연준 전망 설문"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "엔비디아 상원 공개 청문회 예정",
+        "highlight": {
+          "title": "미국 의회 수출통제 점검",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/1 하원 면담",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/3 상원 공개 청문회",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "후속 규정",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "미국 현지 날짜 · AP 하원 면담 보도 및 상원 은행위원회 공식 일정."
+        },
+        "summary": "상원 은행위원회는 첨단 기술 수출통제 감독 청문회에 젠슨 황 CEO를 증인으로 공지했습니다. 12/3 10:00 ET, 12/4 00:00 KST입니다.",
+        "changed": "12/1 하원 비공개 면담 이후 상원 공개 일정이 남았습니다. 12/2 엔비디아 주가는 약 3% 하락했습니다.",
+        "impact": "해석: 수출통제의 적용 범위와 이행 방식은 국내 메모리·서버 공급망이 확인할 변수입니다.",
+        "analysis": "청문회 일정은 확정 공지됐으며, 청문회 결과와 추가 정책은 미정입니다.",
+        "follow": "상원 증언, 위원회 후속 자료와 기업의 설명을 확인합니다.",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "sourceName": "미 상원 은행위원회 · 청문회 원문"
+      },
+      {
+        "category": "기업·실적",
+        "title": "세일즈포스: 3분기 실적 상회, 4분기 전망 하회",
+        "highlight": {
+          "title": "Salesforce FY27 3분기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "3분기 매출",
+              "value": "116.3억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "조정 EPS",
+              "value": "$4.14",
+              "status": "neutral"
+            },
+            {
+              "label": "4분기 매출 전망",
+              "value": "121.4억~122.9억 달러",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/2 미국 장후 실적 · WSJ 집계 · 4분기 회사 전망."
+        },
+        "summary": "세일즈포스 FY27 3분기 매출은 116.3억 달러, 조정 EPS는 4.14달러입니다. WSJ 집계에서 두 항목 모두 시장 예상을 웃돌았습니다.",
+        "changed": "회사는 4분기 매출을 121.4억~122.9억 달러로 전망했습니다. FactSet 컨센서스 123.4억 달러보다 낮습니다.",
+        "impact": "해석: 기업용 AI 채택이 늘어도 다음 분기 매출로 얼마나 이어지는지가 주가에 중요합니다.",
+        "analysis": "WSJ는 장후 약 8.6% 하락을 보도했습니다. 해당 수익률은 장후 기사 시점의 관측입니다.",
+        "follow": "12/3 정규장 주가와 계약 잔액, 환율 가정에 대한 회사 설명을 확인합니다.",
+        "source": "https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379",
+        "sourceName": "WSJ · 12/2 Salesforce 장후 실적"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "금 12월물 결제가 반등",
+        "highlight": {
+          "title": "COMEX 금 12월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/1",
+              "value": "$3,600.40",
+              "status": "neutral"
+            },
+            {
+              "label": "12/2",
+              "value": "$3,651.90",
+              "status": "neutral"
+            },
+            {
+              "label": "등락",
+              "value": "+1.43%",
+              "status": "neutral"
+            }
+          ],
+          "note": "GCZ26 · USD/트로이온스 · Reuters 및 Dow Jones 결제 보도."
+        },
+        "summary": "COMEX 최근월물인 2026년 12월물은 12/2 3,651.90 USD/트로이온스에 결제됐습니다.",
+        "changed": "같은 계약의 12/1 결제가 3,600.40 대비 +51.50달러, +1.43%입니다.",
+        "impact": "해석: 금과 국채금리가 함께 올랐습니다. 금의 단기 움직임은 달러와 고용 지표도 함께 확인할 필요가 있습니다.",
+        "analysis": "두 보도의 12/2 결제가가 일치했습니다. 거래소 당일 원표는 작성 시점 직접 확인하지 못했습니다.",
+        "follow": "다음 거래일 동일 월물 결제가와 금리 반응을 비교합니다.",
+        "source": "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/",
+        "sourceName": "Reuters · 12/2 COMEX 12월물 결제"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "백신·mRNA",
+        "stocks": "MRNA +5.93%",
+        "reason": "12/2 정규장 대표주 수익률. 상승 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "건강보험",
+        "stocks": "HUM +5.25% · CVS +3.95%",
+        "reason": "12/2 정규장 대표주 수익률. 상승 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "임상시험 위탁",
+        "stocks": "CRL +5.15%",
+        "reason": "12/2 정규장 대표주 수익률. 상승 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "냉난방 설비",
+        "stocks": "LII +4.98%",
+        "reason": "12/2 정규장 대표주 수익률. 상승 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "송배전 시공",
+        "stocks": "PWR +4.19%",
+        "reason": "12/2 정규장 대표주 수익률. 상승 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "연구시설 리츠",
+        "stocks": "ARE −8.65%",
+        "reason": "12/2 정규장 대표주 수익률. 하락 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "RF·아날로그 반도체",
+        "stocks": "SWKS −8.36% · ADI −4.72%",
+        "reason": "12/2 정규장 대표주 수익률. 하락 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "완성차",
+        "stocks": "F −6.90% · GM −4.39%",
+        "reason": "12/2 정규장 대표주 수익률. 하락 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "기업용 스토리지",
+        "stocks": "NTAP −6.78% · WDC −4.16%",
+        "reason": "12/2 정규장 대표주 수익률. 하락 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      },
+      {
+        "theme": "반도체 제조장비",
+        "stocks": "AMAT −4.15%",
+        "reason": "12/2 정규장 대표주 수익률. 하락 사실 확인, 당일 종목별 단일 원인은 확인 불가. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·반도체 장비",
+        "stocks": "삼성전자(005930) · SK하이닉스(000660) · 한미반도체(042700)",
+        "reason": "해석: SOX와 미국 장비·스토리지 약세는 국내 투자심리에 부담이 될 수 있습니다. 외국인 수급과 미국 수출통제 후속 자료를 확인합니다."
+      },
+      {
+        "theme": "바이오 위탁개발·생산",
+        "stocks": "삼성바이오로직스(207940) · 에스티팜(237690)",
+        "reason": "해석: 미국 헬스케어 강세는 투자심리 참고 지표입니다. 국내 업체 수주와 고객별 개발 진행이 실제 연결 고리입니다."
+      },
+      {
+        "theme": "전력기기",
+        "stocks": "HD현대일렉트릭(267260) · LS ELECTRIC(010120)",
+        "reason": "해석: 미국 송배전주 강세와 북미 전력망 투자를 함께 봅니다. 국내 업체별 수주와 생산 일정은 별도 확인이 필요합니다."
+      },
+      {
+        "theme": "완성차",
+        "stocks": "현대차(005380) · 기아(000270)",
+        "reason": "해석: 미국 완성차주 약세는 업종 심리 참고 자료입니다. 현지 판매량·할인·재고에서 국내 업체별 차이를 확인합니다."
+      }
+    ],
+    "watch": [
+      "12/3 23:30~12/4 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/4 00:00 KST 엔비디아 상원 공개 청문회. https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "12/4 22:30 KST 미국 11월 고용보고서. https://www.bls.gov/schedule/news_release/empSit.htm",
+      "12/10 04:00 KST FOMC 결과, 04:30 기자회견. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "12/4 00:00 KST 미국 ISM 서비스업 PMI. https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "12/2 종가 기준 SOX와 VIX, Cboe 공식 시계열. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/%5EVIX/history/ https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "12/2 공식 미 재무부 CMT 공표 확인. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "금 12월물 결제가 교차 확인. https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1",
+      "ADP 발표와 Reuters 예상 비교. https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/",
+      "엔비디아 12/2 주가 및 하원 면담 후속 보도. https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "상승·하락 각 5개는 12/2 개별 대표주 정규장 수익률입니다. https://techcortex.net/biggest-stock-movers-today-december-2-2026"
+    ],
+    "updatedAt": "2026-12-02T22:37:47.360Z"
   }
 ]
