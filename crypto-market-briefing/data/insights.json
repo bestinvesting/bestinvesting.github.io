@@ -1,5 +1,268 @@
 [
   {
+    "date": "2026-12-04",
+    "demo": false,
+    "eyebrow": "MARKET REPORT · 2026.12.04",
+    "title": "암호 전환 경고와 가격 충격: 무엇이 확인됐고 무엇이 남았나",
+    "summary": "새 변수는 공개 검증을 기다리는 보안 신뢰 위험입니다. 경고의 강도, 실제 공격의 실증, 거래소 운영과 수급을 분리해 판단합니다.",
+    "takeaway": "거시 방향만으로 설명하기 어려운 보안 신뢰 충격입니다. 경고·검증·거래 기능을 따로 확인합니다.",
+    "metrics": [
+      {
+        "name": "BITCOIN",
+        "symbol": "BTC / USD",
+        "value": "$54,222.59",
+        "change": "−8.31% · 24h · 07:31 KST",
+        "tone": "down",
+        "source": 0
+      },
+      {
+        "name": "ETHEREUM",
+        "symbol": "ETH / USD",
+        "value": "$1,647.16",
+        "change": "−0.53% · 24h · 07:31 KST",
+        "tone": "down",
+        "source": 1
+      },
+      {
+        "name": "NASDAQ",
+        "symbol": "미국12/3 · 정규장",
+        "value": "24,773.02",
+        "change": "+0.34% · 12/2 종가 대비",
+        "tone": "up",
+        "source": 4
+      },
+      {
+        "name": "US 2Y",
+        "symbol": "12/3 · WSJ 장중 요약",
+        "value": "4.852%",
+        "change": "−1.2bp · 보도 전일 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "US 10Y",
+        "symbol": "12/3 · WSJ 장중 요약",
+        "value": "5.059%",
+        "change": "−1.6bp · 보도 전일 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "DXY",
+        "symbol": "12/3 · 공급자 CFD 일일",
+        "value": "105.05",
+        "change": "+0.20% · 공급자 전일 대비",
+        "tone": "up",
+        "source": 6
+      },
+      {
+        "name": "김치 프리미엄",
+        "symbol": "BTC · Upbit / Coinbase",
+        "value": "+3.06%",
+        "change": "07:31 KST · 전일비 미집계",
+        "source": 9
+      }
+    ],
+    "issues": [
+      {
+        "category": "거시·시장 반응",
+        "title": "주식 반등과 다른 크립토 낙폭",
+        "highlights": [
+          "나스닥 +0.34% · 12/3 정규장",
+          "BTC −8.31% · ETH −0.53% / 24h",
+          "SOL −0.80% · XRP −6.56% / 24h"
+        ],
+        "fact": "나스닥 종가는24,773.02입니다. 같은 아침 관찰한 코인24시간 창에서는 BTC·XRP의 낙폭이 ETH·SOL보다 컸습니다.",
+        "change": "주식과 코인의 동반 약세였던 직전 관찰에서 방향 차이가 커졌습니다. 서로 다른 기간의 수익률입니다.",
+        "impact": "해석: 거시 위험선호 하나로 전체 크립토를 설명하기 어렵습니다. 상대강도 차이는 확인되지만 실제 섹터 자금 이동은 미확인입니다.",
+        "sources": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          13
+        ]
+      },
+      {
+        "category": "암호체계·보안 신뢰",
+        "title": "전환 가속 요구와 실제 공격 확인은 별개",
+        "highlights": [
+          "Cloudflare12/3 전환 시한 단축 안내",
+          "실제 공격·키 탈취 실증은 미확인"
+        ],
+        "fact": "Cloudflare는12/3 추가 안내에서 전환 시한을2029년에서2027년으로 당겼으며, 기존 연구 설명도 유효하다고 밝혔습니다. Reuters는 전환 경고 이후 가격 급락을 보도했습니다.",
+        "change": "평상시 수급 외에 전환 일정·공개 검증 여부가 주요 점검 변수가 됐습니다.",
+        "impact": "해석: 기업의 대비 촉구를 비트코인 암호가 이미 깨졌다는 증거로 바꾸지 않습니다. 반대로 기업 입장을 미래 위험 부재의 보장으로 확대하지 않습니다.",
+        "sources": [
+          14,
+          15
+        ]
+      },
+      {
+        "category": "현물 수요·가격 괴리",
+        "title": "경고 이전 ETF 유입과 현재 가격을 분리",
+        "highlights": [
+          "12/2 BTC ETF +$190.2M · ETH −$8.2M",
+          "12/3 ETF 미입력",
+          "국내외 BTC 괴리 참고값 +3.06%"
+        ],
+        "fact": "최근 입력 완료 ETF 거래일은12/2이며12/3 개별 상품은 미입력입니다. 국내외 BTC가격과 기준환율로 계산한 참고 괴리는 상단에 표시했습니다.",
+        "change": "직전 미입력12/2 값이 채워졌습니다. 현재 가격 충격과는 관측 기간이 달라 오늘 새 유입으로 볼 수 없습니다.",
+        "impact": "해석: 미입력 총계0.0은 확정 보합이 아닙니다. 국내외 괴리도 기준환율 시차·비용을 반영하지 않으며 자동 매수·매도 신호가 아닙니다.",
+        "sources": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "story": [
+      {
+        "label": "MACRO & POLICY",
+        "title": "주식 반등으로 해소되지 않은 신뢰 문제",
+        "body": "미국 주식 종가는 상승했지만 코인 반응은 크게 달랐습니다. 금리 장중 보도와 달러 자료는 별도 기간입니다. 암호 전환 관련 발표가 부각된 날이므로 거시 변수만으로 코인 움직임의 고유 원인을 확정하지 않습니다.",
+        "note": "Nasdaq 정규장 · WSJ 장중 금리 · DXY 공급자 일일"
+      },
+      {
+        "label": "CRYPTO RESPONSE",
+        "title": "가격 차이와 검증 상태를 함께 추적",
+        "body": "섹터 순환을 점검했으나 관찰 코인들의 상대 낙폭만 확인돼 로테이션 표는 생략합니다. 보안 대비 요구는 실증된 공격과 구분하고, 경고 이전 ETF 집계로 현재 수요를 추정하지 않습니다.",
+        "note": "Coinbase12/4 07:31 KST · Cloudflare12/3 안내 · ETF12/2"
+      }
+    ],
+    "spotlight": null,
+    "rotation": null,
+    "checks": [
+      {
+        "title": "검증 가능한 기술·운영 공지",
+        "text": "공개 실증 자료, 개발자·거래소 공식 대응, 입출금·체결 장애 여부를 각각 확인합니다. 현재 실제 공격·광범위 장애는 미확인입니다."
+      },
+      {
+        "title": "12/3 ETF 입력·유동성",
+        "text": "경고 이후 거래일 집계가 채워진 뒤 수요를 평가합니다. 과거 유입과 미입력을 현재 수요 회복으로 표시하지 않습니다."
+      },
+      {
+        "title": "상대 낙폭·국내외 괴리",
+        "text": "동일 공급자 다음 관측에서 BTC·ETH 낙폭 차이와 국내외 가격 괴리가 유지되는지 확인합니다. 기준환율 참고값을 무위험 차익 기회로 표시하지 않습니다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Coinbase Exchange · BTC-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+        "asOf": "2026-12-04T07:31:10.783+09:00 수신 · Coinbase stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase Exchange · ETH-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+        "asOf": "2026-12-04T07:31:10.784+09:00 수신 · Coinbase stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase Exchange · SOL-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+        "asOf": "2026-12-04T07:31:10.784+09:00 수신 · Coinbase stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase Exchange · XRP-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+        "asOf": "2026-12-04T07:31:10.784+09:00 수신 · Coinbase stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Nasdaq 공식 · NASDAQ Composite (COMP)",
+        "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+        "asOf": "미국2026-12-03 16:00 EST / 한국12/4 06:00 KST 정규장 · 24,773.02·+0.34% · Reuters 교차 확인"
+      },
+      {
+        "title": "WSJ · 미국 국채 장중 시장보도",
+        "url": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0",
+        "asOf": "12/4 07:35 KST 조회 · 기사 요약값2년4.852%·−1.2bp, 10년5.059%·−1.6bp · 12/3 장중 관측·정확한 시각 미표기 · 본문 다른 장중값과 혼용 안 함 · 공식 일일치 아님"
+      },
+      {
+        "title": "Investing.com · DXY 일일 자료",
+        "url": "https://kr.investing.com/indices/usdollar-historical-data",
+        "asOf": "12/4 07:35 KST 조회 · 12/3 공급자 역사적 일일105.05·+0.20% · 현재 표12/2 104.84 대비, 직전 발행104.85는 당시 관측 기록으로 보존"
+      },
+      {
+        "title": "Farside · BTC ETF 수급",
+        "url": "https://farside.co.uk/btc/",
+        "asOf": "12/4 07:35 KST 조회 · 12/2 상품 입력 완료BTC+$190.2M · 12/3 개별 상품 미입력"
+      },
+      {
+        "title": "Farside · ETH ETF 수급",
+        "url": "https://farside.co.uk/eth/",
+        "asOf": "12/4 07:35 KST 조회 · 12/2 상품 입력 완료ETH−$8.2M · 12/3 개별 상품 미입력"
+      },
+      {
+        "title": "Upbit · BTC/KRW 체결가",
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+        "asOf": "2026-12-04T07:31:09.258+09:00 체결 · 73,787,000 KRW"
+      },
+      {
+        "title": "Coinbase Exchange · BTC/USD 체결가",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+        "asOf": "2026-12-04T07:31:10.086+09:00 체결 · $54,175.61 USD"
+      },
+      {
+        "title": "Frankfurter · USD/KRW 기준환율",
+        "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+        "asOf": "2026-12-03 기준 · USD/KRW 1,321.50 · 영업일 기준환율 참고값·실시간 아님"
+      },
+      {
+        "title": "NYSE 공식 · 휴장·거래시간",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "asOf": "미국12/3 정상 정규장 · 한국12/4 06:00 KST 종료 · 휴장 아님"
+      },
+      {
+        "title": "Reuters · 12/3 글로벌 시장 종합",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+        "asOf": "12/4 07:35 KST 조회 · 미국12/3 정규장 결과·주식과 크립토 반응 보도"
+      },
+      {
+        "title": "Cloudflare 공식 · 암호 연구 설명 및12/3 추가 안내",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "asOf": "12/1 본문·12/3 추가 안내 · 전환 시한2029→2027 단축과 이론 연구 설명을 함께 확인 · 기업 입장"
+      },
+      {
+        "title": "Reuters · 암호 전환 경고와 크립토 급락",
+        "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+        "asOf": "12/3 보도 · 12/4 07:35 KST 조회 · 기사 속 급락률·가격은 당시 관측, 현재 API 가격과 구분"
+      }
+    ],
+    "publishedAt": "2026-12-03T22:34:18.421379+00:00",
+    "dataNote": "크립토2026-12-04 07:31:10 KST 수신 · Coinbase stats.last/open 공급자24시간 창. 미국 최근 정규장12/3 16:00 EST / 한국12/4 06:00 KST 종료·휴장 아님. Nasdaq 공식 포인트 증감 표시는 종가 차와 불일치해 사용하지 않았고 종가·%만 사용. 금리는WSJ 기사 요약의 장중값·정확한 관측시각 미표기; 본문 다른 장중값·공식 일일치·정규장 종가와 혼용 안 함. 미 재무부 표는 로딩 상태로 공식 일일치 미확인. DXY12/3 공급자 역사적 일일105.05·+0.20%, 현재 표12/2 104.84 대비이며 이전 발행104.85는 보존. ETF12/2 입력 완료·12/3 미입력. Reuters 기사 속 당일 낙폭·저가와 현재API24시간 변화를 혼용하지 않음. 김치 프리미엄=73,787,000 KRW/($54,175.61 USD×2026-12-03 기준 USD/KRW 1,321.50)−1=+3.06%. 국내 2026-12-04T07:31:09.258+09:00 체결 · 73,787,000 KRW, 해외 2026-12-04T07:31:10.086+09:00 체결 · $54,175.61 USD; 약0.83초 차이. USD/USDT 혼용 없음, 기준환율 참고값·실시간 환율·비용 미반영. 동일 시각·기준 전일값 부재로 전일비 미집계.",
+    "limitations": [
+      "주식 정규장·코인24시간·장중 금리·일일 달러·ETF 거래일은 관측 기간이 다릅니다.",
+      "실제 암호 공격이나 키 탈취가 실증됐다는 자료는 이번 확인 범위에서 미확인입니다. Cloudflare 설명은 기업 입장으로 독립 보안감사나 미래 안전 보장이 아닙니다.",
+      "금리 공식 일일치·WSJ 장중 정확한 관측시각은 미확인입니다. 기사 요약값과 본문 관측값이 달라 요약값 기준을 명시했습니다.",
+      "ETF12/3 수급은 미입력입니다. 경고 이전12/2 유입을 현재 수요로 표시하지 않았습니다.",
+      "네 자산 상대강도는 추적된 자금 이동이 아닙니다. 국내외 괴리는 기준환율·거래비용 미반영 참고값입니다."
+    ],
+    "reportType": "market",
+    "reportSections": [
+      {
+        "title": "거시에서 크립토로: 같은 위험선호로 설명되지 않는 괴리",
+        "body": "나스닥은 반등했지만 BTC 낙폭은 컸습니다. 달러·금리라는 기존 변수 외에 보안 전환 발표를 별도 점검할 필요가 생겼습니다. 서로 다른 관측 창의 가격 비교만으로 단일 원인을 확정하지 않습니다."
+      },
+      {
+        "title": "특이점: 대비 시한 단축과 실증의 차이",
+        "body": "Cloudflare의12/3 추가 안내는 전환 일정을 앞당겼지만 기존 연구 설명이 유효하다고도 했습니다. 대비 촉구는 이미 발생한 실용 공격의 증거와 다릅니다. 반대로 실증 미확인만으로 미래 위험을0으로 놓을 수도 없습니다."
+      },
+      {
+        "title": "작업 가설과 반증 조건",
+        "body": "가설: 공개되지 않은 위험에 대한 불확실성이 가격 신뢰와 유동성에 부담을 줄 수 있습니다. 반증·수정 조건: 독립 검증과 공식 개발자 설명이 구체화되고, 운영 기능이 안정적으로 유지되며, 충격 이후 수급이 회복된다면 신뢰 충격 가설의 비중을 낮춥니다. 실용 공격이나 지속적 운영 장애가 확인되면 위험 판단을 다시 높여야 합니다. 어느 조건도 현재 확인됐다고 가정하지 않습니다."
+      },
+      {
+        "title": "다음 확인: 가격보다 검증 순서",
+        "body": "공개 검증 자료 → 개발·거래소 공식 대응 → 체결·입출금 상태 → 경고 이후 ETF 집계 순서로 확인합니다. ETH·SOL의 작은 낙폭을 더 안전한 암호체계의 증명이나 자금 유입으로 해석하지 않습니다."
+      }
+    ]
+  },
+  {
     "date": "2026-11-14",
     "demo": false,
     "eyebrow": "2026.11.14 · 토요일 / 주말 브리핑",
