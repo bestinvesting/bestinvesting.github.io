@@ -554,5 +554,46 @@
     ],
     "createdAt": "2026-12-02T20:41:20.840Z",
     "updatedAt": "2026-12-02T20:41:20.840Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261204-0531-kst-korea-breadth-crypto-security",
+    "date": "2026-12-04",
+    "title": "워시 이후 시장 추적 — 2026년 12월 4일 한국 상승 폭 확산·미국 암호보안 위험 부각",
+    "summary": "한국은 외국인 현물 매수 5거래일과 기관 매수 복귀로 상승 폭이 확대됐다. 미국은 반도체 내부 차별화와 암호보안 위험에 따른 암호자산 급락이 나타났고 추가 긴축 기대는 유지된다. 고변동성·한국 단기 상방 편향, 미국 업종별 차별화 및 신규 교차자산 위험 감시.",
+    "asOf": "2026-12-04 05:31 KST 점검 기준. 한국 12/3 정규장 종가·언론 집계 수급·서울 15:30 환율, 미국 12/3 마감 전 장중 지수·시장 금리 보도. 미국 확정 종가·공식 CMT 및 KRX 확정 수급 미확인.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 4일\n\n**판정: 고변동성 유지, 한국 상승 참여 범위 확대와 미국 기술주·암호자산 위험 분화.** 직전 12월 3일 보고서의 중기 긴축 위험은 유지한다. 한국은 기관 매수 복귀와 업종 전반의 회복이 더해졌고 미국에서는 암호보안 관련 공식 경고와 암호자산 급락, 보안주 강세가 함께 발생했다. 단순 일일 지수 등락이 아니라 수급의 확산과 새로운 교차자산 위험이 발행 사유다.\n\n관측 기준: 2026-12-04 05:31 KST. 한국 12/3 정규장 종가, 언론 집계 수급과 서울 15:30 환율. 미국 12/3 정규장 마감 전 보도 기준이다.\n\n## 1. 이전 관측 대비\n\n| 지표 | 12/2 직전 관측 | 12/3 신규 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.850% | 4.846% |\n| 미국 10년물 | 5.068% | 5.068% |\n| Fed 12월 50bp 인상 확률 | 8.5% | 약 5% (Reuters 별도 시점) |\n| Fed 1월 추가 25bp 인상 | 직전 동일 기준 미확인 | 70% 초과 (Reuters CME 인용) |\n| S&P 500 | +0.19% 장중 | 7,399.43 (-0.02%, 장중) |\n| Nasdaq | -0.24% 장중 | 24,738.96 (+0.20%, 장중) |\n| Dow | +0.81% 장중 | 51,139.80 (-0.23%, 장중) |\n| SOX | -1.8% 장중 | +2.8% 장중 |\n| KOSPI | 5,348.86 | 5,518.27 (+3.17%) |\n| 외국인 KOSPI 현물 | +9,570억원 | +7,470억원 |\n| 외국인 KOSPI200 선물 | -210억원 | -120억원 |\n| 삼성전자 | 195,500원 | 201,000원 (+2.81%) |\n| SK하이닉스 | 1,291,000원 | 1,337,000원 (+3.56%) |\n| 달러/원 15:30 | 1,326.2원 | 1,321.3원 |\n\n미국 금리는 WSJ의 시장 호가이며 전일 Reuters 호가와 시각·출처가 달라 표의 차이를 정확한 일일 변동으로 해석하지 않는다. 미국 12/2 확정 주가지수 등락은 Reuters 기준 S&P 500 -0.04%, Nasdaq -0.45%, Dow +0.63%로 직전 장중 수치를 보완한다. 12/3 확정 종가·공식 CMT는 확인하지 못했다. 한국 수급은 연합뉴스 집계이며 KRX 확정값은 미확인이다.\n\n## 2. 검증된 사실과 해석\n\n- 한국: KOSPI는 6거래일 연속 상승하며 누적 17.47% 반등했다. 외국인은 5거래일 연속 현물을 매수했고 기관도 7,320억원 순매수로 돌아섰다. 기계·건설·금속 등도 강세를 보여 반도체 이외로 상승 참여가 확산됐다. 원화는 강세를 보였으나 외국인 선물은 이틀 연속 소폭 매도다. 삼성전자와 SK하이닉스의 KOSPI 대비 상대수익률은 각각 -0.36%p, +0.39%p다. 반등이 특정 대형 반도체에만 의존하는 양상은 완화됐다.\n- 미국: 공개 상원 청문회 이후 엔비디아는 장중 약 1.2% 하락했지만 AMD와 Micron 상승 속 SOX는 2.8% 올랐다. Nasdaq 대비 SOX 상대수익률은 +2.6%p로 직전 -1.56%p에서 반전했다. 개별 기업의 규제 위험과 메모리 등 반도체 수요 전망을 구분해야 한다. 청문회가 새로운 규제 확정이나 법 위반 확정을 뜻하지는 않는다.\n- 신규 교차자산 위험: 12/2 미국 ONCD·NSA·CISA 공동성명 및 NSA의 양자내성 암호 전환 권고 이후 12/3 암호자산과 관련주가 급락하고 보안주는 상승했다. 정부 공동성명은 현 시점의 즉각적·광범위한 암호체계 위협을 인정하지 않는다. 따라서 실제 암호 해독 성공이나 금융시스템 위기로 확대 해석하지 않는다. 위험자산 간 전염 여부를 새 감시 항목으로 추가한다.\n- 통화정책: 신규 실업수당 청구 18.1만 건(추수감사절 계절조정 변동 가능성), ISM 서비스업 PMI 55.8은 긴축 전망을 뒷받침할 수 있다. 12월 25bp 인상 우세와 1월 추가 인상 기대가 유지된다. 10년물 5% 상회도 지속돼 통화완화 전환은 확인되지 않는다.\n\n## 3. 미국·한국 영향 및 후속 점검\n\n미국: 엔비디아 규제 위험, 반도체 내부 반등과 보안·암호자산 간 급격한 차별화가 공존한다. 암호자산 매도세가 광범위한 주식·신용시장의 디레버리징으로 전이되는지 확인하기 전 전면적인 위험회피로 분류하지 않는다.\n\n한국: 기관 참여와 원화 강세는 단기 반등의 기반을 넓히지만 외국인 선물 매수 지속성은 부족하다. KOSPI200 고변동성·단기 상방 편향 유지, 6거래일 급반등 이후 양방향 변동 위험도 감시한다. 중기 상승 레짐 확정은 보류한다.\n\n후속 확인: 12/4 미국 고용보고서, 12/8~9 FOMC, 미국 10년물 5% 상회와 공식 CMT, 동일 시각 FedWatch, 청문회 후 실제 규제 조치 여부, 암호자산·신용시장 전염 및 보안주 상대강도, 한국 외국인 현선물 동반 매수 전환·상승 폭 유지, 증안펀드 실제 집행.\n\n### 출처\n- [연합뉴스 — 12/3 한국 종가·수급·환율](https://www.yna.co.kr/view/AKR20261203156000008)\n- [Reuters — 12/3 미국 주식 장중·청문회·FedWatch](https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/)\n- [Reuters — 12/3 글로벌 시장·FedWatch](https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/)\n- [WSJ — 12/3 미국 국채 시장 호가](https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0)\n- [NSA — 12/2 미국 정부 공동성명](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)\n- [Reuters — 12/3 고용·서비스업](https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/)\n- [Reuters — 12/2 미국 확정 종가](https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/)",
+    "sources": [
+      {
+        "label": "연합뉴스 — 한국 종가·수급·환율",
+        "url": "https://www.yna.co.kr/view/AKR20261203156000008"
+      },
+      {
+        "label": "Reuters — 미국 주식 장중·청문회·FedWatch",
+        "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+      },
+      {
+        "label": "Reuters — 글로벌 시장·FedWatch",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+      },
+      {
+        "label": "WSJ — 미국 국채 시장 호가",
+        "url": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0"
+      },
+      {
+        "label": "NSA — 미국 정부 공동성명",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+      },
+      {
+        "label": "Reuters — 고용·서비스업",
+        "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
+      },
+      {
+        "label": "Reuters — 12/2 미국 확정 종가",
+        "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+      }
+    ],
+    "createdAt": "2026-12-03T20:33:01.975Z",
+    "updatedAt": "2026-12-03T20:33:01.975Z"
   }
 ]
