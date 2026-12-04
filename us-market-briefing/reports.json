@@ -9393,5 +9393,424 @@
       "상승·하락 각각 5개는 대표종목의 12/3 정규장 종가 수익률입니다. https://techcortex.net/biggest-stock-movers-today-december-3-2026"
     ],
     "updatedAt": "2026-12-03T22:33:26.009Z"
+  },
+  {
+    "date": "2026-12-05",
+    "session": "미국장 2026-12-04 정규장 종가(16:00 ET) · 주말 휴장 · 작성 2026-12-05 07:36 KST",
+    "summary": "사실: 12/4 미국 정규장은 S&P 500 −1.47%, 나스닥 −2.37%, 다우 −0.77%로 마감했습니다. SOX는 −6.40%, VIX는 +17.39%였습니다. 11월 비농업 고용은 6천 명 감소했고, 9·10월 고용 증가폭은 합계 7.8만 명 하향 수정됐습니다. 해석: 금리가 하락했는데도 AI 반도체와 인프라 종목의 낙폭이 컸습니다. 12/10 KST 연준 결정과 브로드컴 실적에서 금리 경로와 AI 수요를 각각 확인할 시점입니다.",
+    "archiveHighlights": [
+      "주말 · 12/4 기술주 급락 · 나스닥 −2.37% · SOX −6.40%",
+      "고용 −6천 명 · 9·10월 합계 −7.8만 명 하향 수정",
+      "변동성 확대 · VIX 21.67 (+17.39%)"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.07",
+        "change": "−1.47%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,186.78",
+        "change": "−2.37%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,760.79",
+        "change": "−0.77%"
+      },
+      {
+        "name": "VIX",
+        "value": "21.67",
+        "change": "+17.39% · (12/4)"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "5.022%",
+        "change": "−5.4bp · (12/4 시장)"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,362.48",
+        "change": "−6.40% · (12/4)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월)",
+        "value": "$3,756.40",
+        "change": "+0.34% · (12/4 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "반도체 급락에 나스닥 2.37% 하락",
+        "highlight": {
+          "title": "12/4 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−1.47%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−2.37%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−0.77%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−6.40%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/4 정규장 · AP 3대 지수 및 Yahoo Finance SOX 종가."
+        },
+        "summary": "S&P 500은 7,297.07, 나스닥은 24,186.78, 다우는 50,760.79에 마감했습니다. SOX는 9,362.48, 러셀 2000은 2,772.90(−0.21%)이었습니다.",
+        "changed": "나스닥은 12/3 +0.34%에서 −2.37%, SOX는 +3.90%에서 −6.40%로 돌아섰습니다.",
+        "impact": "해석: 대형 기술주의 낙폭이 지수에 크게 반영됐습니다. 국내 개장 때 반도체 대형주와 코스피 상승·하락 종목 수를 함께 볼 필요가 있습니다.",
+        "follow": "다음 정규장에서 반도체와 동일가중 주가지수의 움직임을 대조합니다.",
+        "analysis": "AP에 따르면 S&P 500 구성종목 중 상승한 종목이 하락한 종목보다 많았습니다.",
+        "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+        "sourceName": "AP · 12/4 정규장 마감"
+      },
+      {
+        "category": "거시·고용",
+        "title": "11월 고용 6천 명 감소, 9·10월 하향 수정",
+        "highlight": {
+          "title": "미국 11월 고용",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "비농업 고용",
+              "value": "−6천 명",
+              "status": "neutral"
+            },
+            {
+              "label": "실업률",
+              "value": "4.0%",
+              "status": "neutral"
+            },
+            {
+              "label": "시간당 임금",
+              "value": "+0.2%",
+              "status": "neutral"
+            },
+            {
+              "label": "9·10월 합산 수정",
+              "value": "−7.8만 명",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/4 BLS 공식 발표 · 11월 고용 첫 발표, 임금 전월비."
+        },
+        "summary": "미 노동통계국은 11월 비농업 고용이 6천 명 줄고 실업률은 4.0%였다고 발표했습니다. 시간당 임금은 전월비 0.2%, 전년비 3.0% 올랐습니다.",
+        "changed": "10월 고용은 +16.5만 명에서 +14.4만 명, 9월은 +6.0만 명에서 +0.3만 명으로 하향됐습니다.",
+        "impact": "해석: 고용 증가세가 둔화된 만큼 연준이 고용과 물가 위험에 두는 비중이 중요해졌습니다.",
+        "follow": "12/10 04:00 KST FOMC, 같은 날 22:30 KST 11월 CPI를 확인합니다.",
+        "analysis": "비농업 고용과 실업률은 서로 다른 조사에서 집계합니다. 11월 고용은 후속 발표에서 수정될 수 있습니다.",
+        "source": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "sourceName": "미 노동통계국 · 12/4 고용보고서"
+      },
+      {
+        "category": "거시·소비",
+        "title": "소비심리 예비치 51.5 → 55.7",
+        "highlight": {
+          "title": "미시간대 12월 소비심리",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "종합",
+              "value": "55.7",
+              "status": "neutral"
+            },
+            {
+              "label": "현재 여건",
+              "value": "50.8",
+              "status": "neutral"
+            },
+            {
+              "label": "기대",
+              "value": "58.8",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/4 미시간대 공식 예비치 · 최종치 미확정."
+        },
+        "summary": "미시간대 12월 소비심리지수 예비치는 55.7입니다. 현재 여건 지수는 50.8, 기대 지수는 58.8이었습니다.",
+        "changed": "11월 확정치 대비 종합은 51.5에서 55.7, 기대는 52.9에서 58.8로 올랐습니다.",
+        "impact": "해석: 설문상 기대는 개선됐습니다. 연말 소비 회복 여부는 소매·기업 매출로 확인할 필요가 있습니다.",
+        "follow": "12월 최종치와 소비 관련 기업의 연말 판매 데이터를 대조합니다.",
+        "analysis": "소비심리는 가계 대상 설문 지표입니다. 12월 예비치의 변동폭은 실제 소비 증가율과 구분합니다.",
+        "source": "https://www.sca.isr.umich.edu/",
+        "sourceName": "미시간대 Surveys of Consumers · 12/4 예비치"
+      },
+      {
+        "category": "거시·금리",
+        "title": "미 10년물 하락, VIX 21선 상회",
+        "highlight": {
+          "title": "금리와 변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미 10년물 시장",
+              "value": "5.022%",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물 변화",
+              "value": "−5.4bp",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "21.67",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX 변화",
+              "value": "+17.39%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/4 Yahoo Finance TNX·VIX 마감 시계열 · 당일 재무부 CMT 공식치 미확인."
+        },
+        "summary": "미 10년물 시장 지표 TNX의 일간값은 5.022%였습니다. WSJ가 전한 Tradeweb 14:45 ET 수치는 5.025%였습니다. VIX는 16:15 ET 세션 종료 기준 21.67이었습니다.",
+        "changed": "TNX는 같은 계열의 12/3 5.076%보다 5.4bp 낮고, VIX는 18.46에서 21.67로 올랐습니다.",
+        "impact": "해석: 변동성이 커진 만큼 금리 하락만으로 기술주 반등을 판단하기 어렵습니다.",
+        "follow": "12/4 공식 CMT 게시 이후 시장 지표와 대조하고 FOMC 전후 금리·VIX를 확인합니다.",
+        "analysis": "10년물 등락은 동일한 TNX 계열끼리 계산했습니다. 재무부 공식 CMT 최신 확인치는 12/3 5.08%입니다.",
+        "source": "https://finance.yahoo.com/quote/%5ETNX/history/",
+        "sourceName": "Yahoo Finance · 12/4 미 10년물 시장 지표"
+      },
+      {
+        "category": "거시·연준",
+        "title": "12월 FOMC와 경제전망 발표 대기",
+        "highlight": {
+          "title": "12월 FOMC 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "11월 고용 발표",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/8~9 회의(ET)",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "결정·경제전망",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "결정 내용",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/4 작성 기준 · 연준 공식 발표 일정."
+        },
+        "summary": "12월 FOMC는 미국 동부시간 12/8~9에 열립니다. 한국시간 12/10 04:00에 결정과 경제전망, 04:30에 기자회견이 예정돼 있습니다.",
+        "changed": "12/4 고용 발표로 11월 비농업 고용 감소와 이전 두 달의 하향 수정이 확인됐습니다.",
+        "impact": "해석: 고용 둔화에 대한 평가와 향후 금리 경로가 국내외 성장주 할인율에 영향을 줄 수 있습니다.",
+        "follow": "경제전망에서 실업률·물가 전망의 변경 방향, 기자회견에서 향후 회의 관련 발언을 확인합니다.",
+        "analysis": "일정은 연준 공지 기준입니다.",
+        "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "sourceName": "미 연준 · 2026년 12월 공식 일정"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "미 상원 수출통제 점검 이후 후속 조치 대기",
+        "highlight": {
+          "title": "첨단기술 수출통제 심사",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/3 상원 청문회",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "관련 기록 보존 요청",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "후속 규제 조치",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/4 작성 기준 · 미 상원 청문회 및 기록 보존 서한."
+        },
+        "summary": "미 상원 은행위원회는 12/3 첨단기술 수출통제 청문회를 개최했습니다. 위원장은 엔비디아에 관련 기록 보존을 요청했습니다.",
+        "changed": "12/4 정규장 엔비디아 주가는 −7.81%였습니다. 작성 시점에 새 수출 제한 조치는 확인되지 않았습니다.",
+        "impact": "해석: 향후 수출 허가 범위의 변화는 AI 서버와 HBM 고객별 출하 전망에 영향을 줄 수 있습니다.",
+        "follow": "상원 후속 공지와 미 상무부 산업안보국의 규정·허가 공지를 확인합니다.",
+        "analysis": "기록 보존 요청은 의회 점검 절차입니다. 청문회와 12/4 주가 하락의 직접 인과는 확인 불가입니다.",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "sourceName": "미 상원 은행위원회 · 12/3 청문회"
+      },
+      {
+        "category": "기업·실적",
+        "title": "Ulta Beauty: 동일점 매출 증가와 연간 전망 상향",
+        "highlight": {
+          "title": "Ulta Beauty 실적과 주가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "분기 매출",
+              "value": "+7.8%",
+              "status": "neutral"
+            },
+            {
+              "label": "동일점 매출",
+              "value": "+5.8%",
+              "status": "neutral"
+            },
+            {
+              "label": "희석 EPS",
+              "value": "$5.90",
+              "status": "neutral"
+            },
+            {
+              "label": "정규장 ULTA",
+              "value": "+5.88%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/3 회사 공식 실적 및 12/4 Yahoo Finance 종가 · 매출 전년비."
+        },
+        "summary": "Ulta Beauty는 회계연도 2026년 3분기 매출 30.82억 달러, 희석 EPS 5.90달러를 발표했습니다. 매출은 전년비 7.8%, 동일점 매출은 5.8% 늘었습니다.",
+        "changed": "회계연도 매출 증가율 전망을 6.7~7.2%에서 7.9~8.0%로 올렸습니다. 12/4 주가는 +5.88%였습니다.",
+        "impact": "해석: 미국 뷰티 유통 수요를 가늠할 사례입니다. 국내 업체는 북미 채널별 입점과 판매 증가가 확인되는지 봐야 합니다.",
+        "follow": "연말 판매와 북미 채널의 브랜드별 판매 데이터를 확인합니다.",
+        "analysis": "실적은 12/3 발표, 주가는 다음 날 정규장 종가 기준입니다. 주가 변동의 단일 원인은 확인 불가입니다.",
+        "source": "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and",
+        "sourceName": "Ulta Beauty 공식 IR · 12/3 실적"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 3,756.40달러 결제",
+        "highlight": {
+          "title": "COMEX 최근월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/3",
+              "value": "$3,743.80",
+              "status": "neutral"
+            },
+            {
+              "label": "12/4",
+              "value": "$3,756.40",
+              "status": "neutral"
+            },
+            {
+              "label": "전일비",
+              "value": "+0.34%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/4 Dow Jones Market Data 인용 · GCZ26, USD/트로이온스."
+        },
+        "summary": "COMEX 최근월물인 2026년 12월물(GCZ26)은 12/4 3,756.40 USD/트로이온스에 결제됐습니다.",
+        "changed": "동일 월물 12/3 결제 대비 12.60 USD/트로이온스 올랐습니다. 전일 결제 대비 변화율은 +0.34%입니다.",
+        "impact": "해석: 주식 하락과 금 상승이 함께 나타났습니다. 다음 거래일 달러와 실질금리를 함께 보면 지속 여부를 판단하는 데 도움이 됩니다.",
+        "follow": "다음 거래일 동일 월물 결제와 달러 흐름을 확인합니다.",
+        "analysis": "시장 데이터 보도가 명시한 동일 월물의 결제값으로 전일비를 계산했습니다. CME 당일 결제 원표는 작성 시점 직접 확인 불가입니다.",
+        "source": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/gold-climbs-into-positive-territory-on-the-day-as-selloff-in-stocks-broadens-out-sSRV0FSULFbstD6430U2",
+        "sourceName": "MarketWatch · Dow Jones Market Data 12/4 결제"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "뷰티 전문 유통",
+        "stocks": "ULTA +5.88%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 회사 실적과 연간 가이던스 상향 발표 직후 상승했습니다. https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and https://finance.yahoo.com/quote/ULTA/history/"
+      },
+      {
+        "theme": "사이버보안·엣지 보안",
+        "stocks": "FTNT +8.31% · AKAM +7.28%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 대표주가 함께 올랐습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/FTNT/history/ https://finance.yahoo.com/quote/AKAM/history/"
+      },
+      {
+        "theme": "식료품 유통·생활필수품",
+        "stocks": "KR +3.76% · PG +0.42%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 대표주가 함께 올랐습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/KR/history/ https://finance.yahoo.com/quote/PG/history/"
+      },
+      {
+        "theme": "의료기기",
+        "stocks": "BSX +1.97%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 대표주 상승을 확인했습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/BSX/history/"
+      },
+      {
+        "theme": "주택건설",
+        "stocks": "DHI +1.71% · LEN +0.95%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 대표주가 함께 올랐습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/DHI/history/ https://finance.yahoo.com/quote/LEN/history/"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "AI 가속기·맞춤형 칩",
+        "stocks": "AMD −8.01% · AVGO −7.82% · NVDA −7.81%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. WSJ는 AI 사업 수익화 우려를 보도했습니다. 각 종목 하락의 단일 원인은 확인 불가입니다. https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505 https://finance.yahoo.com/quote/AMD/history/ https://finance.yahoo.com/quote/NVDA/history/ https://finance.yahoo.com/quote/AVGO/history/"
+      },
+      {
+        "theme": "AI 클라우드 인프라",
+        "stocks": "ORCL −9.44%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 클라우드 대표주가 하락했습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/ORCL/history/"
+      },
+      {
+        "theme": "광통신·광부품",
+        "stocks": "COHR −9.53% · CIEN −5.25%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 대표주가 함께 내렸습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/COHR/history/ https://finance.yahoo.com/quote/CIEN/history/"
+      },
+      {
+        "theme": "데이터센터 전력·열관리",
+        "stocks": "VRT −6.81% · GEV −6.68%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 데이터센터 투자에 노출된 대표주가 함께 내렸습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/VRT/history/ https://finance.yahoo.com/quote/GEV/history/"
+      },
+      {
+        "theme": "메모리·스토리지",
+        "stocks": "MU −4.47% · STX −6.63%",
+        "reason": "12/4 정규장 개별 종목의 전일 종가 대비 수익률. 메모리와 HDD 대표주가 함께 내렸습니다. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/MU/history/ https://finance.yahoo.com/quote/STX/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석: SOX −6.40%와 MU −4.47%는 국내 반도체에 부담이 될 수 있습니다. 개장 후 대형 반도체의 외국인 수급과 원/달러 방향을 함께 확인합니다. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/MU/history/"
+      },
+      {
+        "theme": "데이터센터 전력기기",
+        "stocks": "HD현대일렉트릭 · LS ELECTRIC",
+        "reason": "해석: VRT와 GEV의 동반 하락은 AI 전력 인프라 투자 심리를 점검할 신호입니다. 국내 기업의 신규 수주와 납기에는 개별 계약 자료를 적용합니다. https://finance.yahoo.com/quote/VRT/history/ https://finance.yahoo.com/quote/GEV/history/"
+      },
+      {
+        "theme": "북미 화장품 유통·ODM",
+        "stocks": "아모레퍼시픽 · 코스맥스 · 한국콜마",
+        "reason": "해석: Ulta의 매출 개선은 미국 뷰티 소비의 참고 자료입니다. 국내 업체 반응은 입점 확대와 북미 매출 공개로 확인합니다. https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and"
+      }
+    ],
+    "watch": [
+      "미국 현지 12/5~6 주말 휴장. 다음 정규장 12/7 23:30~12/8 06:00 KST(미국 현지 12/7 09:30~16:00 ET). https://www.nyse.com/trade/hours-calendars",
+      "12/10 04:00 KST FOMC 결정·경제전망, 04:30 기자회견. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "12/10 06:00 KST 이후 브로드컴 FY26 4분기 실적, 07:00 컨퍼런스콜. https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+      "12/10 22:30 KST 미국 11월 CPI. https://www.bls.gov/schedule/news_release/cpi.htm",
+      "보조 출처 · SOX와 VIX 일간 마감 시계열. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/%5EVIX/history/",
+      "보조 출처 · 미국 재무부 공식 일간 금리표와 WSJ의 12/4 시장금리 집계. https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+      "보조 출처 · 미 상원 은행위원장 12/3 자료 보존 요청 서한. https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+    ],
+    "updatedAt": "2026-12-04T22:36:06.811Z"
   }
 ]
