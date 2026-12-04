@@ -595,5 +595,42 @@
     ],
     "createdAt": "2026-12-03T20:33:01.975Z",
     "updatedAt": "2026-12-03T20:33:01.975Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261205-0554-kst-korea-risk-off-us-jobs-ai",
+    "date": "2026-12-05",
+    "title": "워시 이후 시장 추적 — 2026년 12월 5일 한국 반등 단절·미국 고용 충격과 AI 위험 재확대",
+    "summary": "한국 외국인 현물 매수 연속성이 단절되고 양 시장 매도 사이드카가 발동했다. 미국은 고용 약화로 금리와 1월 인상 기대가 낮아졌으나 AI 수익성·공시 불확실성으로 반도체가 급락했다. 고변동성·하방 위험 우세.",
+    "asOf": "2026-12-05 05:54 KST 점검. 한국 12/4 정규장 종가·16:25 언론 집계 수급·15:30 환율, 미국 12/4 정규장 마감 전 Reuters 장중 지수·시장 금리 및 BLS 공식 고용 발표.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 5일\n\n**고변동성·단기 상방 편향에서 하방 위험 우세로 변경.** 한국 외국인 현물 매수 연속성이 단절됐으며 미국의 금리 하락에도 AI 주식이 급락했다. 할인율 외 기업 수익성과 공시 위험의 재평가가 핵심이다.\n\n## 직전 저장 보고서 대비\n\n|지표|12/3 직전 관측|12/4 신규 관측|\n|---|---:|---:|\n|미국 2년물|4.846%|4.788%|\n|미국 10년물|5.068%|5.012%|\n|Fed 12월 50bp 인상 확률|약 5%|약 5%|\n|Fed 1월 추가 인상 확률|70% 초과|65%|\n|S&P 500|장중 -0.02%|장중 -1.42%|\n|Nasdaq|장중 +0.20%|장중 -2.31%|\n|Dow|장중 -0.23%|장중 -0.55%|\n|SOX|장중 +2.8%|장중 5% 초과 하락|\n|KOSPI|5,518.27|5,241.55 (-5.01%)|\n|외국인 KOSPI 현물|+7,470억원|-9,330억원|\n|외국인 KOSPI200 선물|-120억원|+15,640억원|\n|삼성전자|201,000원|188,800원 (-6.07%)|\n|SK하이닉스|1,337,000원|1,253,000원 (-6.28%)|\n|달러/원 15:30|1,321.3원|1,322.7원|\n\n관측 기준 12/5 05:54 KST. 한국 12/4 정규장 종가와 연합뉴스 16:25 집계 수급, 서울 15:30 환율. 수급은 매체별 차이가 있어 KRX 확정값이 아니다. 미국은 12/4 장중 수치로 확정 종가와 공식 CMT는 미확인이다. Reuters가 보도한 당일 2년물·10년물 하락폭은 각각 7.45bp, 6.43bp이며 직전 저장 시장 호가와의 차이를 당일 변화로 간주하지 않는다.\n\n## 검증된 사실 및 해석\n\n- BLS 11월 고용 첫 발표 -6천 명(Reuters 예상 +9만 명), 9~10월 합산 수정 -7.8만 명, 실업률 4.0%. 고용 약화에도 12월 인상 기본 전망은 유지된다. 1월 인상 확률은 Reuters 인용 CME 기준 70%에서 65%로 낮아졌다. 통화완화 전환은 아니다.\n- AI 기업의 매출 목표 미달 가능성과 엔비디아 분기 공시 지연 가능성이 언론에 보도됐다. 실제 목표 미달·공시 지연·회계 위반 확정은 아니다. SOX는 Nasdaq보다 2.69%p 이상 약세를 보였으며 국채금리 하락에도 성장주가 약해 할인율 외 위험이 확대됐음을 시사한다. 비트코인도 장중 5만 달러 부근까지 하락했다.\n- 한국은 KOSPI·KOSDAQ(-5.92%) 동반 매도 사이드카가 발생했다. KOSPI 장중 변동폭은 455.68p다. 외국인은 5거래일 연속 현물 매수 후 매도로 반전했으나 선물은 대규모 매수다. 방향성 매수인지 헤지 청산인지는 불명확하다. 삼성전자와 SK하이닉스의 KOSPI 대비 상대수익률은 각각 -1.06%p, -1.27%p. 기관은 +4,587억원 매수했다. 원화 약세가 제한적이므로 전면적 외화 유동성 위기로 분류하지 않는다.\n\n## 미국·한국 영향 및 후속 점검\n\n미국: 고용 둔화로 추가 긴축 우려는 일부 완화됐으나 AI 수익화 기대와 공시 신뢰 위험이 반등을 제약한다. 한국: 현물 수급 반전과 반도체 상대약세로 기존 상방 편향을 철회한다. 선물 매수 및 제한적인 환율 상승 때문에 중기 하락 추세나 전면적 유동성 위기는 단정하지 않는다.\n\n후속 확인: 12/8~9 FOMC 결정·점도표, 1월 인상 확률, 10년물 5% 부근·공식 CMT, 미국 확정 종가·SOX 상대강도, 엔비디아 실제 SEC 공시·OpenAI 공식 발표, KRX 확정 현선물 수급, 증안펀드 실제 집행, 암호자산 매도와 신용시장 전이.\n\n### 출처\n- [BLS — 고용 공식 발표](https://www.bls.gov/news.release/empsit.nr0.htm)\n- [Reuters — 고용 전망 대비](https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/)\n- [Reuters — 국채·FedWatch](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/)\n- [Reuters — 미국 주식·SOX](https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/)\n- [연합뉴스 — 한국 종가·수급·환율](https://www.yna.co.kr/amp/view/AKR20261204135100008)\n- [Reuters — 공시 지연 가능성](https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/)",
+    "sources": [
+      {
+        "label": "BLS — 고용 공식 발표",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+        "label": "Reuters — 고용 전망 대비",
+        "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
+      },
+      {
+        "label": "Reuters — 국채·FedWatch",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      },
+      {
+        "label": "Reuters — 미국 주식·SOX",
+        "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+      },
+      {
+        "label": "연합뉴스 — 한국 종가·수급·환율",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261204135100008"
+      },
+      {
+        "label": "Reuters — 공시 지연 가능성",
+        "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+      }
+    ],
+    "createdAt": "2026-12-04T20:57:23.444Z",
+    "updatedAt": "2026-12-04T20:57:23.444Z"
   }
 ]
