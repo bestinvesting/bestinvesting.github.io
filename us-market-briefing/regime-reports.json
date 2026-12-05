@@ -632,5 +632,50 @@
     ],
     "createdAt": "2026-12-04T20:57:23.444Z",
     "updatedAt": "2026-12-04T20:57:23.444Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261206-0535-kst-nvidia-nt10q-controls",
+    "date": "2026-12-06",
+    "title": "워시 이후 시장 추적 — 2026년 12월 6일 엔비디아 공시 지연 확정·내부통제 위험 현실화",
+    "summary": "엔비디아가 직전 보고서 작성 후 SEC에 분기보고 지연과 재무보고 내부통제의 중대한 취약점을 공식 통지했다. 하방 위험 우세 레짐을 유지하되 AI 기업 신뢰·위험 프리미엄 부담을 상향한다. 금리 하락은 완충 요인이며 시스템 위기는 미확인이다.",
+    "asOf": "2026-12-06 05:35 KST 점검 기준. 미국 12/4 확정 정규장 종가·Reuters 시장 호가 및 FedWatch, 한국 12/4 종가·16:25 언론 집계 수급·15:30 환율. SEC 지연 통지 접수 12/4 16:45:13 ET(12/5 06:45:13 KST).",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 6일\n\n**판정: 고변동성·하방 위험 우세 유지, AI 기업 공시 신뢰 위험 상향.** 직전 12/5 05:54 KST 보고서에서 가능성으로만 언급한 엔비디아 공시 지연이 이후 실제 SEC 제출로 확인됐고 내부통제의 중대한 취약점까지 공개됐다. 단순 주가 등락이 아니라 기업 위험의 성격 변화가 새 기록의 근거다.\n\n## 1. 직전 관측 대비\n\n| 지표 | 직전 12/5 보고서 | 12/6 점검 |\n|---|---:|---:|\n| 미국 2년물 | 4.788% 장중 | 4.802% 시장 호가 |\n| 미국 10년물 | 5.012% 장중 | 5.014% 시장 호가 |\n| Fed 12월 50bp 인상 확률 | 약 5% | 6% |\n| Fed 1월 추가 인상 확률 | 65% | 63% |\n| S&P 500 | -1.42% 장중 | 7,297.07 (-1.47%) |\n| Nasdaq | -2.31% 장중 | 24,186.78 (-2.37%) |\n| Dow | -0.55% 장중 | 50,760.79 (-0.77%) |\n| SOX | 5% 초과 하락 장중 | -6.4% |\n| KOSPI | 5,241.55 (-5.01%) | 동일 |\n| 외국인 KOSPI 현물 | -9,330억원 | 동일 |\n| 외국인 KOSPI200 선물 | +15,640억원 | 동일 |\n| 삼성전자 | 188,800원 (-6.07%) | 동일 |\n| SK하이닉스 | 1,253,000원 (-6.28%) | 동일 |\n| 달러/원 15:30 | 1,322.7원 | 동일 |\n\n12/6 05:35 KST 점검. 미국 12/4 지수는 Reuters 확정 정규장 종가, 금리는 Reuters 시장 호가(공식 CMT 아님), 정책 확률은 CME 인용 시장 기대. Reuters가 보고한 당일 금리 변동은 2년물 -5.98bp, 10년물 -6.23bp로 직전 저장 호가와의 차이를 일일 변화로 해석하지 않는다. 재무부 직접 조회는 표 수치가 표시되지 않아 공식 12/4 CMT 확인을 유보한다. 한국은 주말 신규 정규장 거래가 없으며 12/4 종가·언론 집계 수급·15:30 환율을 유지한다. KRX 확정 수급은 미확인이다.\n\n## 2. 검증된 신규 사실과 해석\n\n- SEC EDGAR 접수 시각은 12/4 16:45:13 ET(12/5 06:45:13 KST), 직전 보고서 작성 이후다. 엔비디아는 10/25 종료 분기의 Form 10-Q를 기한 내 제출하지 못한다는 NT 10-Q를 제출했고 연장 기간 내 제출할 계획이라고 밝혔다.\n- 회사는 재무보고 내부통제 및 공시통제의 중대한 취약점을 인정했다. 2026 회계연도 연차보고서에 담긴 경영진의 내부통제 유효성 판단, PwC의 해당 내부통제 평가, 일부 이전 공시통제 유효성 판단에 더는 의존해서는 안 된다고 밝혔다. 대만의 통제 대상 제품 출하 및 의회 청문회 이후 공시도 재검토 중이다.\n- 회사는 기존 재무제표에 오류가 발생한 것은 아니라고 설명했다. 기존 재무제표 전체에 대한 감사의견 철회, 재무제표 재작성, 수출규제 위반 확정 또는 회계 부정 확정으로 해석하지 않는다. SEC의 접수 자체도 회사 주장에 대한 규제당국의 검증을 의미하지 않는다.\n- Reuters 기준 엔비디아 정규장 약 -7.8%, 발표 뒤 시간외 약 -3.5%(별도 관측치). SOX는 Nasdaq 대비 -4.03%p로 직전 장중 관측의 -2.69%p 이상 약세보다 상대약세가 확실해졌다. 미국 금리와 추가 인상 확률이 완화됐는데도 반도체 매도가 심화된 것은 할인율 이외의 기업 신뢰·수익성 위험 확대와 일치한다. OpenAI 매출 목표 관련 보도는 여전히 확정 실적이 아니다.\n\n## 3. 미국·한국 영향 및 후속 확인\n\n미국: AI 기업의 실적 자체뿐 아니라 공시 신뢰, 지배구조 및 수출규제 관련 위험 프리미엄이 주요 변수다. 고용 둔화에 따른 추가 긴축 기대 완화는 일부 완충하지만 12월 25bp 인상 기본 전망과 10년물 5% 부근 부담은 유지된다. 전체 금융시스템 위험으로 단정하지 않는다.\n\n한국: 12/7 개장 시 미국 반도체 급락과 장 마감 후 공식 공시가 함께 반영될 수 있다. 삼성전자·SK하이닉스에 대한 단기 투자심리 부담은 커졌으나 실제 메모리 주문 감소나 실적 악화가 확인된 것은 아니다. 외국인 현물 매도와 선물 대규모 매수의 괴리, 원화 약세 제한을 고려해 전면적인 유동성 위기로 분류하지 않는다. 기존 고변동성·하방 위험 우세 판단을 유지한다.\n\n후속 확인: 12/7 한국 외국인 현선물과 반도체 상대강도, 원달러 환율, 12/8~9 FOMC 결정·점도표 및 FedWatch, 엔비디아 연장 기간 내 10-Q 제출 및 내부통제 개선·출하 재검토 결과, AI 관련 신용스프레드·증안펀드 집행. 주말에 추가 주가·수급이 발생한 것으로 해석하지 않는다.\n\n### 출처\n- [SEC — 접수 시각](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm)\n- [SEC — NVIDIA NT 10-Q 원문](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)\n- [Reuters — 공시 지연 확정 및 시간외](https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/)\n- [Reuters — 미국 확정 종가·SOX](https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/)\n- [Reuters — 국채 시장 호가·FedWatch](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/)\n- [연합뉴스 — 한국 종가·수급·환율](https://www.yna.co.kr/amp/view/AKR20261204135100008)\n- [미 재무부 — CMT 조회](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve)\n- [Reuters — 다음 주 FOMC 전망](https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/)",
+    "sources": [
+      {
+        "label": "SEC — 접수 시각",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+      },
+      {
+        "label": "SEC — NVIDIA NT 10-Q 원문",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      },
+      {
+        "label": "Reuters — 공시 지연 확정 및 시간외",
+        "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+      },
+      {
+        "label": "Reuters — 미국 확정 종가·SOX",
+        "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+      },
+      {
+        "label": "Reuters — 국채 시장 호가·FedWatch",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      },
+      {
+        "label": "연합뉴스 — 한국 종가·수급·환율",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261204135100008"
+      },
+      {
+        "label": "미 재무부 — CMT 조회",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+      },
+      {
+        "label": "Reuters — 다음 주 FOMC 전망",
+        "url": "https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/"
+      }
+    ],
+    "createdAt": "2026-12-05T20:36:54.626Z",
+    "updatedAt": "2026-12-05T20:36:54.626Z"
   }
 ]
