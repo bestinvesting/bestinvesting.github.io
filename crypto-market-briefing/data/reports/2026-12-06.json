@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-06",
+  "demo": false,
+  "eyebrow": "MARKET REPORT · 2026.12.06",
+  "title": "새 암호 공동성명: 발견된 약점과 아직 입증되지 않은 공격",
+  "summary": "공동성명이 기존 이론 연구와 별개의 발견을 설명하면서 확인 범위가 넓어졌습니다. 세부 방법이 비공개인 만큼 자산별 위험은 후속 검증을 기다려야 합니다.",
+  "takeaway": "취약점 발견 설명과 실제 공격 입증은 구분하고, 가격 차이는 ETF 수급과 별도로 확인합니다.",
+  "metrics": [
+    {
+      "name": "BITCOIN",
+      "symbol": "BTC / USD",
+      "value": "$43,622.67",
+      "change": "−5.04% · 24h · 07:31 KST",
+      "tone": "down",
+      "source": 0
+    },
+    {
+      "name": "ETHEREUM",
+      "symbol": "ETH / USD",
+      "value": "$1,340.33",
+      "change": "−4.65% · 24h · 07:31 KST",
+      "tone": "down",
+      "source": 1
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "미국12/4 · 최근 정규장",
+      "value": "24,186.78",
+      "change": "−2.37% · 12/3 종가 대비",
+      "tone": "down",
+      "source": 4
+    },
+    {
+      "name": "US 2Y",
+      "symbol": "12/4 · WSJ 장중 / 휴장",
+      "value": "4.802%",
+      "change": "−5.4bp · 보도 전일 대비",
+      "tone": "down",
+      "source": 5
+    },
+    {
+      "name": "US 10Y",
+      "symbol": "12/4 · WSJ 장중 / 휴장",
+      "value": "5.025%",
+      "change": "−4.8bp · 보도 전일 대비",
+      "tone": "down",
+      "source": 5
+    },
+    {
+      "name": "DXY",
+      "symbol": "12/4 · 공급자 CFD / 휴장",
+      "value": "104.90",
+      "change": "−0.13% · 공급자 전일 대비",
+      "tone": "down",
+      "source": 6
+    },
+    {
+      "name": "김치 프리미엄",
+      "symbol": "BTC · Upbit / Coinbase",
+      "value": "+4.64%",
+      "change": "07:31 KST · 전일비 미집계",
+      "source": 9
+    }
+  ],
+  "issues": [
+    {
+      "category": "거시·주말 기준",
+      "title": "미국 휴장, 코인 연속거래와 구분",
+      "highlights": [
+        "최근 나스닥12/4 −2.37%",
+        "BTC −5.04% · ETH −4.65% / 24h"
+      ],
+      "fact": "미국 최근 정규장 나스닥은24,186.78입니다. 미국 주식·ETF는 주말 휴장이고 코인은 계속 거래됩니다.",
+      "change": "코인24시간 낙폭은 직전 발행보다 작지만 관측창이 달라 당일 반등이나 저점 확인을 뜻하지 않습니다.",
+      "impact": "해석: 금리·달러의 금요일 수치를 주말 신규 완화로 해석하지 않습니다. 서로 다른 시장의 수익률 기간을 구분합니다.",
+      "sources": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        12
+      ]
+    },
+    {
+      "category": "정책·보안 신뢰",
+      "title": "새 공동성명과 실제 공격 증거의 경계",
+      "highlights": [
+        "일부 암호 약점 발견 설명",
+        "기존 격자암호 논문과 별개",
+        "기업 설명: NIST PQC 영향 없음"
+      ],
+      "fact": "두 기업은 일부 암호의 수학적 약점을 발견했고 NIST 양자내성 표준에는 영향이 없으며 즉각적인 공중 위협은 아니라고 밝혔습니다.",
+      "change": "이 설명은 기존 격자암호 논문과 별개입니다. 전환 시점은 자사2027년 상반기로 제시했습니다.",
+      "impact": "해석: 방법과 정확한 발견일이 비공개여서 비트코인 공격 실증이나 안전 보장으로 확대할 수 없습니다. 성명과 가격 사이의 고유 인과도 미확인입니다.",
+      "sources": [
+        15,
+        17
+      ]
+    },
+    {
+      "category": "현물 수급",
+      "title": "12/4 ETF도 순유출, 주말 흐름과 구분",
+      "highlights": [
+        "BTC ETF −$535.7M",
+        "ETH ETF −$70.0M · 12/4"
+      ],
+      "fact": "Farside12/4 상품별 입력 합계는 BTC−535.7M달러, ETH−70.0M달러입니다.",
+      "change": "직전 발행에서 미입력이던12/4 값이 채워졌습니다. 12/3 ETH는 일부 미입력으로 남아 있습니다.",
+      "impact": "해석: ETF 약세는 확인되지만 금요일 집계를 주말 신규 유출로 표시하지 않습니다. 코인 상대강도도 실제 자금 이동과 다릅니다.",
+      "sources": [
+        7,
+        8
+      ]
+    }
+  ],
+  "story": [
+    {
+      "label": "MACRO & POLICY",
+      "title": "휴장 중 미국 지표는 금요일 기준",
+      "body": "최근 미국 정규장의 기술주 약세·금리 하락과 주말 코인 거래를 분리합니다. 달러 자료의 관측 갱신도 새 거래일 움직임으로 보지 않습니다.",
+      "note": "미국12/4 정규장·WSJ 장중·DXY 공급자 일일"
+    },
+    {
+      "label": "CRYPTO RESPONSE",
+      "title": "확인 범위가 넓어져도 공격 입증과는 거리",
+      "body": "새 성명이 추가됐지만 공개된 방법이 없어 비트코인 공격 여부는 미확인입니다. ETF 순유출을 확인했고 섹터 순환은 관찰 종목 간 상대강도만 표시합니다.",
+      "note": "공동성명12/5 · ETF12/4 · Coinbase12/6 07:31 KST"
+    }
+  ],
+  "spotlight": null,
+  "rotation": {
+    "title": "관찰 종목 간 상대강도 차이",
+    "note": "Coinbase 동일 공급자07:31 KST 수신·각 stats24시간 창. BTC·ETH 하락과 SOL·XRP 상승의 차이만 확인. 섹터 전체 순위·실제 자금 유입·안전성 판단 아님. 출처는SOL·XRP 공식 API.",
+    "rows": [
+      {
+        "asset": "SOL",
+        "role": "관찰 종목 사례",
+        "price": "$56.89",
+        "change": "+0.83% · 24h",
+        "relative": "BTC·ETH 대비 상대강세 · 이동 자금 미확인"
+      },
+      {
+        "asset": "XRP",
+        "role": "관찰 종목 사례",
+        "price": "$0.7381",
+        "change": "+1.55% · 24h",
+        "relative": "BTC·ETH 대비 상대강세 · 이동 자금 미확인"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "공개 검증·운영 공지",
+      "text": "성명의 후속 기술 자료와 개발자·거래소 공식 대응을 확인합니다. 약점 발견·실제 공격·거래 기능 장애를 각각 구분합니다."
+    },
+    {
+      "title": "다음 실제 ETF 거래일",
+      "text": "주말에는 신규 미국 현물ETF 거래일을 만들지 않습니다. 다음 집계에서 순유출 지속 여부와12/3 ETH 누락 상품을 확인합니다."
+    },
+    {
+      "title": "상대강도와 기준환율",
+      "text": "SOL·XRP의 상대강도가 유지되는지 재관측합니다. 김치 프리미엄은 주말 기준환율 참고값이며 동일 시각 전일비는 미집계입니다."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coinbase Exchange · BTC-USD 24시간 통계",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+      "asOf": "2026-12-05T22:31:57.659448+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Coinbase Exchange · ETH-USD 24시간 통계",
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+      "asOf": "2026-12-05T22:31:57.646815+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Coinbase Exchange · SOL-USD 24시간 통계",
+      "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+      "asOf": "2026-12-05T22:31:57.644494+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Coinbase Exchange · XRP-USD 24시간 통계",
+      "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+      "asOf": "2026-12-05T22:31:57.663140+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Nasdaq 공식 · NASDAQ Composite (COMP)",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+      "asOf": "12/6 조회 · 최근 미국 정규장2026-12-04 16:00 EST / 한국12/5 06:00 KST · 종가24,186.78·전일24,773.02 대비 계산−2.37% · 주말 휴장"
+    },
+    {
+      "title": "WSJ · 12/4 미 국채 장중 보도",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+      "asOf": "12/6 재조회 · 최근 거래일12/4 WSJ 장중 요약2년4.802% −5.4bp·10년5.025% −4.8bp · 정확한 관측시각 미표기·종가 아님 · 주말 신규 거래값 아님"
+    },
+    {
+      "title": "Investing.com · DXY 일일 자료",
+      "url": "https://kr.investing.com/indices/usdollar-historical-data",
+      "asOf": "12/6 07:33 KST 조회 · 12/4 공급자 CFD 일일 종가104.90·−0.13% · 현재표12/3 105.04 · 직전 발행104.95는 당시 관측값으로 보존"
+    },
+    {
+      "title": "Farside · BTC ETF 수급",
+      "url": "https://farside.co.uk/btc/",
+      "asOf": "12/6 07:33 KST 조회 · 12/4 BTC ETF−$535.7M · 상품별 입력 완료 · 주말 신규 수급 아님"
+    },
+    {
+      "title": "Farside · ETH ETF 수급",
+      "url": "https://farside.co.uk/eth/",
+      "asOf": "12/6 07:33 KST 조회 · 12/4 ETH ETF−$70.0M · 상품별 입력 완료 · 12/3 EZET 미입력 유지"
+    },
+    {
+      "title": "Upbit · BTC/KRW 체결가",
+      "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+      "asOf": "2026-12-05T22:31:53.661000+00:00 체결 · 60,252,000 KRW"
+    },
+    {
+      "title": "Coinbase Exchange · BTC/USD 체결가",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "asOf": "2026-12-05T22:31:56.677835002Z 체결 · $43625.47 USD"
+    },
+    {
+      "title": "Frankfurter · USD/KRW 기준환율",
+      "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+      "asOf": "2026-12-04 기준 · USD/KRW 1319.85 · 주말 기준환율 참고값·실시간 아님"
+    },
+    {
+      "title": "NYSE 공식 · 휴장·거래시간",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "asOf": "미국12/5~6 주말 휴장 · 최근 정규장12/4 16:00 EST 종료 · 다음 정규장12/7 예정"
+    },
+    {
+      "title": "미 노동통계국 · 11월 고용 원문",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "asOf": "2026-12-04 08:30 EST / 22:30 KST 발표 · 비농업−6천명, 실업률4.0% · 월간 잠정치"
+    },
+    {
+      "title": "Cloudflare 공식 · 암호 연구 설명 및12/3 추가 안내",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "asOf": "12/5 조회 · 12/1 본문·12/3 추가 안내 · 이론 연구 설명·전환 시한 단축 · 기업 입장"
+    },
+    {
+      "title": "OpenAI 공식 · Anthropic과 암호 관련 공동성명",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "asOf": "2026-12-05 원문 · 12/6 07:34 KST 조회 · 일부 암호 약점·NIST PQC 표준 영향 없음·즉각적 공중 위협 아님이라는 기업 설명 · 방법·정확한 발견일 미공개"
+    },
+    {
+      "title": "AP · 12/4 미국 지수 마감",
+      "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "asOf": "미국2026-12-04 정규장 · 나스닥24,186.78·−586.24p · AI주 약세·금리 하락 보도"
+    },
+    {
+      "title": "Anthropic 공식 · 암호 관련 공동성명",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "asOf": "2026-12-05 원문 · 12/6 07:34 KST 조회 · OpenAI와 동일 공동성명 · 기존 격자암호 논문과 별개·자사 전환2027상반기 목표"
+    }
+  ],
+  "publishedAt": "2026-12-05T22:33:50.493120+00:00",
+  "dataNote": "크립토2026-12-06 07:31:57~59 KST 수신 · Coinbase stats.last/open 공급자24시간 창, UTC일간 변화 아님. 미국12/5~6 주말 휴장, 최근 정규장12/4 16:00 EST / 한국12/5 06:00 KST 종료. Nasdaq 공식12/4 종가24,186.78·−586.24p·−2.37% 재확인. 전일 종가24,773.02는 이전 거래일 기록 기준이며 현재 Previous Close 필드는 주말에 같은12/4 종가를 표시하므로 차감하지 않음. 금리는12/4 WSJ 장중 요약2년4.802%·−5.4bp,10년5.025%·−4.8bp; 정확시각 미표기·종가 아님. 미 재무부12/4 공식 일일 표는 로딩 상태로 미확인. DXY12/4 공급자 CFD 일일104.90·−0.13%로 새 조회값을 표시하며 이전 발행104.95는 당시 기록으로 보존. ETF12/4 BTC−535.7M·ETH−70.0M달러 입력 완료;12/3 ETH EZET미입력 유지. 김치 프리미엄=60,252,000 KRW/($43625.47 USD×2026-12-04 기준 USD/KRW 1319.85)−1=+4.64%. 국내 2026-12-05T22:31:53.661000+00:00·해외 2026-12-05T22:31:56.677835002Z 체결(약3.02초 차이). USD/USDT 혼용 없음. 주말 기준환율 참고값·비용 미반영, 전일 동일 시각 관측 부재로 전일비 미집계. 현재 공식 API 출처[0~3,9~11], 미국·ETF·성명 출처는 각각 표기된 날짜 기준.",
+  "limitations": [
+    "현재 코인24시간 창과 미국 금요일 정규장·장중 금리·일일 달러·ETF 거래일은 기간이 다릅니다.",
+    "금리 공식 일일치와 WSJ 정확한 관측시각은 미확인입니다. 보도 장중값을 종가로 표시하지 않았습니다.",
+    "공동성명은 기업 설명이며 방법·정확한 발견일이 비공개입니다. 특정 암호자산 공격 실증이나 안전 보장으로 확대하지 않았습니다.",
+    "ETF12/4 수급은 금요일 자료이고12/3 ETH는EZET미입력 상태입니다.",
+    "SOL·XRP는 개별 상대강도 사례로 추적된 자금 이동·섹터 순위가 아닙니다. 김치 프리미엄은 주말 기준환율 참고값·전일비 미집계입니다."
+  ],
+  "reportType": "market",
+  "reportSections": [
+    {
+      "title": "거시·수급와 신뢰 문제",
+      "body": "미국은 주말 휴장이고 코인은 연속 거래 중입니다. 최근 ETF 순유출과 가격 하락은 관측 사실이나 보안 성명의 단일 인과로 확정할 수 없습니다."
+    },
+    {
+      "title": "새로 확인된 설명과 공개 한계",
+      "body": "두 기업은 일부 암호 약점 발견을 밝혔고 기존 격자암호 논문과 별개라고 설명했습니다. NIST 양자내성 표준에는 영향이 없다는 기업 입장이지만, 방법이 비공개여서 특정 자산의 공격 가능성을 독립 판정할 수 없습니다."
+    },
+    {
+      "title": "가설·반증·조건",
+      "body": "해석 가설은 기술적 불확실성이 수요에 부담을 줄 수 있다는 것입니다. 독립 검증과 안정적인 운영·수급 개선이 동반되면 이를 낮춰 평가하고, 재현 가능한 공격이나 실제 장애가 확인되면 재평가합니다. 현재 두 조건 모두 확정하지 않습니다."
+    }
+  ]
+}
