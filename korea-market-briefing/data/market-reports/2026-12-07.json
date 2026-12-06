@@ -1,0 +1,90 @@
+{
+  "id": "kospi200-daily-2026-12-07",
+  "reportType": "daily",
+  "date": "2026-12-07",
+  "title": "KOSPI200 Daily Report — 2026년 12월 7일",
+  "summary": "국내 금요일 갭 반전 뒤 미국 반도체 추가 급락. 주말 엔비디아 발언과 FOMC·만기·CPI를 구분하며 장초 회복·오후 수급 조건을 점검합니다.",
+  "asOf": "국내·미국 현지 12/4 완료장 / 주말 현지 12/6 Reuters / 12/7 05:59 KST 자료 확인, 오늘 장전 호가 미확인",
+  "publishedAt": "2026-12-06T21:00:32Z",
+  "originalCreatedAt": "2026-12-06T21:00:32Z",
+  "notice": "한국 정상 거래일. 미국 최근 완료장은 12/4이며 주말 신규 종가 없음. OI·스큐·RV 괴리·장전 NDF 미확인. 07:30 시황과 별도.",
+  "sources": [
+    {
+      "title": "cal",
+      "url": "https://traderda.com/market/market-holidays",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "krx",
+      "url": "https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "kr",
+      "url": "https://www.yna.co.kr/view/AKR20261204137400008",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "flow",
+      "url": "https://www.yna.co.kr/view/AKR20261204125100008",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "vk",
+      "url": "https://www.yna.co.kr/view/AKR20261204078651008?section=economy%2Feconomic-policy",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "us",
+      "url": "https://www.investing.com/news/economy-news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-5066825",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "jobs",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "weekend",
+      "url": "https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "fx",
+      "url": "https://www.yna.co.kr/view/AKR20261204127400002",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "rates",
+      "url": "https://www.yna.co.kr/view/AKR20261204140651008?section=market-plus%2Fbond",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "fed",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "contract",
+      "url": "https://global.krx.co.kr/contents/GLB/02/0201/0201040201/GLB0201040201.jsp",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "bls",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "prev",
+      "url": "https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-04.json",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    },
+    {
+      "title": "weekly",
+      "url": "https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-06.json",
+      "asOf": "12/7 장전 열람; 수치 기준일·시각·상태는 본문 참조"
+    }
+  ],
+  "body": "# KOSPI200 Daily Report — 2026년 12월 7일\n\n**오늘 정상 거래일, 현물 정규장 09:00~15:30.** KRX 시간 공지와 KRX 기반 거래일 캘린더를 대조했습니다. 수능 지연은 오늘 적용되지 않습니다. [KRX](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm) · [거래일](https://traderda.com/market/market-holidays)\n\n자료 확인 **12/7 05:59 KST**. 국내·미국의 최근 완료장은 모두 **현지 12/4**입니다. 주말 새 미국 정규장 종가가 있는 것처럼 쓰지 않습니다. 오늘 야간선물·NDF·장전 호가는 미확인입니다.\n\n## P1·P2 | 핵심 3개 — 사실 → 해석 → 검증\n\n1. **국내 매수 흡수력의 지속성이 훼손됐습니다.** 12/4 KOSPI200 **875.36p 개장→812.65p 마감**, 전일 대비 **-45.08p**, 시가 대비 **-62.71p**(시세표로 계산). 같은 날 **15:35 KRX·인포맥스 인용 집계**의 KOSPI 현물은 외국인 **-9,264.8억원**, 기관 **+4,633.4억원**, 개인 **-4,441.6억원**입니다. → 기관 순매수만으로 오후 하락을 막지 못했습니다. 오늘은 갭 방향보다 시가 이후 외국인·기관 및 반도체의 회복 동조를 검증합니다. 수급은 해당 시점 집계이며 장후 확정치가 아닙니다. [가격](https://www.yna.co.kr/view/AKR20261204137400008) · [수급](https://www.yna.co.kr/view/AKR20261204125100008)\n\n2. **국내장 종료 뒤 미국 반도체 충격이 추가됐습니다.** 현지 **12/4 완료장**, Reuters 마감 보도는 S&P500 **-1.47%**, Nasdaq **-2.37%**, SOX **-6.4%**, 엔비디아 **-7.8%**입니다. 미국 **11월 비농업 고용 -6,000명·실업률 4.0%**도 국내 금요일 정규장 후 발표됐습니다. → 미국 고용 결과를 한국 금요일 급락의 원인으로 소급하지 않습니다. 오늘 갭에 추가 반영될 악재와 이미 반영된 AI 우려를 구분하고, 하락 갭 이후 반전 여부도 열어둡니다. [Reuters 마감 전재](https://www.investing.com/news/economy-news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-5066825) · [BLS 공식](https://www.bls.gov/news.release/empsit.nr0.htm)\n\n3. **주말에도 엔비디아 관련 불확실성은 남았습니다.** 현지 **12/6 Reuters**는 미 법무장관이 엔비디아에 대한 조사 진행을 언급했다고 보도했습니다. 다만 그는 잠재적 범죄 때문이 아니라 회사와 거래 상대의 성격 때문이라고 설명했습니다. → 조사 언급을 혐의 확정·새 제재로 확대 해석하지 않습니다. 새로운 공식 조치와 주가 반응이 동반되는지 확인합니다. [주말 원문](https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/)\n\n12/4 서울 **15:30 원·달러 1,322.7원(+1.4원)**, 국고 **3년 3.741%(-2.5bp)** 마감입니다. 주식 급락과 함께 금리가 내린 만큼 ‘금리 하락=주식 호재’는 가설 검증이 필요합니다. 미국 금리의 최신 확정 종가 변화는 이번 확인에서 미대조입니다. [환율](https://www.yna.co.kr/view/AKR20261204127400002) · [국내 금리](https://www.yna.co.kr/view/AKR20261204140651008?section=market-plus%2Fbond)\n\n### 시장구조·자료 한계\n\n12/4 VKOSPI **48.71(+1.68p)**는 KRX 인용 보도로 확인했습니다. 12월물 선물 **813.30p**와 현물 **812.65p**의 종가차 **+0.65p**는 종료시각이 달라 동시점 베이시스가 아닙니다. [VKOSPI](https://www.yna.co.kr/view/AKR20261204078651008?section=economy%2Feconomic-policy) · [시세표](https://www.yna.co.kr/view/AKR20261204137400008)\n\n최신 OI·풋콜·스큐·IV 기간구조·동일 기간 RV 괴리, 투자자별 옵션 델타·프로그램 확정치는 미확인입니다. 딜러 감마·핀 가격·헤지 방향을 만들지 않습니다. 업종·종합점수 N/A.\n\n## P3·P4 | 직전 가설: 수정 / 주간호 원칙 유지\n\n- **One-line Thesis:** [직전 Daily](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-04.json)의 흡수력 강화는 지속성 확인에 실패. [주간호](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-06.json)의 갭·장중 분리와 반등 확신 보류를 유지합니다.\n- **Variant View:** 큰 하락 갭도 장중 추가 하락의 충분조건은 아닙니다.\n- **Blind Spot:** 국내 금요일과 미국 이후 하락의 악재 중복 반영 정도는 미분해입니다.\n- **Thesis Invalidation:** 반도체·현선물 매수 동조와 오후 회복이 지속되면 하방 경계를 완화합니다.\n\nMY ORIGINAL VIEW v1: 수급 회복이면 반등, 현선물 충돌이면 혼조, 시가 이탈·외국인 매도 확대면 하방 재시험. FALSIFY: 악재 중복 계산·정책/자사주 흡수력 과소평가·장전 시세 오독이 실패 경로입니다. CROWD VIEW: 미수집. MY REVISED VIEW v2: 반등 지속 확신은 보류하되 장초 반전 가능성은 함께 검증. 통계 확률은 미산출입니다.\n\n## P5 | 장중 확인 조건 — 전략가설, 주문 아님\n\n- **갭·장초 추세/반전:** 첫 15분 시가·VWAP 회복/이탈, 삼성전자·SK하이닉스 동조와 외국인 현선물을 함께 확인합니다.\n- **오전→오후·변동성 돌파:** 당일 첫 범위 돌파에 거래·수급이 붙는지 확인하고, 오후에는 환율·기관 세부주체를 재판정합니다. 금요일 대형 진폭을 고정 돌파폭으로 복제하지 않습니다.\n- **종가·옵션 헤지:** 14:30 이후 비차익·선물·롤 흐름을 분리합니다. 만기 접근 거래를 신규 방향성 수요로 단정하지 않습니다.\n\n판단은 **Neutral·조건 확인 전**. 계좌·비용·검증 성과 없이 주문·수량·목표가·승률을 제시하지 않습니다.\n\n## 이벤트 — 한국시간\n\n- **12/8~9 현지 FOMC:** 결과는 **12/10 새벽** 국내장 입력. [연준](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)\n- **12/10 국내 12월물 선물 최종거래일:** 해당 계약 **15:20 종료**, 정상일 거래시간과 구분. [KRX 명세](https://global.krx.co.kr/contents/GLB/02/0201/0201040201/GLB0201040201.jsp)\n- **12/10 22:30 미국 11월 CPI:** 현지 08:30 EST, 국내 만기 정규장 후 발표. [BLS](https://www.bls.gov/schedule/2026/12_sched.htm)\n\n기존 07:30 일일 시황과 별도인 전략 연구·의사결정 보조 자료입니다.\n",
+  "originalBody": "# KOSPI200 Daily Report — 2026년 12월 7일\n\n**오늘 정상 거래일, 현물 정규장 09:00~15:30.** KRX 시간 공지와 KRX 기반 거래일 캘린더를 대조했습니다. 수능 지연은 오늘 적용되지 않습니다. [KRX](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm) · [거래일](https://traderda.com/market/market-holidays)\n\n자료 확인 **12/7 05:59 KST**. 국내·미국의 최근 완료장은 모두 **현지 12/4**입니다. 주말 새 미국 정규장 종가가 있는 것처럼 쓰지 않습니다. 오늘 야간선물·NDF·장전 호가는 미확인입니다.\n\n## P1·P2 | 핵심 3개 — 사실 → 해석 → 검증\n\n1. **국내 매수 흡수력의 지속성이 훼손됐습니다.** 12/4 KOSPI200 **875.36p 개장→812.65p 마감**, 전일 대비 **-45.08p**, 시가 대비 **-62.71p**(시세표로 계산). 같은 날 **15:35 KRX·인포맥스 인용 집계**의 KOSPI 현물은 외국인 **-9,264.8억원**, 기관 **+4,633.4억원**, 개인 **-4,441.6억원**입니다. → 기관 순매수만으로 오후 하락을 막지 못했습니다. 오늘은 갭 방향보다 시가 이후 외국인·기관 및 반도체의 회복 동조를 검증합니다. 수급은 해당 시점 집계이며 장후 확정치가 아닙니다. [가격](https://www.yna.co.kr/view/AKR20261204137400008) · [수급](https://www.yna.co.kr/view/AKR20261204125100008)\n\n2. **국내장 종료 뒤 미국 반도체 충격이 추가됐습니다.** 현지 **12/4 완료장**, Reuters 마감 보도는 S&P500 **-1.47%**, Nasdaq **-2.37%**, SOX **-6.4%**, 엔비디아 **-7.8%**입니다. 미국 **11월 비농업 고용 -6,000명·실업률 4.0%**도 국내 금요일 정규장 후 발표됐습니다. → 미국 고용 결과를 한국 금요일 급락의 원인으로 소급하지 않습니다. 오늘 갭에 추가 반영될 악재와 이미 반영된 AI 우려를 구분하고, 하락 갭 이후 반전 여부도 열어둡니다. [Reuters 마감 전재](https://www.investing.com/news/economy-news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-5066825) · [BLS 공식](https://www.bls.gov/news.release/empsit.nr0.htm)\n\n3. **주말에도 엔비디아 관련 불확실성은 남았습니다.** 현지 **12/6 Reuters**는 미 법무장관이 엔비디아에 대한 조사 진행을 언급했다고 보도했습니다. 다만 그는 잠재적 범죄 때문이 아니라 회사와 거래 상대의 성격 때문이라고 설명했습니다. → 조사 언급을 혐의 확정·새 제재로 확대 해석하지 않습니다. 새로운 공식 조치와 주가 반응이 동반되는지 확인합니다. [주말 원문](https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/)\n\n12/4 서울 **15:30 원·달러 1,322.7원(+1.4원)**, 국고 **3년 3.741%(-2.5bp)** 마감입니다. 주식 급락과 함께 금리가 내린 만큼 ‘금리 하락=주식 호재’는 가설 검증이 필요합니다. 미국 금리의 최신 확정 종가 변화는 이번 확인에서 미대조입니다. [환율](https://www.yna.co.kr/view/AKR20261204127400002) · [국내 금리](https://www.yna.co.kr/view/AKR20261204140651008?section=market-plus%2Fbond)\n\n### 시장구조·자료 한계\n\n12/4 VKOSPI **48.71(+1.68p)**는 KRX 인용 보도로 확인했습니다. 12월물 선물 **813.30p**와 현물 **812.65p**의 종가차 **+0.65p**는 종료시각이 달라 동시점 베이시스가 아닙니다. [VKOSPI](https://www.yna.co.kr/view/AKR20261204078651008?section=economy%2Feconomic-policy) · [시세표](https://www.yna.co.kr/view/AKR20261204137400008)\n\n최신 OI·풋콜·스큐·IV 기간구조·동일 기간 RV 괴리, 투자자별 옵션 델타·프로그램 확정치는 미확인입니다. 딜러 감마·핀 가격·헤지 방향을 만들지 않습니다. 업종·종합점수 N/A.\n\n## P3·P4 | 직전 가설: 수정 / 주간호 원칙 유지\n\n- **One-line Thesis:** [직전 Daily](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-04.json)의 흡수력 강화는 지속성 확인에 실패. [주간호](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-06.json)의 갭·장중 분리와 반등 확신 보류를 유지합니다.\n- **Variant View:** 큰 하락 갭도 장중 추가 하락의 충분조건은 아닙니다.\n- **Blind Spot:** 국내 금요일과 미국 이후 하락의 악재 중복 반영 정도는 미분해입니다.\n- **Thesis Invalidation:** 반도체·현선물 매수 동조와 오후 회복이 지속되면 하방 경계를 완화합니다.\n\nMY ORIGINAL VIEW v1: 수급 회복이면 반등, 현선물 충돌이면 혼조, 시가 이탈·외국인 매도 확대면 하방 재시험. FALSIFY: 악재 중복 계산·정책/자사주 흡수력 과소평가·장전 시세 오독이 실패 경로입니다. CROWD VIEW: 미수집. MY REVISED VIEW v2: 반등 지속 확신은 보류하되 장초 반전 가능성은 함께 검증. 통계 확률은 미산출입니다.\n\n## P5 | 장중 확인 조건 — 전략가설, 주문 아님\n\n- **갭·장초 추세/반전:** 첫 15분 시가·VWAP 회복/이탈, 삼성전자·SK하이닉스 동조와 외국인 현선물을 함께 확인합니다.\n- **오전→오후·변동성 돌파:** 당일 첫 범위 돌파에 거래·수급이 붙는지 확인하고, 오후에는 환율·기관 세부주체를 재판정합니다. 금요일 대형 진폭을 고정 돌파폭으로 복제하지 않습니다.\n- **종가·옵션 헤지:** 14:30 이후 비차익·선물·롤 흐름을 분리합니다. 만기 접근 거래를 신규 방향성 수요로 단정하지 않습니다.\n\n판단은 **Neutral·조건 확인 전**. 계좌·비용·검증 성과 없이 주문·수량·목표가·승률을 제시하지 않습니다.\n\n## 이벤트 — 한국시간\n\n- **12/8~9 현지 FOMC:** 결과는 **12/10 새벽** 국내장 입력. [연준](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)\n- **12/10 국내 12월물 선물 최종거래일:** 해당 계약 **15:20 종료**, 정상일 거래시간과 구분. [KRX 명세](https://global.krx.co.kr/contents/GLB/02/0201/0201040201/GLB0201040201.jsp)\n- **12/10 22:30 미국 11월 CPI:** 현지 08:30 EST, 국내 만기 정규장 후 발표. [BLS](https://www.bls.gov/schedule/2026/12_sched.htm)\n\n기존 07:30 일일 시황과 별도인 전략 연구·의사결정 보조 자료입니다.\n"
+}
