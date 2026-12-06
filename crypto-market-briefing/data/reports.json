@@ -1,5 +1,256 @@
 [
   {
+    "date": "2026-12-07",
+    "demo": false,
+    "eyebrow": "2026.12.07 · 월요일 / 07:35 KST 관측",
+    "title": "BTC·ETH 동반 반등,\n현물 수요 확인은 미국 정규장 재개 이후",
+    "summary": "07:35 KST 공급자24시간 기준 BTC는7.33%, ETH는8.32% 상승해 직전 관측의 약세에서 반등했습니다. SOL·XRP도 올랐지만 미국 정규장 재개 전이어서 최신 ETF 수급은12월4일 순유출 그대로입니다. 보안 관련 공동성명의 설명과 실제 공개 검증을 구분하며 가격 반등만으로 위험 해소를 확정하지 않습니다.",
+    "takeaway": "가격은 반등했지만 신규 ETF 유입은 아직 확인할 수 없습니다. 정규장 재개 후 수요와 후속 검증을 확인합니다.",
+    "metrics": [
+      {
+        "name": "BITCOIN",
+        "symbol": "BTC / USD",
+        "value": "$45,975.01",
+        "change": "+7.33% · 24h · 07:35 KST",
+        "tone": "up",
+        "source": 0
+      },
+      {
+        "name": "ETHEREUM",
+        "symbol": "ETH / USD",
+        "value": "$1,428.68",
+        "change": "+8.32% · 24h · 07:35 KST",
+        "tone": "up",
+        "source": 1
+      },
+      {
+        "name": "NASDAQ",
+        "symbol": "미국12/4 · 최근 정규장",
+        "value": "24,186.78",
+        "change": "−2.37% · 12/3 종가 대비",
+        "tone": "down",
+        "source": 4
+      },
+      {
+        "name": "US 2Y",
+        "symbol": "12/4 · WSJ 장중 / 휴장",
+        "value": "4.802%",
+        "change": "−5.4bp · 보도 전일 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "US 10Y",
+        "symbol": "12/4 · WSJ 장중 / 휴장",
+        "value": "5.025%",
+        "change": "−4.8bp · 보도 전일 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "DXY",
+        "symbol": "12/4 · 공급자 CFD / 휴장",
+        "value": "104.90",
+        "change": "−0.13% · 공급자 전일 대비",
+        "tone": "down",
+        "source": 6
+      },
+      {
+        "name": "김치 프리미엄",
+        "symbol": "BTC · Upbit / Coinbase",
+        "value": "+4.01%",
+        "change": "07:35 KST · 전일비 미집계",
+        "source": 9
+      }
+    ],
+    "issues": [
+      {
+        "category": "거시·연속거래",
+        "title": "코인 동반 반등과 미국 최근 거래일을 분리",
+        "highlights": [
+          "BTC +7.33% · ETH +8.32% / 24h",
+          "SOL +9.09% · XRP +5.25% / 24h",
+          "미국 최근 정규장12/4 나스닥 −2.37%"
+        ],
+        "fact": "관찰한 네 코인은 모두24시간 상승입니다. 미국 최근 정규장 나스닥은24,186.78이며 현재는 주말 이후 정규장 재개 전입니다.",
+        "change": "직전 발행에서 BTC·ETH는 하락, SOL·XRP는 상승이었지만 이번 창에서는 모두 상승했습니다. 각24시간 창은 다릅니다.",
+        "impact": "해석: 반등을 확인하되 미국 금리·달러의 금요일 수치를 새로운 거시 완화로 설명하지 않습니다. 상승만으로 추세 전환을 확정하지 않습니다.",
+        "sources": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          12
+        ]
+      },
+      {
+        "category": "보안·정책",
+        "title": "기업 설명 이후에도 독립 검증 조건 유지",
+        "highlights": [
+          "12/5 공동성명 재확인",
+          "특정 암호자산 공격 실증은 미확인"
+        ],
+        "fact": "공동성명은 일부 암호 약점 발견과 NIST 양자내성 표준에 영향이 없다는 기업 설명을 담고 있습니다. 방법과 정확한 발견일은 비공개입니다.",
+        "change": "이번 관측에서는 가격이 반등했지만, 성명 자체를 오늘 새 발표로 표시하지 않았습니다.",
+        "impact": "해석: 기업 설명을 모든 암호자산의 안전 보장이나 공격 입증으로 확대하지 않습니다. 현재 가격 움직임의 고유 원인도 미확인입니다.",
+        "sources": [
+          15,
+          17
+        ]
+      },
+      {
+        "category": "현물 수요",
+        "title": "반등을 신규 ETF 유입으로 해석하지 않기",
+        "highlights": [
+          "최근12/4 BTC ETF −$535.7M",
+          "최근12/4 ETH ETF −$70.0M"
+        ],
+        "fact": "Farside 최신 실제 거래일 집계는12/4 순유출입니다. 미국 주말 동안 신규 정규장 ETF 거래일은 없습니다.",
+        "change": "직전 발행과 같은 거래일 자료입니다. 가격 반등에 대응하는 새 ETF 순유입은 아직 확인되지 않았습니다.",
+        "impact": "해석: 다음 실제 거래일 수급과 가격을 함께 확인해야 합니다. 미국 ETF 수급만으로 전 세계 현물·장외 수요를 대표하지 않습니다.",
+        "sources": [
+          7,
+          8,
+          12
+        ]
+      }
+    ],
+    "story": [
+      {
+        "label": "MACRO & POLICY",
+        "title": "미국 정규장 재개 전, 가격 반등부터 확인",
+        "body": "미국 지수는12월4일 정규장, 금리는 같은 날 장중 보도, 달러는 공급자 일일 자료입니다. 오늘 코인 반등과 관측 기간이 달라 금리 하락의 신규 효과로 단정하지 않습니다.",
+        "note": "Nasdaq·WSJ·DXY12/4 · Coinbase12/7 07:35 KST"
+      },
+      {
+        "label": "CRYPTO RESPONSE",
+        "title": "네 자산 상승, 수요 검증은 다음 거래일",
+        "body": "섹터 순환을 점검했으나 관찰 종목의 동반 상승 외에 확인한 구조적 자금 이동은 없어 표를 생략합니다. 보안 후속 검증과 다음 미국 ETF 수급이 반등의 지속성을 판단할 조건입니다.",
+        "note": "Coinbase 공식 API · ETF최근12/4 · 공동성명12/5"
+      }
+    ],
+    "spotlight": null,
+    "rotation": null,
+    "checks": [
+      {
+        "title": "미국 다음 실제 정규장·ETF",
+        "text": "12월7일 미국 정규장 재개 후 지수 반응과 ETF 수급 입력을 확인합니다. 휴장 기간 값을 새 유입으로 표시하지 않습니다."
+      },
+      {
+        "title": "반등 지속과 공개 검증",
+        "text": "다음 동일 공급자 관측에서 반등이 이어지는지 확인합니다. 공개 기술 검증과 개발자·거래소 공식 대응을 구분하며 실제 공격 여부를 추정하지 않습니다."
+      },
+      {
+        "title": "국내외 가격과 환율 기준",
+        "text": "김치 프리미엄은12/4 기준환율 참고값입니다. 동일 시각 전일 관측이 없어 전일비는 미집계하며 자동 매수·매도 판단으로 사용하지 않습니다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Coinbase Exchange · BTC-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+        "asOf": "2026-12-06T22:35:20.440355+00:00 수신 · stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase Exchange · ETH-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+        "asOf": "2026-12-06T22:35:20.428867+00:00 수신 · stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase Exchange · SOL-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+        "asOf": "2026-12-06T22:35:20.492552+00:00 수신 · stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase Exchange · XRP-USD 24시간 통계",
+        "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+        "asOf": "2026-12-06T22:35:20.422095+00:00 수신 · stats.last/open 공급자24시간 창"
+      },
+      {
+        "title": "Nasdaq 공식 · NASDAQ Composite (COMP)",
+        "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+        "asOf": "12/7 재조회 · 최근 미국 정규장2026-12-04 16:00 EST 종료 · 종가24,186.78·−586.24p·−2.37% · 미국 주말 이후 정규장 재개 전"
+      },
+      {
+        "title": "WSJ · 12/4 미 국채 장중 보도",
+        "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+        "asOf": "12/7 재조회 · 최근 거래일12/4 WSJ 장중 요약2년4.802% −5.4bp·10년5.025% −4.8bp · 정확한 관측시각 미표기·종가 아님·현재 새 거래값 아님"
+      },
+      {
+        "title": "Investing.com · DXY 일일 자료",
+        "url": "https://kr.investing.com/indices/usdollar-historical-data",
+        "asOf": "12/7 07:36 KST 조회 · 최근12/4 공급자 CFD 일일104.90·−0.13% · 현재표12/3 105.04 대비 · 정규장 재개 전"
+      },
+      {
+        "title": "Farside · BTC ETF 수급",
+        "url": "https://farside.co.uk/btc/",
+        "asOf": "12/7 07:36 KST 조회 · 최근12/4 BTC ETF−$535.7M · 상품별 입력 완료 · 주말 신규 수급 아님"
+      },
+      {
+        "title": "Farside · ETH ETF 수급",
+        "url": "https://farside.co.uk/eth/",
+        "asOf": "12/7 07:36 KST 조회 · 최근12/4 ETH ETF−$70.0M · 상품별 입력 완료 · 12/3 EZET미입력 유지"
+      },
+      {
+        "title": "Upbit · BTC/KRW 체결가",
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+        "asOf": "2026-12-06T22:35:21.184000+00:00 체결 · 62,912,000 KRW"
+      },
+      {
+        "title": "Coinbase Exchange · BTC/USD 체결가",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+        "asOf": "2026-12-06T22:35:19.701889693Z 체결 · $45826.78 USD"
+      },
+      {
+        "title": "Frankfurter · USD/KRW 기준환율",
+        "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+        "asOf": "2026-12-04 기준 · USD/KRW 1319.85 · 주말 이후 최근 기준환율 참고값·실시간 아님"
+      },
+      {
+        "title": "NYSE 공식 · 휴장·거래시간",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "asOf": "미국12/5~6 주말 정규장 휴장 · 한국12/7 오전은 미국12/6 일요일 · 최근 정규장12/4·다음12/7 정규장 재개 전"
+      },
+      {
+        "title": "미 노동통계국 · 11월 고용 원문",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "asOf": "2026-12-04 08:30 EST / 22:30 KST 발표 · 비농업−6천명, 실업률4.0% · 월간 잠정치"
+      },
+      {
+        "title": "Cloudflare 공식 · 암호 연구 설명 및12/3 추가 안내",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "asOf": "12/5 조회 · 12/1 본문·12/3 추가 안내 · 이론 연구 설명·전환 시한 단축 · 기업 입장"
+      },
+      {
+        "title": "OpenAI 공식 · Anthropic과 암호 관련 공동성명",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "asOf": "2026-12-05 원문 · 12/7 07:36 KST 조회 · 일부 암호 약점·NIST PQC 표준 영향 없음·즉각적 공중 위협 아님이라는 기업 설명 · 방법·정확한 발견일 미공개"
+      },
+      {
+        "title": "AP · 12/4 미국 지수 마감",
+        "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+        "asOf": "미국2026-12-04 정규장 · 나스닥24,186.78·−586.24p · AI주 약세·금리 하락 보도"
+      },
+      {
+        "title": "Anthropic 공식 · 암호 관련 공동성명",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "asOf": "2026-12-05 원문 · 12/7 07:36 KST 조회 · OpenAI와 동일 공동성명 · 기존 격자암호 논문과 별개·자사 전환2027상반기 목표"
+      }
+    ],
+    "publishedAt": "2026-12-06T22:36:56.990377+00:00",
+    "dataNote": "크립토2026-12-07 07:35:20~21 KST 수신 · Coinbase stats.last/open 공급자24시간 창, 공급자 UTC당일 변화 아님. 한국12/7 오전은 미국12/6 일요일, 주말 정규장 휴장 이후 재개 전. 최근 미국 정규장12/4 16:00 EST / 한국12/5 06:00 KST 종료. Nasdaq 공식12/4 종가24,186.78·−586.24p·−2.37% 재확인. 금리는12/4 WSJ 장중 요약2년4.802%·−5.4bp,10년5.025%·−4.8bp; 정확한 관측시각 미표기·종가 아님. 미 재무부 표는 로딩·0행으로12/4 공식 일일치 미확인. DXY12/4 공급자 CFD 일일104.90·−0.13%. ETF최근12/4 BTC−535.7M·ETH−70.0M달러 입력 완료;12/3 ETH EZET미입력 유지. 김치 프리미엄=62,912,000 KRW/($45826.78 USD×2026-12-04 기준 USD/KRW 1319.85)−1=+4.01%. 국내 2026-12-06T22:35:21.184000+00:00·해외 2026-12-06T22:35:19.701889693Z 체결(약1.48초 차이). USD/USDT 혼용 없음. 주말 이후 최근 기준환율 참고값·실시간 환율·비용 미반영, 전일 동일 시각 관측 부재로 전일비 미집계. 평상시 괴리는 본문 해석 생략.",
+    "limitations": [
+      "코인24시간 창과 미국 최근 정규장·장중 금리·일일 달러·ETF 거래일의 기간이 다릅니다.",
+      "금리 공식 일일치와 WSJ 정확한 관측시각은 미확인입니다. 장중 보도값을 종가로 표시하지 않았습니다.",
+      "공동성명은12/5 기업 설명이며 방법·정확한 발견일이 비공개입니다. 특정 암호자산 공격 실증이나 안전 보장으로 확대하지 않았습니다.",
+      "미국 정규장 재개 전이라 최신 ETF 수급은12/4입니다. 12/3 ETH는EZET미입력 상태입니다.",
+      "관찰 네 종목은 시장 전체 섹터 순위나 추적된 자금 이동이 아닙니다. 김치 프리미엄은12/4 기준환율 참고값·전일비 미집계입니다."
+    ]
+  },
+  {
     "date": "2026-12-06",
     "demo": false,
     "eyebrow": "2026.12.06 · 일요일 / 07:31 KST 관측",
