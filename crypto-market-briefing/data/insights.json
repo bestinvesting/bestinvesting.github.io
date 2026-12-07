@@ -1,5 +1,207 @@
 [
   {
+    "date": "2026-12-08",
+    "demo": false,
+    "eyebrow": "2026.12.08 · 시장 리포트",
+    "title": "BN254 경고 이후: 가격 반등과 프로토콜 위험의 확인 조건",
+    "summary": "암호 위험을 자산 전체의 단일 문제로 보기보다 사용 중인 증명 시스템과 운영 대응으로 나눠 확인할 필요가 생겼습니다. 가격 반등은 이 검증을 대신하지 않습니다.",
+    "takeaway": "적용 범위가 구체화된 경고와 실제 공격 실증을 구분합니다.",
+    "metrics": [
+      {
+        "name": "BITCOIN",
+        "symbol": "BTC / USD",
+        "value": "$47,842.05",
+        "change": "+4.53% · 24h · 07:31 KST",
+        "tone": "up",
+        "source": 0
+      },
+      {
+        "name": "ETHEREUM",
+        "symbol": "ETH / USD",
+        "value": "$1,455.47",
+        "change": "+2.14% · 24h · 07:31 KST",
+        "tone": "up",
+        "source": 1
+      },
+      {
+        "name": "NASDAQ",
+        "symbol": "12/7 미국 정규장",
+        "value": "23,826.04",
+        "change": "−1.49% · −360.74p",
+        "tone": "down",
+        "source": 4
+      },
+      {
+        "name": "US 2Y",
+        "symbol": "12/7 · WSJ 결제값",
+        "value": "4.794%",
+        "change": "−1.0bp · 보도 전일 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "US 10Y",
+        "symbol": "12/7 · WSJ 결제값",
+        "value": "5.003%",
+        "change": "−1.8bp · 보도 전일 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "DXY",
+        "symbol": "12/7 · 공급자 일일 CFD",
+        "value": "104.66",
+        "change": "−0.31% · 공급자12/6 대비",
+        "tone": "down",
+        "source": 6
+      },
+      {
+        "name": "김치 프리미엄",
+        "symbol": "BTC · Upbit / Coinbase",
+        "value": "+3.24%",
+        "change": "07:31 KST · 전일비 미집계",
+        "source": 9
+      }
+    ],
+    "issues": [],
+    "rotation": null,
+    "spotlight": null,
+    "story": [
+      {
+        "label": "MACRO & POLICY",
+        "title": "금리·달러 완화와 기술주 약세가 공존",
+        "body": "연준12/8~9 회의를 앞두고 주식과 코인의 방향이 달랐습니다. 관측 기간이 다른 가격만으로 인과를 확정하지 않고, 결정문과 이후 금리 반응을 확인합니다.",
+        "note": "출처4~6·12·14; 미국12/7 정규장과 코인24h 구분"
+      },
+      {
+        "label": "CRYPTO RESPONSE",
+        "title": "종목 차별화, 수급과 보안 검증을 분리",
+        "body": "섹터 순환을 점검했으나 관찰 종목의 상대강도 외에 섹터별 자금 이동은 확인하지 못했습니다. 신규 ETF 집계와 프로토콜 대응을 확인하기 전 반등을 신뢰 회복으로 단정하지 않습니다.",
+        "note": "출처0~3·7~8·13"
+      }
+    ],
+    "checks": [
+      {
+        "title": "ETF 실제 집계",
+        "text": "12/7 상품별 입력이 채워진 뒤 순유입·순유출을 확인합니다. 현재 합계0은 거래 없음의 증거가 아닙니다."
+      },
+      {
+        "title": "FOMC 이후 금융 여건",
+        "text": "미국12/9 14:00 ET 결과(한국12/10 04:00)와14:30 기자회견 이후 금리·달러·코인 반응을 확인합니다. 결정 방향·확률은 추정하지 않습니다."
+      },
+      {
+        "title": "보안 대응과 상대강도",
+        "text": "BN254 사용 앱의 공식 공지와 운영 상태를 점검합니다. 다음 동일 공급자 관측에서 SOL 상대 약세가 지속되는지도 확인합니다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Coinbase BTC-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+        "asOf": "2026-12-07T22:31:35.044100+00:00 수신 · last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase ETH-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+        "asOf": "2026-12-07T22:31:35.014738+00:00 수신 · last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase SOL-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+        "asOf": "2026-12-07T22:31:35.084222+00:00 수신 · last/open 공급자24시간 창"
+      },
+      {
+        "title": "Coinbase XRP-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+        "asOf": "2026-12-07T22:31:35.043235+00:00 수신 · last/open 공급자24시간 창"
+      },
+      {
+        "title": "Nasdaq Composite 공식 개요",
+        "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+        "asOf": "2026-12-07 정규장 종가23,826.04·−1.49%; p표기 불일치는 dataNote 참조"
+      },
+      {
+        "title": "WSJ Treasury Yields Fall Slightly",
+        "url": "https://www.wsj.com/finance/u-s-10-year-treasury-yield-range-seen-in-tight-range-around-5-6e8cda64",
+        "asOf": "2026-12-07 15:41 ET 보도 · 시장 결제값2Y4.794% −1.0bp·10Y5.003% −1.8bp · 재무부 CMT 아님"
+      },
+      {
+        "title": "Investing.com DXY 일별 CFD",
+        "url": "https://kr.investing.com/indices/usdollar-historical-data",
+        "asOf": "2026-12-07 일일104.66·−0.31% · 공급자12/6 행104.99 대비,12/4 정규 거래일 대비 아님"
+      },
+      {
+        "title": "Farside BTC ETF",
+        "url": "https://farside.co.uk/btc/",
+        "asOf": "2026-12-08 07:33 KST 조회 · 12/7 전 상품 미입력, 표시 합계0.0은 미집계 · 최근 입력완료12/4−$535.7M"
+      },
+      {
+        "title": "Farside ETH ETF",
+        "url": "https://farside.co.uk/eth/",
+        "asOf": "2026-12-08 07:33 KST 조회 · 12/7 전 상품 미입력 · 최근 입력완료12/4−$70.0M"
+      },
+      {
+        "title": "Upbit KRW-BTC",
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+        "asOf": "2026-12-07T22:31:34.296000+00:00 체결 · 64,817,000 KRW"
+      },
+      {
+        "title": "Coinbase BTC-USD ticker",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+        "asOf": "2026-12-07T22:31:33.937410730Z 체결 · $47841.72 USD"
+      },
+      {
+        "title": "Frankfurter USD/KRW 기준환율",
+        "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+        "asOf": "2026-12-07 기준 · USD/KRW 1312.32 · 실시간 환율 아님"
+      },
+      {
+        "title": "연준 2026년12월 일정",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "asOf": "미국12/8~9 FOMC · 12/9 14:00 ET 결과·14:30 기자회견 예정"
+      },
+      {
+        "title": "Ethereum Foundation BN254 보안 경고",
+        "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+        "asOf": "2026-12-06 발표 · 12/8 원문 확인 · 발표의 시각은 미표기"
+      },
+      {
+        "title": "WSJ 미국 증시 마감",
+        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
+        "asOf": "미국2026-12-07 정규장 · Nasdaq23,826.04·−360.74p·−1.49%"
+      },
+      {
+        "title": "미 재무부 일일 금리 원표",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "asOf": "12/8 조회 · 12/7 수치 행 미확인; 상단은 WSJ 시장값 사용"
+      }
+    ],
+    "publishedAt": "2026-12-07T22:33:40.029900+00:00",
+    "dataNote": "크립토2026-12-08 07:31:35~36 KST 수신; Coinbase stats.last/open 공급자24시간 창이며 UTC당일 수익률 아님. 미국12/7 월요일 정규장 완료·한국12/8 06:00 KST 종료, 휴장 아님. Nasdaq23,826.04·−1.49%는 공식 개요와 WSJ 마감 일치; 공식 개요의−364.06p는 전일24,186.78와 불일치해 산술 및 WSJ와 일치하는−360.74p 사용. 금리12/7 15:41 ET(한국12/8 05:41) WSJ 시장 결제값으로 재무부 일일 CMT와 다름; 공식12/7 수치 행 미확인. DXY12/7 공급자 CFD 일일104.66·−0.31%는12/6 공급자행104.99 대비이며 직전 실제 정규 거래일 대비/24h 아님. ETF12/7 전 상품 미입력으로 합계0은 미집계; 최근 완료12/4 BTC−535.7M·ETH−70.0M달러. 김치 프리미엄=64,817,000 KRW/($47841.72 USD×2026-12-07 기준 USD/KRW 1312.32)−1=+3.24%. 국내 2026-12-07T22:31:34.296000+00:00·해외 2026-12-07T22:31:33.937410730Z 체결(약0.36초 차이), USD/USDT 혼용 없음. 기준환율은 실시간 아님, 비용 미반영 참고값. 전일 동일 시각·기준 관측이 없어 전일비 미집계.",
+    "limitations": [
+      "미국 정규장·채권 결제값·CFD일일·코인24시간은 서로 다른 기준입니다.",
+      "Nasdaq 공식 p표기 불일치는 마감 보도와 산술로 교차 확인했으며 과거 발행본을 일괄 수정하지 않았습니다.",
+      "ETF12/7 미입력을0의 확정 수급으로 보지 않습니다.",
+      "관찰4종목의 상대강도를 시장 전체 섹터 순위나 자금 이동으로 확대하지 않습니다.",
+      "재단의 위험 범위 설명은 발표 주체의 설명이며 실제 공격·독립 재현을 이번 조사에서 확인하지 못했습니다."
+    ],
+    "reportSections": [
+      {
+        "title": "거시에서 크립토 반응으로",
+        "body": "미국 기술주 약세에도 BTC·ETH는 반등했습니다. 기간이 다른 관측값의 괴리만으로 안전자산화나 지속적 자금 유입을 판정할 수 없습니다."
+      },
+      {
+        "title": "새 확인점: 특정 증명 시스템의 대응",
+        "body": "12/6 재단 경고는 BN254 기반 앱·브리지의 방어 점검을 요구합니다. Tornado Cash에는 수주에 걸친 차분한 출금을 권고했고, 일반 지갑은 영향이 없다는 입장입니다. 발표일을 오늘로 바꾸거나 실제 공격 발생으로 해석하지 않습니다. 원문: https://blog.ethereum.org/en/2026/12/06/bn254-security-warning"
+      },
+      {
+        "title": "가설·반증·조건",
+        "body": "해석 가설: 광범위한 공포가 구체적 운영 위험의 재평가로 옮겨갈 수 있습니다. 반증 조건은 재현 가능한 공격이나 실제 운영 장애가 새로 확인되는 경우입니다. 반대로 공식 대응의 이행·안정적 운영·현물 수요 개선이 함께 확인돼야 신뢰 회복 해석을 강화할 수 있습니다. 현재 어느 경로도 확정하지 않습니다."
+      }
+    ],
+    "reportType": "market"
+  },
+  {
     "date": "2026-12-06",
     "demo": false,
     "eyebrow": "MARKET REPORT · 2026.12.06",
