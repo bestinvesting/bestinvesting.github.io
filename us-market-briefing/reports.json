@@ -10829,5 +10829,408 @@
       "지표 출처 · 미 재무부 일간 공식 금리표. https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
     ],
     "updatedAt": "2026-12-06T22:34:20.302Z"
+  },
+  {
+    "date": "2026-12-08",
+    "session": "미국장 2026-12-07 정규장 종가(16:00 ET) · 작성 2026-12-08 07:34 KST",
+    "summary": "사실: 12/7 미국 정규장은 S&P 500 −1.02%, 나스닥 −1.49%, 다우 −0.67%로 이틀째 하락했습니다. SOX는 −3.96%, VIX는 23.26(+7.34%)이었습니다. 테슬라는 스페이스X와의 합병 협상 종료를 공시했고 주가는 −10.36%였습니다. 엔비디아는 −5.72%였습니다. 해석: 장기금리가 소폭 낮아진 가운데 반도체와 데이터센터 장비주의 조정이 이어졌습니다. 한국장에서는 메모리·전력기기와 자동차·배터리를 나눠 수급을 점검할 필요가 있습니다. 한국시간 12/10 FOMC, 브로드컴 실적, CPI가 다음 주요 일정입니다.",
+    "archiveHighlights": [
+      "기술주 2거래일 연속 하락 · 나스닥 −1.49% · SOX −3.96%",
+      "테슬라·스페이스X 합병 협상 종료 · TSLA −10.36%",
+      "삼성전자, 미국 냉각업체 인수 보도에 미확정 공시"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,222.54",
+        "change": "−1.02%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "23,826.04",
+        "change": "−1.49%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,420.61",
+        "change": "−0.67%"
+      },
+      {
+        "name": "VIX",
+        "value": "23.26",
+        "change": "+7.34% · (12/7)"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "5.003%",
+        "change": "−1.8bp · (12/7 시장)"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "8,991.85",
+        "change": "−3.96% · (12/7)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월)",
+        "value": "—",
+        "change": "확인 불가 · (12/7 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "반도체 약세에 주요 지수 이틀째 하락",
+        "highlight": {
+          "title": "12/7 정규장 마감",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−1.02%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−1.49%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−0.67%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−3.96%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/7 AP 3대 지수와 Yahoo Finance SOX 종가."
+        },
+        "summary": "미국 3대 지수가 2거래일 연속 내렸습니다. 러셀 2000은 2,725.26으로 −1.72%, SOX는 8,991.85로 −3.96%였습니다.",
+        "changed": "12/4 대비 나스닥 낙폭은 −2.37%에서 −1.49%, SOX 낙폭은 −6.40%에서 −3.96%로 줄었으나 하락은 이어졌습니다.",
+        "impact": "해석: 대형 기술주와 소형주가 함께 약했습니다. 국내 반도체 수급과 코스피 내 하락 종목 확산 여부를 함께 점검합니다.",
+        "follow": "12/8 23:30 KST 미국 정규장에서 반도체·소형주 흐름을 확인합니다.",
+        "analysis": "지수 등락률은 직전 12/4 종가 대비입니다.",
+        "source": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+        "sourceName": "AP · 12/7 정규장"
+      },
+      {
+        "category": "기업·공시",
+        "title": "테슬라: 스페이스X와 합병 협상 종료",
+        "highlight": {
+          "title": "합병 협상 절차",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "잠재적 결합 검토",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "합병 협상 종료",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "특별위원회 해산",
+              "value": "완료",
+              "status": "done"
+            }
+          ],
+          "note": "12/7 Tesla SEC 8-K 공식 공시."
+        },
+        "summary": "테슬라는 가치평가 등 조건에 합의하지 못해 스페이스X와 잠재적 기업결합 협상을 종료했다고 밝혔습니다. 테슬라 특별위원회도 해산했습니다.",
+        "changed": "합병 검토 단계에서 협상 종료로 바뀌었습니다. TSLA는 정규장 368.12달러, −10.36%에 마감했습니다.",
+        "impact": "해석: 합병 기대가 약해진 테슬라의 주가 충격은 국내 전기차·이차전지 투자심리에 영향을 줄 수 있습니다.",
+        "follow": "테슬라의 판매·마진 전망과 국내 공급계약 공시를 확인합니다.",
+        "analysis": "주가 등락은 개별주 종가 비교입니다. 합병 협상 종료에 따른 국내 업체의 직접 영향은 확인 불가입니다.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "sourceName": "SEC EDGAR · 12/7 Tesla 8-K"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "엔비디아: 분기보고서 지연과 하원 청문회",
+        "highlight": {
+          "title": "엔비디아 공개 절차",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/4 지연 통지",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/10 하원 청문회(미국)",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "조사 결론",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "SEC 지연 통지·미 하원 공식 일정 · 12/8 KST 기준."
+        },
+        "summary": "엔비디아는 12/4 SEC에 10-Q 제출 지연과 재무보고 내부통제의 중대한 취약점을 통지했습니다. 미 하원 정보위는 젠슨 황의 12/10(현지) 비공개 청문회 출석을 발표했습니다.",
+        "changed": "NVDA는 12/7 130.87달러로 5.72% 하락했습니다. ABC 인터뷰에서 미 법무장관은 12/6 현재 엔비디아나 젠슨 황의 범죄를 보여주는 증거가 없다고 밝혔습니다.",
+        "impact": "해석: 후속 공시의 내부통제 시정 조치와 수출통제 관련 공개 내용이 국내 HBM 수요 전망에 영향을 줄 수 있습니다.",
+        "follow": "10-Q 실제 접수와 청문회 이후 공식 설명을 확인합니다.",
+        "analysis": "법무장관 발언, 회사 내부 조사, 의회 감독은 각기 별도 절차입니다. 청문회 결과는 미정입니다.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "sourceName": "SEC EDGAR · Nvidia 12/4 Form 12b-25"
+      },
+      {
+        "category": "거시·금리",
+        "title": "미 10년물 소폭 하락 · VIX 23선 상회",
+        "highlight": {
+          "title": "금리와 변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미 10년물 시장",
+              "value": "5.003%",
+              "status": "neutral"
+            },
+            {
+              "label": "시장 금리 변화",
+              "value": "−1.8bp",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "23.26",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX 전일비",
+              "value": "+7.34%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/7 WSJ 시장 집계 및 Cboe VIX · 당일 공식 CMT 확인 불가."
+        },
+        "summary": "WSJ가 전한 미 10년물 시장 집계는 5.003%, Cboe VIX는 23.26이었습니다. H.15 12/7 발표에서 확인되는 12/4 공식 10년물 CMT는 5.01%였습니다.",
+        "changed": "WSJ의 같은 시장 비교 기준에서 10년물은 1.8bp 내렸습니다. VIX는 21.67에서 23.26으로 올랐습니다.",
+        "impact": "해석: 금리의 소폭 하락과 주가 약세가 같이 나타났습니다. FOMC 이후 변동성과 장기금리가 함께 진정되는지가 관건입니다.",
+        "follow": "12/7 공식 CMT 발표 여부와 FOMC 전후 10년물·VIX를 확인합니다.",
+        "analysis": "공식 CMT와 시장 거래수익률은 별도 계열입니다. 오늘 카드의 금리 등락은 WSJ의 동일 기준으로 표시했습니다.",
+        "source": "https://www.wsj.com/finance/u-s-10-year-treasury-yield-range-seen-in-tight-range-around-5-6e8cda64",
+        "sourceName": "WSJ · 12/7 15:41 ET 시장금리"
+      },
+      {
+        "category": "거시·연준",
+        "title": "FOMC와 경제전망 공개 대기",
+        "highlight": {
+          "title": "12월 연준 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/8~9 회의(ET)",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "12/10 04:00 KST 결정",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "04:30 KST 기자회견",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/8 KST 확인 · Fed 공식 일정. 금리 결정과 전망 미발표."
+        },
+        "summary": "연준은 12/10 04:00 KST에 12월 FOMC 결정과 경제전망을 발표할 예정입니다. 기자회견은 04:30, 미국 11월 CPI는 같은 날 22:30입니다.",
+        "changed": "12/7 Reuters는 선물시장이 25bp 인상을 주로 반영한다고 전했습니다. 실제 정책 결정은 발표 전입니다.",
+        "impact": "해석: 예상 인상 폭 외에 내년 정책 경로와 물가 전망의 변화가 장기금리와 성장주에 중요합니다.",
+        "follow": "경제전망과 기자회견에서 물가·고용 평가 및 다음 회의 관련 발언을 확인합니다.",
+        "analysis": "시장 예상과 연준의 공식 결과는 별도로 기록합니다.",
+        "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "sourceName": "연준 · 12월 공식 일정"
+      },
+      {
+        "category": "기업·실적",
+        "title": "톨브라더스: 주택 매출 증가에도 EPS 하락",
+        "highlight": {
+          "title": "톨브라더스 FY26 4분기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "주택 매출",
+              "value": "35.5억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "희석 EPS",
+              "value": "$4.11",
+              "status": "neutral"
+            },
+            {
+              "label": "주택 매출총이익률",
+              "value": "23.0%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/7 16:30 ET 회사 실적 공개 · FY25 동기 대비."
+        },
+        "summary": "톨브라더스의 4분기 주택 매출은 35.5억 달러, 희석 EPS는 4.11달러, 주택 매출총이익률은 23.0%였습니다.",
+        "changed": "전년 동기와 비교해 주택 매출은 34.1억 달러에서 늘었으며 EPS(4.58달러)와 주택 매출총이익률(25.5%)은 떨어졌습니다.",
+        "impact": "해석: 매출 증가와 이익률 하락이 함께 나타나 미국 주택 관련 수요를 판단할 때 물량과 가격을 함께 볼 필요가 있습니다.",
+        "follow": "12/8 22:30 KST 컨퍼런스콜에서 수주와 이익률 전망을 확인합니다.",
+        "analysis": "실적은 정규장 종료 이후에 발표됐습니다.",
+        "source": "https://www.globenewswire.com/news-release/2026/12/07/3416863/1924/en/toll-brothers-reports-fy-2026-fourth-quarter-results.html",
+        "sourceName": "Toll Brothers 공식 발표 · GlobeNewswire"
+      },
+      {
+        "category": "기업·국내연계",
+        "title": "삼성전자: 미국 냉각업체 인수 보도에 미확정 답변",
+        "highlight": {
+          "title": "냉각업체 인수 보도 경과",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "거래소 조회 요구",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "삼성전자 미확정 답변",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "계약 확정 여부",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/7 KST 삼성전자 조회공시 답변 · 계약 미확정."
+        },
+        "summary": "블룸버그가 삼성전자의 모덱서스 솔루션스 인수 협상을 보도했습니다. 삼성전자는 12/7 거래소 조회에 확정된 사항이 없다고 답했습니다.",
+        "changed": "Reuters에 따르면 MOD는 미국 12/7 정규장에서 32.6% 올랐습니다. 삼성전자는 구체적 내용이 정해지거나 1개월 이내에 재공시하겠다고 밝혔습니다.",
+        "impact": "해석: 데이터센터 냉각 사업을 향한 관심을 보여주는 사례입니다. 거래 조건이나 국내 관련주의 수혜는 확정 공시가 나온 뒤 판단할 수 있습니다.",
+        "follow": "삼성전자 재공시와 모덱서스의 공시를 확인합니다.",
+        "analysis": "MOD 수익률은 개별주 기준이며 인수 보도와 회사의 미확정 답변을 구분했습니다.",
+        "source": "https://samara.kr/disclosure/20261207800533",
+        "sourceName": "삼성전자 12/7 조회공시 답변 · 공시 재게시"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 결제 확인 대기",
+        "highlight": {
+          "title": "금 선물 결제 기준",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/4 GCZ26 결제",
+              "value": "$3,756.40",
+              "status": "neutral"
+            },
+            {
+              "label": "12/7 GCZ26 결제",
+              "value": "확인 불가",
+              "status": "neutral"
+            }
+          ],
+          "note": "COMEX 최근월물 2026년 12월물 · USD/트로이온스 · 12/7 결제 확인 불가."
+        },
+        "summary": "12/4 확인된 COMEX 12월물(GCZ26) 결제는 3,756.40 USD/트로이온스입니다. 12/7 같은 계약의 결제값은 확인 불가입니다.",
+        "changed": "동일 월물의 12/7 결제가 확인되면 12/4와 비교할 수 있습니다.",
+        "impact": "해석: 현물이나 거래가 많은 2월물로는 12월물 결제 등락을 판단할 수 없습니다.",
+        "follow": "CME 결제표에서 GCZ26의 12/7 결제값을 확인합니다.",
+        "analysis": "같은 계약의 결제값만 비교합니다. 장중가·장 마감 거래가·다른 계약월을 사용하지 않았습니다.",
+        "source": "https://www.cmegroup.com/markets/metals/precious/gold.settlements.html",
+        "sourceName": "CME Group · COMEX 금 결제표"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "가상자산 거래소",
+        "stocks": "COIN +7.92% · BLSH +14.17%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 동반 상승. 개별 등락의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/COIN/history/ https://finance.yahoo.com/quote/BLSH/history/"
+      },
+      {
+        "theme": "케이블·브로드밴드",
+        "stocks": "CHTR +6.47% · CMCSA +2.90%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 동반 상승. 개별 등락의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/CHTR/history/ https://finance.yahoo.com/quote/CMCSA/history/"
+      },
+      {
+        "theme": "배달 플랫폼",
+        "stocks": "DASH +5.37%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 상승. 당일 고유 원인은 확인 불가입니다. https://finance.yahoo.com/quote/DASH/history/"
+      },
+      {
+        "theme": "혈당측정·의료기기",
+        "stocks": "DXCM +5.12% · ABT +2.56%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 동반 상승. 개별 등락의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/DXCM/history/ https://finance.yahoo.com/quote/ABT/history/"
+      },
+      {
+        "theme": "데이터센터 냉각 인수 보도",
+        "stocks": "MOD +32.6%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). Reuters 정규장 집계. 개별 인수 보도에 반응했고 삼성전자는 거래 조건 미확정을 공시했습니다. https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/ https://samara.kr/disclosure/20261207800533"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "전기차",
+        "stocks": "TSLA −10.36%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 테슬라가 스페이스X와 합병 협상 종료를 공시했습니다. https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm https://finance.yahoo.com/quote/TSLA/history/"
+      },
+      {
+        "theme": "메모리·저장장치",
+        "stocks": "SNDK −11.35% · MU −6.73%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 동반 하락. 개별 등락의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/SNDK/history/ https://finance.yahoo.com/quote/MU/history/"
+      },
+      {
+        "theme": "AI 가속기",
+        "stocks": "NVDA −5.72% · AMD −4.98%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). Reuters는 AI 성장성 우려와 엔비디아의 공시 지연을 보도했습니다. 개별 등락의 단일 원인은 확인 불가입니다. https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/ https://finance.yahoo.com/quote/NVDA/history/ https://finance.yahoo.com/quote/AMD/history/"
+      },
+      {
+        "theme": "데이터센터 전력·열관리",
+        "stocks": "BE −9.39% · VRT −8.76%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 동반 하락. MOD의 인수 보도 반응과는 개별주 기준으로 비교합니다. https://finance.yahoo.com/quote/BE/history/ https://finance.yahoo.com/quote/VRT/history/"
+      },
+      {
+        "theme": "사이버보안",
+        "stocks": "CRWD −8.17% · FTNT −5.53%",
+        "reason": "12/7 정규장 개별주 수익률 (12/4 종가 대비). 대표주 동반 하락. 개별 등락의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/CRWD/history/ https://finance.yahoo.com/quote/FTNT/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·메모리",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석: SOX −3.96%와 마이크론 −6.73%는 한국 반도체 수급을 점검할 근거입니다. 브로드컴의 AI 수요 전망과 국내 외국인 수급을 확인합니다. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/MU/history/ https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      },
+      {
+        "theme": "전기차·배터리",
+        "stocks": "현대차 · 기아 · LG에너지솔루션",
+        "reason": "해석: 테슬라 급락은 관련 업종 심리에 영향을 줄 수 있습니다. 국내 업체의 판매, 가동률 및 공급계약을 별도로 확인합니다. https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+      },
+      {
+        "theme": "데이터센터 냉각·전력기기",
+        "stocks": "삼성전자 · LS ELECTRIC · HD현대일렉트릭",
+        "reason": "해석: 삼성전자의 미확정 답변과 미국 전력기기 대표주 하락이 동시에 나타났습니다. 인수 진행과 국내 전력기기 수주를 별도로 확인합니다. https://samara.kr/disclosure/20261207800533 https://finance.yahoo.com/quote/VRT/history/"
+      }
+    ],
+    "watch": [
+      "12/8 23:30~12/9 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/8 22:30 KST 미국 3분기 생산성·비용 수정치와 톨브라더스 설명회. https://www.bls.gov/schedule/2026/12_sched_list.htm https://investors.tollbrothers.com/news-and-events/press-releases/2026/11-10-2026-213031044",
+      "12/10 04:00 KST FOMC 결정·경제전망, 04:30 기자회견. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "12/10 06:00 KST 이후 브로드컴 실적, 07:00 KST 컨퍼런스콜. https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+      "12/10 22:30 KST 미국 11월 CPI. https://www.bls.gov/schedule/news_release/cpi.htm",
+      "미국 현지 12/10 젠슨 황 하원 정보위 비공개 청문회. 시각 확인 불가. https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/ https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
+      "삼성전자 미국 냉각업체 인수 관련 재공시 확인. https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533 https://samara.kr/disclosure/20261207800533",
+      "마감 지표 보조 출처 · SOX, Cboe VIX, 연준 H.15. https://finance.yahoo.com/quote/%5ESOX/history/ https://www.cboe.com/tradable-products/vix/ https://www.federalreserve.gov/releases/h15/",
+      "금 12/4 결제 보도 및 CME 결제표. https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/gold-climbs-into-positive-territory-on-the-day-as-selloff-in-stocks-broadens-out-sSRV0FSULFbstD6430U2 https://www.cmegroup.com/markets/metals/precious/gold.settlements.html",
+      "연준 금리 예상의 보조 출처 · 12/7 Reuters의 선물시장 집계. https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "금 12/4 결제 교차 확인 · CME 12/7 시세표의 12월물 Prior Settle. https://www.cmegroup.com/markets/metals/precious/gold/quotes?gtmlinkcontext=main&gtmlinkname=contract+specs&videoId=6382858349112"
+    ],
+    "updatedAt": "2026-12-07T22:34:35.429Z"
   }
 ]
