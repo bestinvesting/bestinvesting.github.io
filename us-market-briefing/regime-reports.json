@@ -738,5 +738,62 @@
     ],
     "createdAt": "2026-12-07T20:43:12.858Z",
     "updatedAt": "2026-12-07T20:43:12.858Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261209-0605-kst-foreign-dual-selling-domestic-rotation",
+    "date": "2026-12-09",
+    "title": "워시 이후 시장 추적 — 2026년 12월 9일 외국인 현선물 동반 매도·국내 수급 주도 반등",
+    "summary": "고변동성·하방 위험 우세 유지. 한국 지수 반등에도 외국인 선물 매수가 매도로 전환돼 기존 완충 요인이 약화됐다. 국내 기관·법인 매수와 생산 복구는 상쇄 요인이나 미국 반도체 상대약세와 FOMC 위험은 지속된다.",
+    "asOf": "2026-12-09 06:05 KST 점검 기준. 미국 12/8 정규장 잠정 종가·시장 금리 호가, 한국 12/8 정규장 종가·16:12 언론 집계 현물·15:22 선물 및 마감 보조 집계·15:30 환율. 한국은행 12/8 발표.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 9일\n\n**판정: 고변동성·하방 위험 우세 유지, 한국 반등의 수급 구조 변화.** 신규 기록의 근거는 단순 지수 반등이 아니라 기존 하방 완충 요인이었던 외국인 선물 매수가 매도로 돌아섰다는 점이다. 국내 기관·기타법인의 매수와 비반도체 순환매는 반대로 하방을 완충한다. 상승 추세 전환은 미확인이다.\n\n## 1. 직전 저장 보고서(12/8) 대비\n\n| 지표 | 12/7 관측 | 12/8 신규 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.804% | 4.812% (WSJ 호가) |\n| 미국 10년물 | 5.012% | 5.015% (WSJ 호가), 4.985% (Reuters 별도 호가) |\n| Fed 12월 경로 | 25bp 인상 우세, 50bp 약 5% | 25bp 인상 우세, 확률 미확인 |\n| Fed 1월 추가 인상 확률 | 미확인 | 미확인 |\n| S&P 500 | -1.21% 장중 | 7,255.63 (+0.47%) |\n| Nasdaq | -1.74% 장중 | 24,028.19 (+0.85%) |\n| Dow | -0.73% 장중 | 50,734.02 (+0.62%) |\n| SOX | 3% 초과 하락 장중 | Nasdaq 등 대비 상대약세 지속, 정확한 등락률 미확인 |\n| KOSPI | 5,223.94 (-0.34%) | 5,328.41 (+2.00%) |\n| KOSDAQ | 707.27 (-0.58%) | 729.53 (+3.15%) |\n| 외국인 KOSPI 현물 | -5,891억원 | -10,065억원 |\n| 외국인 KOSPI200 선물 | +6,100억원 (15:17) | -3,900억원 (15:22); 마감 보조 집계 -5,581억원 |\n| 기관 KOSPI 현물 | -3,037억원 | +3,083억원 |\n| 삼성전자 | 185,500원 (-1.75%) | 187,000원 (+0.81%) |\n| SK하이닉스 | 1,234,000원 (-1.52%) | 1,270,000원 (+2.92%) |\n| 달러/원 15:30 | 1,314.4원 | 1,320.2원 (+5.8원) |\n\n미국 12/8 지수는 Reuters 마감 잠정치이며 12/7 보고서의 장중 수치와 직접적인 일일 수익률 차이로 해석하지 않는다. 금리는 서로 다른 시각의 시장 호가로 10년물은 5% 전후이며, 공식 CMT와 정확한 마감 SOX 및 Fed 확률은 미확인이다. 한국 수급은 연합뉴스 16:12 집계 및 별도 마감 보조자료이며 KRX 확정 수치가 아니다. 현선물의 방향은 일치하지만 장중과 마감 금액은 구분한다.\n\n## 2. 신규 사실과 해석\n\n- 한국 외국인 현물 매도는 3거래일째다. 선물도 매도로 전환돼 전일의 현물 매도·선물 매수 조합이 깨졌다. 삼성전자 1,906억원, SK하이닉스 4,966억원 외국인 순매도(언론 집계)는 반도체 주가 반등과 괴리된다. 기관 및 기타법인(+9,142억원)이 이를 완충했다. SK하이닉스 자사주 매수 주문은 11/30 이후 하루 약 70만 주로 확대됐고, 12/7까지 신고 수량 대비 75.4%가 체결됐다는 보도가 있다. 전체 기타법인 매수를 자사주 또는 증안펀드로 동일시하지 않는다. 매입 종료 시 수급 지지력 변화를 추적한다.\n- KOSPI는 -2.11% 출발을 뒤집어 +2.00%로 마감했고 상승 718개·하락 172개로 반등 폭이 넓었다. 삼성전자와 SK하이닉스의 KOSPI 대비 상대수익률은 각각 -1.19%p, +0.92%p로 엇갈린다. 외국인 현선물 동반 매도에도 지수가 상승한 것은 국내 수급의 완충과 업종 순환에 부합한다. 만기 전 포지션 조정 가능성이 있어 신규 방향성 숏으로 확정하지 않는다.\n- 미국은 기술주 반등으로 주요 지수가 올랐으나 SOX는 상대약세였다. 25bp 인상 기대는 그대로이며, 10년물의 5% 전후 움직임만으로 할인율 위험 해소를 단정하지 않는다. 엔비디아의 추가 공시 지연 가능성이 언론에 보도됐으나 Reuters는 독립적으로 확인하지 못했다고 밝혔다. 제출 재연기 확정은 아니다.\n- LG에너지솔루션은 12/8 오전 8시 기준 15곳 중 13곳 생산을 재개했다고 밝혔다(직전 10곳). 전면 가동 정상화와 피해 규모 확정은 아직 아니다. 한국은행 12/8 발표의 10월 경상수지 잠정 흑자는 503.6억 달러로 대외 수지의 완충을 시사하지만 당일 환율이나 주식 수급을 직접 설명하지는 않는다.\n\n## 3. 미국·한국 영향 및 후속 확인\n\n미국: 지수 반등과 일부 기술주 안정은 긍정적이나 반도체 상대약세와 기업 공시 위험, FOMC 경계가 남아 있다. 정책 경로가 바뀐 것으로 해석하지 않는다.\n\n한국: 현선물 동반 매도와 원화 약세 전환은 기존 외국인 수급 완충을 약화시킨다. 다만 기관·법인 매수, 상승 종목 확산, 생산시설 복구가 이를 상쇄한다. 시스템 위기 또는 중기 추세 반전을 단정하지 않고 고변동성·하방 위험 우세를 유지한다.\n\n후속 확인: 12/10 KST 새벽 FOMC 결정·점도표·워시 기자회견, 이후 미국 금리와 FedWatch의 동일 시각 확률, 12/10 국내 만기 전후 외국인 현선물·OI·베이시스, 자사주 매입 진척과 종료 후 수급, 증안펀드 실제 집행, 엔비디아 SEC 10-Q 제출 및 LG에너지솔루션 전체 생산 정상화. 공식 CMT·KRX 확정 수급과 SOX 마감치 재확인.\n\n### 출처\n- [Reuters — 미국 잠정 종가·반도체 상대약세·Fed 기대](https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/)\n- [WSJ — 국채 시장 호가](https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6)\n- [Reuters — 10년물 장중 호가·달러](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/)\n- [연합뉴스 — 한국 지수·수급·환율·자사주](https://www.yna.co.kr/view/AKR20261208136551008)\n- [연합뉴스 — 삼성전자·SK하이닉스 종가·외국인 매도](https://www.yna.co.kr/view/AKR20261208046251008?section=economy%2Feconomic-policy)\n- [한국주식정보 — 선물 마감 보조 집계](https://www.kstocklab.com/foreign-futures)\n- [연합뉴스 — LG에너지솔루션 생산 재개](https://www.yna.co.kr/view/AKR20261208030600003)\n- [한국은행 — 10월 국제수지 잠정](https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067545)\n- [Reuters — 엔비디아 추가 제출 지연 가능성 보도](https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/)\n- [Fed — FOMC 공식 일정](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)\n- [미 재무부 — 공식 CMT 조회](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612)",
+    "sources": [
+      {
+        "label": "Reuters — 미국 잠정 종가·반도체 상대약세·Fed 기대",
+        "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+      },
+      {
+        "label": "WSJ — 국채 시장 호가",
+        "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6"
+      },
+      {
+        "label": "Reuters — 10년물 장중 호가·달러",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+      },
+      {
+        "label": "연합뉴스 — 한국 지수·수급·환율·자사주",
+        "url": "https://www.yna.co.kr/view/AKR20261208136551008"
+      },
+      {
+        "label": "연합뉴스 — 삼성전자·SK하이닉스 종가·외국인 매도",
+        "url": "https://www.yna.co.kr/view/AKR20261208046251008?section=economy%2Feconomic-policy"
+      },
+      {
+        "label": "한국주식정보 — 선물 마감 보조 집계",
+        "url": "https://www.kstocklab.com/foreign-futures"
+      },
+      {
+        "label": "연합뉴스 — LG에너지솔루션 생산 재개",
+        "url": "https://www.yna.co.kr/view/AKR20261208030600003"
+      },
+      {
+        "label": "한국은행 — 10월 국제수지 잠정",
+        "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067545"
+      },
+      {
+        "label": "Reuters — 엔비디아 추가 제출 지연 가능성 보도",
+        "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+      },
+      {
+        "label": "Fed — FOMC 공식 일정",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "label": "미 재무부 — 공식 CMT 조회",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      }
+    ],
+    "createdAt": "2026-12-08T21:06:36.237Z",
+    "updatedAt": "2026-12-08T21:06:36.237Z"
   }
 ]
