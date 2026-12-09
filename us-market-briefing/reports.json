@@ -11608,5 +11608,423 @@
       "지표 보조 출처 · AP 3대 지수, SOX 및 VIX 종가. https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/%5EVIX/history/"
     ],
     "updatedAt": "2026-12-08T22:34:40.943Z"
+  },
+  {
+    "date": "2026-12-10",
+    "session": "미국장 2026-12-09 정규장 종가(16:00 ET) · 작성 2026-12-10 07:37 KST",
+    "summary": "사실: 연준은 기준금리를 25bp 올려 4.00~4.25%로 결정했습니다. S&P 500은 장중 최대 1.4% 내린 뒤 +0.01%로 마감했고, 나스닥은 +0.16%, 다우는 −0.01%였습니다. SOX는 +3.29%, 마이크론은 +11.11%였습니다. 장 마감 후 브로드컴은 분기 실적을 발표했고 엔비디아는 지연된 10-Q를 제출했습니다. 삼성전자는 모덱서스 인수 본계약을 발표했습니다. 해석: 지수 보합권 마감과 반도체 강세가 동시에 나타났습니다. 국내에서는 메모리 수급과 냉각업체 인수의 실제 진행을 각각 확인할 필요가 있습니다.",
+    "archiveHighlights": [
+      "연준 인상 뒤 낙폭 회복 · S&P 500 +0.01% · SOX +3.29%",
+      "브로드컴 AI 반도체 매출 +245% · 엔비디아 10-Q 제출",
+      "삼성전자·모덱서스 인수 본계약 · 약 145억 달러"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,258.07",
+        "change": "+0.01%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,063.38",
+        "change": "+0.16%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,735.17",
+        "change": "−0.01%"
+      },
+      {
+        "name": "VIX",
+        "value": "20.73",
+        "change": "−5.04% · (12/9)"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "4.96%",
+        "change": "약 −5bp · (12/9 시장)"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,228.14",
+        "change": "+3.29% · (12/9)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월)",
+        "value": "$3,776.10",
+        "change": "+0.13% · (12/9 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "거시·연준",
+        "title": "연준 25bp 인상 · 2027년 말 전망 4.6%",
+        "highlight": {
+          "title": "12월 FOMC",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "인상 폭",
+              "value": "+25bp",
+              "status": "neutral"
+            },
+            {
+              "label": "인상 후 목표",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "2027년 말 금리 전망",
+              "value": "4.6%",
+              "status": "neutral"
+            },
+            {
+              "label": "2027년 근원 PCE",
+              "value": "2.7%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 연준 공식 결정 및 SEP. 2027 수치는 전망 중앙값."
+        },
+        "summary": "FOMC는 12/9 연방기금금리 목표 범위를 25bp 인상해 4.00~4.25%로 정했습니다. 워시 의장은 만장일치였다고 밝혔습니다.",
+        "changed": "9월 대비 2027년 말 금리 전망 중앙값은 4.1%에서 4.6%, 근원 PCE 전망은 2.5%에서 2.7%로 상향됐습니다.",
+        "impact": "해석: 정책금리의 새 전망 경로는 장기금리와 성장주 평가에 영향을 줄 수 있습니다.",
+        "follow": "12/10 22:30 KST 미국 11월 CPI 및 장단기 금리 반응을 확인합니다.",
+        "analysis": "전망 중앙값은 참가자들의 조건부 예측입니다. 정책 결정은 12/9 성명 기준입니다.",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+        "sourceName": "미 연준 · 12/9 FOMC 결정"
+      },
+      {
+        "category": "시장구조",
+        "title": "S&P 500 낙폭 만회 · 반도체 강세",
+        "highlight": {
+          "title": "12/9 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+0.01%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+0.16%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "+3.29%",
+              "status": "neutral"
+            },
+            {
+              "label": "마이크론",
+              "value": "+11.11%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 AP 정규장 마감 및 Yahoo Finance SOX·MU 종가."
+        },
+        "summary": "S&P 500은 발표 뒤 장중 최대 약 1.4% 하락했다가 7,258.07로 마감했습니다. 다우는 −0.01%, 러셀 2000은 +0.68%였습니다.",
+        "changed": "SOX는 12/8 −0.65%에서 12/9 +3.29%로 전환했습니다. 나스닥 상승률은 +0.84%에서 +0.16%로 낮아졌습니다.",
+        "impact": "해석: 반도체 수익률이 주요 지수를 크게 앞섰습니다. 국내 메모리 수급이 같은 방향으로 움직이는지 확인합니다.",
+        "follow": "다음 정규장에서 CPI와 브로드컴 발표 이후 SOX·종목별 반응을 점검합니다.",
+        "analysis": "미국 대표 지수와 개별 종목 수익률은 모두 전일 종가 대비입니다.",
+        "source": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca",
+        "sourceName": "AP · 12/9 정규장 마감"
+      },
+      {
+        "category": "거시·금리",
+        "title": "미 10년물 4.96% · VIX 하락",
+        "highlight": {
+          "title": "금리·변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미 10년물 시장",
+              "value": "4.96%",
+              "status": "neutral"
+            },
+            {
+              "label": "12/8 비교 시장치",
+              "value": "5.01%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "20.73",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX 등락",
+              "value": "−5.04%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 AP 시장금리 및 Reuters·Yahoo Finance VIX · 당일 공식 CMT 미확인."
+        },
+        "summary": "AP에 따르면 10년물 금리는 정책 발표 직후 4.99% 부근을 거쳐 장 후반 4.96%를 기록했습니다. VIX는 20.73에 마감했습니다.",
+        "changed": "AP 시장 집계의 12/8 5.01%와 비교해 약 5bp 낮았습니다. VIX는 21.83에서 20.73으로 내렸습니다.",
+        "impact": "해석: 정책금리가 올랐지만 장 후반 10년물은 낮았습니다. CPI 이후 이 움직임이 이어지는지 확인합니다.",
+        "follow": "미 재무부 CMT 공표 및 12/10 장 후반 시장금리를 확인합니다.",
+        "analysis": "10년물 변화는 AP의 반올림한 동일 기준끼리 비교한 값입니다.",
+        "source": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+        "sourceName": "AP · 12/9 후반 시장금리"
+      },
+      {
+        "category": "기업·실적",
+        "title": "브로드컴: AI 반도체 분기 매출 245% 증가",
+        "highlight": {
+          "title": "브로드컴 FY26 4분기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "총매출",
+              "value": "354.42억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "AI 반도체 매출",
+              "value": "223억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "조정 희석 EPS",
+              "value": "$3.91",
+              "status": "neutral"
+            },
+            {
+              "label": "다음 분기 매출 전망",
+              "value": "387억 달러",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 미국 장 마감 후 Broadcom SEC 첨부 자료. 다음 분기는 회사 전망."
+        },
+        "summary": "브로드컴의 분기 매출은 354.42억 달러(+97%), AI 반도체 매출은 223억 달러(+245%)였습니다. 조정 희석 EPS는 3.91달러입니다.",
+        "changed": "회사는 FY27 1분기 매출 약 387억 달러를 예상합니다. AVGO 정규장 수익률은 +1.39%로, 실적 발표 전에 형성된 값입니다.",
+        "impact": "해석: AI 맞춤형 칩과 네트워크 수요를 살필 근거입니다. 국내 공급사는 고객별 수주·출하를 확인해야 합니다.",
+        "follow": "다음 정규장부터 실적 반응과 AI 매출의 고객·제품별 추이를 확인합니다.",
+        "analysis": "실적과 회사 전망은 각각 회계연도 4분기와 다음 회계연도 1분기 기준입니다.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "sourceName": "SEC EDGAR · Broadcom FY26 4분기 공식 실적"
+      },
+      {
+        "category": "기업·정책",
+        "title": "엔비디아: 지연된 10-Q 제출",
+        "highlight": {
+          "title": "공시 및 의회 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/4 제출 지연 통지",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/9 SEC 10-Q 접수",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/10 하원 출석(미국)",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "청문회 결과",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "SEC EDGAR 접수 기록·미 하원 정보위 발표. 청문회 결과 미정."
+        },
+        "summary": "엔비디아는 10월 25일 종료 분기의 10-Q를 제출했습니다. EDGAR 접수 시각은 12/9 16:41:29 ET였습니다.",
+        "changed": "직전 발행본에서 미확인이었던 본보고서 접수가 확인됐습니다. NVDA는 정규장에서 132.82달러(+2.28%)였습니다.",
+        "impact": "해석: 제출 불확실성 일부가 해소됐습니다. 내부통제 개선과 수출 관련 후속 공시는 추가 확인이 필요합니다.",
+        "follow": "미국 현지 12/10 하원 정보위 비공개 청문회 이후 공식 설명을 확인합니다.",
+        "analysis": "10-Q는 정규장 이후 접수됐습니다. 주가 수익률은 앞서 끝난 정규장 기준입니다.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "sourceName": "SEC EDGAR · Nvidia 공식 분기보고서"
+      },
+      {
+        "category": "기업·국내연계",
+        "title": "삼성전자: 모덱서스 인수 본계약 발표",
+        "highlight": {
+          "title": "모덱서스 인수 단계",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "인수 계약 체결",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "주주·규제 승인",
+              "value": "미정",
+              "status": "pending"
+            },
+            {
+              "label": "2027년 중반 종결 목표",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/9 삼성전자 공식 발표 · 종결 시점은 회사 예상."
+        },
+        "summary": "삼성전자는 미국 데이터센터 냉각 기업 모덱서스를 약 145억 달러의 지분가치로 인수하기로 계약했다고 발표했습니다. 제시 가격은 주당 현금 267.35달러입니다.",
+        "changed": "직전 조회공시의 미확정 상태에서 본계약 체결 발표로 바뀌었습니다. MOD는 251.00달러(+22.70%)에 마감했습니다.",
+        "impact": "해석: 삼성전자의 냉각 사업 확대가 구체화됐습니다. 국내 부품사 실적 영향은 공급계약과 수주 공시를 통해 확인해야 합니다.",
+        "follow": "모덱서스 주주 승인, 관련 기관 승인, 최종 거래 종결을 확인합니다.",
+        "analysis": "정규장 수익률은 MOD 개별주 종가 기준입니다. 인수 제시 가격과 종가에는 차이가 있습니다.",
+        "source": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+        "sourceName": "삼성전자 뉴스룸 · 12/9 공식 계약 발표"
+      },
+      {
+        "category": "거시·주택",
+        "title": "11월 미국 기존주택 판매 6.2% 감소",
+        "highlight": {
+          "title": "11월 기존주택 판매",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "판매 연율",
+              "value": "349만 건",
+              "status": "neutral"
+            },
+            {
+              "label": "전월비",
+              "value": "−6.2%",
+              "status": "neutral"
+            },
+            {
+              "label": "전년비",
+              "value": "−14.7%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 전미부동산중개인협회(NAR) 발표. 건수는 계절조정 연율."
+        },
+        "summary": "미국 11월 기존주택 판매는 계절조정 연율 349만 건이었습니다.",
+        "changed": "판매는 전월비 6.2%, 전년 동월 대비 14.7% 감소했습니다.",
+        "impact": "해석: 주택 거래 둔화가 가계의 내구재 소비와 개보수 수요에 번지는지 살펴볼 필요가 있습니다.",
+        "follow": "다음 주택 판매와 주택담보대출 금리 추이를 비교합니다.",
+        "analysis": "기존주택 판매와 신규주택 판매는 구분됩니다.",
+        "source": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+        "sourceName": "NAR · 12/9 기존주택 판매"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 3,776.10달러에 결제",
+        "highlight": {
+          "title": "GCZ26 결제 비교",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/8",
+              "value": "$3,771.10",
+              "status": "neutral"
+            },
+            {
+              "label": "12/9",
+              "value": "$3,776.10",
+              "status": "neutral"
+            },
+            {
+              "label": "전일비",
+              "value": "+0.13%",
+              "status": "neutral"
+            }
+          ],
+          "note": "Dow Jones Market Data·FactSet · COMEX 최근월물 2026년 12월물, USD/트로이온스."
+        },
+        "summary": "COMEX 최근월물 2026년 12월물(GCZ26)은 12/9 트로이온스당 3,776.10달러에 결제됐습니다.",
+        "changed": "같은 월물의 12/8 결제 대비 5.00달러 상승했습니다.",
+        "impact": "해석: 정규장 주가지수와 금 결제 시각이 달라 FOMC 이후 움직임은 다음 결제에서도 확인합니다.",
+        "follow": "다음 거래일 같은 월물 결제와 금리·달러를 비교합니다.",
+        "analysis": "금은 현물이나 장중 가격을 섞지 않고 동일 월물 결제로 계산했습니다.",
+        "source": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87",
+        "sourceName": "Dow Jones Market Data · 12/9 COMEX 결제"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "메모리·저장장치",
+        "stocks": "MU +11.11% · SNDK +4.26%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 대표주가 함께 올랐습니다. 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/MU/history/ https://finance.yahoo.com/quote/SNDK/history/"
+      },
+      {
+        "theme": "반도체 설계 소프트웨어",
+        "stocks": "SNPS +8.94%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 회사가 FY26 실적과 FY27 전망을 공개한 뒤 거래됐습니다. https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx https://finance.yahoo.com/quote/SNPS/history/"
+      },
+      {
+        "theme": "데이터센터 냉각",
+        "stocks": "MOD +22.70%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 삼성전자와 주당 267.35달러 현금 인수 본계약을 발표했습니다. https://investors.modine.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx https://finance.yahoo.com/quote/MOD/history/"
+      },
+      {
+        "theme": "반려동물 전자상거래",
+        "stocks": "CHWY +28.25%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 분기 실적과 자사주 매입 승인 한도 증액을 공개했습니다. https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Third-Quarter-2026-Financial-Results/default.aspx https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm https://finance.yahoo.com/quote/CHWY/history/"
+      },
+      {
+        "theme": "항공우주 부품",
+        "stocks": "KRMN +11.55% · TDG +5.80%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 대표주가 함께 올랐습니다. 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/KRMN/history/ https://finance.yahoo.com/quote/TDG/history/"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "전기차",
+        "stocks": "TSLA −4.30%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/TSLA/history/"
+      },
+      {
+        "theme": "사이버보안·접근관리",
+        "stocks": "OKTA −6.67% · FTNT −4.74%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/OKTA/history/ https://finance.yahoo.com/quote/FTNT/history/"
+      },
+      {
+        "theme": "디자인·업무 소프트웨어",
+        "stocks": "ADBE −5.66% · NOW −2.54%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/ADBE/history/ https://finance.yahoo.com/quote/NOW/history/"
+      },
+      {
+        "theme": "광고 기반 인터넷 플랫폼",
+        "stocks": "META −1.43% · GOOGL −0.71%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/META/history/ https://finance.yahoo.com/quote/GOOGL/history/"
+      },
+      {
+        "theme": "상업용 항공기 제조",
+        "stocks": "BA −0.93%",
+        "reason": "12/9 정규장 개별주 수익률(12/8 종가 대비). 개별 수익률의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/BA/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석: SOX와 마이크론이 동반 반등했고 브로드컴은 AI 반도체 매출 증가를 발표했습니다. 국내 외국인 수급·공급사 수주를 따로 확인합니다. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/MU/history/ https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      },
+      {
+        "theme": "데이터센터 냉각·전력설비",
+        "stocks": "삼성전자 · LS ELECTRIC · HD현대일렉트릭",
+        "reason": "해석: 모덱서스 계약은 냉각 사업 확대 사례입니다. 거래 승인과 국내 업체의 실제 발주를 점검합니다. https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+      },
+      {
+        "theme": "전기차·배터리",
+        "stocks": "현대차 · 기아 · LG에너지솔루션",
+        "reason": "해석: 테슬라 하락은 업종 심리를 점검하는 참고입니다. 국내 판매·배터리 가동률은 기업 자료로 별도 확인합니다. https://finance.yahoo.com/quote/TSLA/history/"
+      }
+    ],
+    "watch": [
+      "12/10 22:30 KST 미국 11월 CPI. https://www.bls.gov/schedule/news_release/cpi.htm",
+      "12/10 23:30~12/11 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "미국 현지 12/10 젠슨 황 미 하원 정보위 비공개 청문회. 시각 확인 불가. https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+      "연준 12월 경제전망·기자회견 자료. https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+      "엔비디아 10-Q 접수 시각과 후속 공개 문서. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+      "지표 보조 출처 · SOX·VIX 및 Reuters 마감. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/%5EVIX/history/ https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+    ],
+    "updatedAt": "2026-12-09T22:38:09.378Z"
   }
 ]
