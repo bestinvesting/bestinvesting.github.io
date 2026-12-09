@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-10",
+  "demo": false,
+  "eyebrow": "2026.12.10 · 목요일 / 07:31 KST 관측",
+  "title": "25bp 인상 뒤에도 BTC·ETH 반등,\n정책 경로와 현물 수요는 별도 확인",
+  "summary": "07:31 KST 공급자24시간 기준 BTC는5.45%, ETH는5.01% 상승했고 미국12월9일 나스닥은0.16% 올랐습니다. 연준은25bp 인상과 내년 정책금리 전망 상향을 발표했지만 관측 시장금리와 달러는 하락했습니다.12월8일 ETF는 BTC 유입 확대·ETH 유출 축소로 엇갈렸으며 FOMC 당일 수급은 아직 미집계입니다.",
+  "takeaway": "정책 경로의 긴축과 단기 반등이 공존하므로, 발표 이후 금융 여건과 실제 현물 수요의 지속성을 확인합니다.",
+  "metrics": [
+    {
+      "name": "BITCOIN",
+      "symbol": "BTC / USD",
+      "value": "$50,117.59",
+      "change": "+5.45% · 24h · 07:31 KST",
+      "tone": "up",
+      "source": 0
+    },
+    {
+      "name": "ETHEREUM",
+      "symbol": "ETH / USD",
+      "value": "$1,505.64",
+      "change": "+5.01% · 24h · 07:31 KST",
+      "tone": "up",
+      "source": 1
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "12/9 미국 정규장",
+      "value": "24,063.38",
+      "change": "+0.16% · +37.28p",
+      "tone": "up",
+      "source": 4
+    },
+    {
+      "name": "US 2Y",
+      "symbol": "12/9 15:30 EST · 자료 재인용",
+      "value": "4.78%",
+      "change": "−5bp · 출처의12/8 대비",
+      "tone": "down",
+      "source": 5
+    },
+    {
+      "name": "US 10Y",
+      "symbol": "12/9 15:30 EST · 자료 재인용",
+      "value": "4.92%",
+      "change": "−9bp · 출처의12/8 대비",
+      "tone": "down",
+      "source": 5
+    },
+    {
+      "name": "DXY",
+      "symbol": "12/9 · 공급자 일일 CFD",
+      "value": "104.57",
+      "change": "−0.17% · 공급자 전일 대비",
+      "tone": "down",
+      "source": 6
+    },
+    {
+      "name": "김치 프리미엄",
+      "symbol": "BTC · Upbit / Coinbase",
+      "value": "+2.21%",
+      "change": "07:31 KST · 전일비 미집계",
+      "source": 9
+    }
+  ],
+  "issues": [
+    {
+      "category": "거시·정책",
+      "title": "25bp 인상 확정, 내년 경로는 조건부 상향",
+      "highlights": [
+        "목표금리4.00~4.25% · 12-0",
+        "2027년 말 중앙값4.6% · 9월 대비+50bp"
+      ],
+      "fact": "연준은12/9 14:00 EST에25bp 인상을 발표했습니다. 경제전망의2027년 말 정책금리 중앙값은9월4.1%에서4.6%로 높아졌습니다.",
+      "change": "전날 결정 대기에서 실제 결정과 새 전망을 확인하는 단계로 바뀌었습니다.",
+      "impact": "해석: 추가 긴축 가능성을 점검해야 합니다. 전망 중앙값을 확정된 인상 횟수나 실현 확률로 바꾸지 않습니다.",
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "category": "금융 여건·크립토",
+      "title": "BTC·ETH 반등과 금리·달러 하락, 인과는 유보",
+      "highlights": [
+        "BTC +5.45% · ETH +5.01% / 24h",
+        "나스닥 +0.16% / 미국12/9",
+        "2Y −5bp · 10Y −9bp / 재인용 자료"
+      ],
+      "fact": "관측24시간의 BTC·ETH는 상승했고 미국 나스닥도 소폭 올랐습니다. 별도 기준의 금리 자료와 DXY 일일 값은 하락했습니다.",
+      "change": "직전 발행의 코인 약세·단기 금리와 달러 상승에서 관측 방향이 달라졌습니다. 금리는 전날 WSJ 시장값과 오늘 재인용 자료의 종류가 달라 전일 발행값끼리의 차이를 하루 bp로 쓰지 않았습니다.",
+      "impact": "해석: 정책금리 인상과 시장금리 하락은 공존할 수 있습니다. 발표 전후가 함께 든24시간 수익률 전체를 인상의 효과로 설명하거나 지속적 위험선호 회복으로 확정하지 않습니다.",
+      "sources": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        14
+      ]
+    },
+    {
+      "category": "현물 수요",
+      "title": "BTC ETF 유입 확대, ETH 유출 축소는 전 거래일 자료",
+      "highlights": [
+        "12/8 BTC ETF +$418.2M",
+        "12/8 ETH ETF −$10.3M",
+        "12/9 FOMC 당일은 미집계"
+      ],
+      "fact": "Farside12/8 입력이 완료돼 BTC 순유입과 ETH 순유출을 확인했습니다.",
+      "change": "12/7의 BTC+$214.0M·ETH−$33.6M와 비교하면 BTC 유입은 늘고 ETH 유출은 줄었습니다.12/9는 전 상품 값이 미입력입니다.",
+      "impact": "해석: 실제 ETF 흐름은 자산별로 다릅니다.12/8 집계를 연준 발표 이후 기관 유입이나 전체 크립토로의 자금 이동으로 확대하지 않습니다.",
+      "sources": [
+        7,
+        8
+      ]
+    }
+  ],
+  "rotation": null,
+  "spotlight": null,
+  "story": [
+    {
+      "label": "MACRO & POLICY",
+      "title": "정책 경로 상향과 시장가격의 다른 반응",
+      "body": "연준 결정은 확인됐지만 시장금리·달러와 주식·코인의 관측 방향은 동일하지 않습니다. 추가 긴축 부담과 단기 가격 회복을 함께 살피며, 하루 반등만으로 정책 위험이 끝났다고 판단하지 않습니다.",
+      "note": "출처4~6·12~15 · 서로 다른 지표 기준은 dataNote 참조"
+    },
+    {
+      "label": "CRYPTO RESPONSE",
+      "title": "관찰군 동반 상승, 섹터 이동 근거는 미확인",
+      "body": "섹터 순환 점검: BTC+5.45%·ETH+5.01%·SOL+3.47%·XRP+2.83%로 관찰4종목은 모두 상승했습니다. 의미 있는 섹터 전체 순환이나 추적된 자금 이동은 확인하지 못해 별도 표는 생략합니다.",
+      "note": "출처0~3 · 고정 관찰군 상대강도이며 섹터 전체 순위 아님"
+    }
+  ],
+  "checks": [
+    {
+      "title": "정책 경로와 금융 여건",
+      "text": "이후 금리·달러가 재상승하는지, 코인 반등이 함께 유지되는지 확인합니다.2027년 전망은 새 물가·고용 자료에 따라 달라지는 조건부 판단입니다."
+    },
+    {
+      "title": "FOMC 당일 ETF 수급",
+      "text": "12/9 상품별 입력 완료 후 BTC 유입 지속성과 ETH 전환 여부를 확인합니다. 현재 합계0.0은 실제 순유입0의 확정값이 아닙니다."
+    },
+    {
+      "title": "반등의 확산과 보안 대응",
+      "text": "동일 공급자 다음 관측에서 ETH·SOL·XRP의 상대강도를 재확인하고, 프로토콜 공식 대응·검증된 보안 사고의 신규 변화만 반영합니다. 가격 상승만으로 보안 위험 해소를 판정하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coinbase BTC-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+      "asOf": "2026-12-09T22:31:13.863618+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Coinbase ETH-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+      "asOf": "2026-12-09T22:31:13.753652+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Coinbase SOL-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+      "asOf": "2026-12-09T22:31:13.752142+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Coinbase XRP-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+      "asOf": "2026-12-09T22:31:13.793812+00:00 수신 · stats.last/open 공급자24시간 창"
+    },
+    {
+      "title": "Nasdaq Composite 공식 개요",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+      "asOf": "12/10 조회 · 미국12/9 정규장24,063.38 · 변화량 표기 불일치로12/8 24,026.10 대비 산술+37.28p·+0.16% 및 AP 마감 대조"
+    },
+    {
+      "title": "Bondsavvy · 재무부 자료 재인용 금리",
+      "url": "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot",
+      "asOf": "2026-12-09 갱신 · 15:30 EST(한국12/10 05:30) 재무부 자료라고 명시한2Y4.78% −5bp·10Y4.92% −9bp; 본 조사에서 재무부 당일 원표 행 직접 확인 불가"
+    },
+    {
+      "title": "Investing.com DXY 일별 CFD",
+      "url": "https://kr.investing.com/indices/usdollar-historical-data",
+      "asOf": "12/10 07:34 KST 조회 · 12/9 일일 행104.57·−0.17% 공급자 전일비 · 실시간 헤더104.60과 구분 · ICE 공식 고시 아님"
+    },
+    {
+      "title": "Farside BTC ETF",
+      "url": "https://farside.co.uk/btc/",
+      "asOf": "12/10 07:34 KST 조회 · 12/8 +$418.2M 전 상품 입력 · 12/9 전 상품 대시·표시 합계0.0은 미집계"
+    },
+    {
+      "title": "Farside ETH ETF",
+      "url": "https://farside.co.uk/eth/",
+      "asOf": "12/10 07:34 KST 조회 · 12/8 −$10.3M 전 상품 입력 · 12/9 전 상품 미입력"
+    },
+    {
+      "title": "Upbit KRW-BTC",
+      "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+      "asOf": "2026-12-09T22:31:08.527000+00:00 체결 · 67,647,000 KRW"
+    },
+    {
+      "title": "Coinbase BTC-USD ticker",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "asOf": "2026-12-09T22:31:13.243193277Z 체결 · $50,162.18 USD"
+    },
+    {
+      "title": "Frankfurter USD/KRW 기준환율",
+      "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+      "asOf": "2026-12-09 기준 · USD/KRW 1319.41 · 실시간 환율 아님"
+    },
+    {
+      "title": "연준 FOMC 결정문",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "asOf": "2026-12-09 14:00 EST = 한국12/10 04:00 · 12-0 표결 · 25bp 인상·목표4.00~4.25%"
+    },
+    {
+      "title": "연준 12월 경제전망 원표",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "asOf": "2026-12-09 14:00 EST · 2027년 말 정책금리 중앙값4.6%,9월4.1% 대비+50bp · 참가자 조건부 전망"
+    },
+    {
+      "title": "AP · 미국12/9 증시 마감",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+      "asOf": "미국12/9 정규장 · Nasdaq24,063.38·+37.28p·+0.2%(소수1자리) · 공식값과 산술 교차 확인"
+    },
+    {
+      "title": "미 재무부 일일 금리 원표",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "asOf": "12/10 조회 · 선택 자료 로딩·Rows0으로12/9 수치 행 직접 미확인; 카드에는 출처5의 명시적 재인용값 사용"
+    }
+  ],
+  "publishedAt": "2026-12-09T22:35:28.322864+00:00",
+  "dataNote": "크립토2026-12-10 07:31:13 KST 수신; Coinbase stats.last/open 공급자24시간 창이며 UTC당일 수익률 아님. 연준 발표 전후를 모두 포함하므로24h 전체를 발표 반응으로 재표기하지 않음. 미국12/9 수요일 정규장 완료·한국12/10 06:00 종료, 휴장 아님. Nasdaq 공식24,063.38은AP 마감과 일치; 공식 개요의27.61p·0.00%·PreviousClose24,063.38은 기준 불일치라 제외.12/8 24,026.10 대비 산술+37.28p·+0.16%를 사용. 금리12/9 15:30 EST(한국12/10 05:30)2Y4.78% −5bp·10Y4.92% −9bp는Bondsavvy가 명시적으로 재무부 자료라고 재인용한 값; 본 조사에서 당일 재무부 원표 행은 직접 미확인. 변화는 해당 출처의12/8 자료 대비이며 전날 발행WSJ 시장값과 직접 차감하지 않음. DXY12/9 공급자CFD 일일104.57·−0.17%(공급자 전일비)는24시간·ICE 공식 고시가 아님. 현 표12/8 +0.10%와 전날 발행+0.09%의 공급자 수정은 과거 원기록 보존. ETF12/8 BTC+$418.2M·ETH−$10.3M 입력완료,12/9 전 상품 대시·표시0.0은 미집계. 김치 프리미엄=67,647,000 KRW/($50,162.18 USD×2026-12-09 기준 USD/KRW1319.41)−1=+2.21%. 국내 2026-12-09T22:31:08.527000+00:00·해외 2026-12-09T22:31:13.243193277Z 체결(약4.72초 차이), USD/USDT 혼용 없음. 실시간 환율·거래비용 미반영 참고값, 전일 동일 시각·기준 관측이 없어 전일비 미집계.",
+  "limitations": [
+    "코인24시간·미국 정규장·금리15:30 EST 재인용·CFD일일·ETF 거래일의 기준은 다릅니다.",
+    "금리는Bondsavvy의 재무부 자료 재인용입니다. 당일 공식 수치 행을 직접 읽지 못했으며 독립적 원표 확인 완료로 표시하지 않습니다.",
+    "Nasdaq 변화량 표기는 마감 보도·전일값 산술로 대조했고 공급자의 과거 표 수정은 기존 발행본을 일괄 덮어쓰지 않았습니다.",
+    "ETF12/9 미집계를 실제0으로 보지 않으며4종목 상대강도는 시장 전체 순환·추적 자금 이동이 아닙니다.",
+    "김치 프리미엄은 기준환율 참고값·전일비 미집계이며 자동 매수·매도 판단이 아닙니다."
+  ]
+}
