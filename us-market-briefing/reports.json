@@ -12026,5 +12026,413 @@
       "지표 보조 출처 · SOX·VIX 및 Reuters 마감. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/%5EVIX/history/ https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
     ],
     "updatedAt": "2026-12-09T22:38:09.378Z"
+  },
+  {
+    "date": "2026-12-11",
+    "session": "미국장 2026-12-10 정규장 종가(16:00 ET) · 작성 2026-12-11 07:33 KST",
+    "summary": "사실: 12/10 미국 정규장에서 S&P 500 −2.91%, 나스닥 −3.03%, 다우 −3.13%, SOX −4.69%였습니다. AP에 따르면 S&P 500 구성 종목의 약 95%가 하락했습니다. 미국 11월 CPI는 전년 대비 +3.7%, 전월 대비 −0.1%였고, 근원 CPI는 각각 +2.9%, +0.2%였습니다. 브로드컴은 +1.99%, 시에나는 −11.61%였습니다. 해석: 지수와 반도체가 함께 내린 날에도 기업별 실적 반응은 엇갈렸습니다. 한국장에서는 메모리·장비의 수급과 미국 금리·환율 반응을 함께 볼 필요가 있습니다.",
+    "archiveHighlights": [
+      "미국 증시 동반 급락 · S&P 500 −2.91% · SOX −4.69%",
+      "11월 CPI 전년비 +3.7% · 근원 +2.9%",
+      "실적 반응 엇갈림 · 브로드컴 +1.99% · 시에나 −11.61%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,046.57",
+        "change": "−2.91%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "23,334.34",
+        "change": "−3.03%"
+      },
+      {
+        "name": "DOW",
+        "value": "49,148.59",
+        "change": "−3.13%"
+      },
+      {
+        "name": "VIX",
+        "value": "26.23",
+        "change": "+26.53% · (12/10)"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "4.928%",
+        "change": "−0.8bp · (12/10 시장)"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "8,794.95",
+        "change": "−4.69% · (12/10)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월)",
+        "value": "$3,722.20",
+        "change": "−1.43% · (12/10 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "주요 지수 급락 · 하락 종목 확산",
+        "highlight": {
+          "title": "12/10 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−2.91%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−3.03%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−3.13%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−4.69%",
+              "status": "neutral"
+            }
+          ],
+          "note": "AP 정규장 종가와 Yahoo Finance SOX 종가 · 12/10."
+        },
+        "summary": "미국 3대 지수와 반도체지수가 모두 하락했습니다. 러셀 2000은 2,653.03(−2.99%)이었으며 AP는 S&P 500 구성주의 약 95%가 내렸다고 보도했습니다.",
+        "changed": "12/9 SOX +3.29%에서 12/10 −4.69%로 돌아섰습니다. VIX는 20.73에서 26.23으로 상승했습니다.",
+        "impact": "해석: 일부 대형주에 국한된 조정에 비해 국내 지수와 위험선호에 파급되는 범위가 넓을 수 있습니다.",
+        "follow": "다음 거래에서 하락 종목 비중과 반도체 수급이 진정되는지 확인합니다.",
+        "analysis": "S&P 500은 AP·WSJ의 최종 집계 7,046.57을 사용했습니다.",
+        "source": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8",
+        "sourceName": "AP · 12/10 미국 지수 마감"
+      },
+      {
+        "category": "거시·물가",
+        "title": "11월 CPI 전년비 3.7%, 근원 2.9%",
+        "highlight": {
+          "title": "미국 11월 CPI",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "헤드라인 전년비",
+              "value": "+3.7%",
+              "status": "neutral"
+            },
+            {
+              "label": "헤드라인 전월비",
+              "value": "−0.1%",
+              "status": "neutral"
+            },
+            {
+              "label": "근원 전년비",
+              "value": "+2.9%",
+              "status": "neutral"
+            },
+            {
+              "label": "근원 전월비",
+              "value": "+0.2%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/10 BLS 공식 발표 · 월간 계절조정, 연간 비계절조정."
+        },
+        "summary": "11월 전체 CPI는 전월 대비 0.1% 내렸습니다. 에너지는 4.6% 하락했고 식품은 0.5% 상승했습니다. 근원 CPI는 전월 대비 0.2% 올랐습니다.",
+        "changed": "전월 발표의 전체 +0.4%, 근원 +0.3%에서 각각 −0.1%, +0.2%로 둔화했습니다. 11월 연간 상승률은 전체 3.7%, 근원 2.9%입니다.",
+        "impact": "해석: 에너지 영향으로 월간 전체 지표가 내렸지만 근원 물가 상승은 이어졌습니다. 다음 연준 결정에는 근원 물가와 고용 추세가 중요합니다.",
+        "follow": "12/15 22:30 KST 생산자물가지수와 다음 고용 지표를 확인합니다.",
+        "analysis": "전월비와 전년비는 서로 다른 기준입니다. 연준의 장기 2% 물가 목표는 PCE 물가 기준입니다.",
+        "source": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf",
+        "sourceName": "미 노동통계국 · 12/10 11월 CPI"
+      },
+      {
+        "category": "거시·연준",
+        "title": "FOMC 다음 날 장기금리 소폭 하락 · 변동성 확대",
+        "highlight": {
+          "title": "미 국채와 VIX",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미 2년물 시장",
+              "value": "4.771%",
+              "status": "neutral"
+            },
+            {
+              "label": "미 10년물 시장",
+              "value": "4.928%",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물 등락",
+              "value": "−0.8bp",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "26.23",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/10 WSJ 채권시장 마감 및 Yahoo Finance VIX 종가 · 공식 CMT 당일값 미확인."
+        },
+        "summary": "WSJ 집계에서 미 2년물과 10년물은 각각 4.771%, 4.928%였습니다. VIX 종가는 26.23입니다.",
+        "changed": "동일 WSJ 비교 기준 10년물은 0.8bp 하락했습니다. VIX는 전일 20.73 대비 +26.53%였습니다.",
+        "impact": "해석: 변동성은 크게 올랐고 장기금리는 소폭 내렸습니다. 12/9 연준이 인상한 정책금리와 채권시장 금리의 방향은 구분해 볼 필요가 있습니다.",
+        "follow": "연준 인사 발언과 단기·장기 시장금리, VIX의 후속 움직임을 확인합니다.",
+        "analysis": "전일 발행본의 AP 시장금리와 직접 차감하지 않고 WSJ의 동일 계열 전일비를 사용했습니다.",
+        "source": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33",
+        "sourceName": "WSJ · 12/10 시장 마감"
+      },
+      {
+        "category": "거시·고용",
+        "title": "신규 실업수당 19.3만 건으로 증가",
+        "highlight": {
+          "title": "12/5 종료 주간",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "신규 청구",
+              "value": "19.3만 건",
+              "status": "neutral"
+            },
+            {
+              "label": "직전주",
+              "value": "18.1만 건",
+              "status": "neutral"
+            },
+            {
+              "label": "전주비",
+              "value": "+1.2만 건",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/10 미 노동부 공식 속보 · 계절조정."
+        },
+        "summary": "미 노동부가 발표한 12/5 종료 주간 신규 실업수당 청구는 19.3만 건입니다.",
+        "changed": "전주 18.1만 건보다 1.2만 건 늘었습니다.",
+        "impact": "해석: 주간 수치가 상승했으므로 향후 수주간 연속 증가하는지 확인할 필요가 있습니다.",
+        "follow": "다음 주 신규·계속 실업수당 청구와 후속 월간 고용보고서를 대조합니다.",
+        "analysis": "신규 청구는 주간 속보이며 이후 수정될 수 있습니다.",
+        "source": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf",
+        "sourceName": "미 노동부 · 주간 실업수당 청구"
+      },
+      {
+        "category": "기업·실적",
+        "title": "브로드컴 강세 · 시에나는 실적 발표일 급락",
+        "highlight": {
+          "title": "AI·광통신 개별주",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "AVGO",
+              "value": "+1.99%",
+              "status": "neutral"
+            },
+            {
+              "label": "CIEN",
+              "value": "−11.61%",
+              "status": "neutral"
+            },
+            {
+              "label": "시에나 분기 매출",
+              "value": "약 18.0억 달러",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/10 미국 정규장 개별주 종가 및 시에나 공식 FY26 4분기 공시."
+        },
+        "summary": "브로드컴은 전일 장 마감 후 실적과 전망을 발표했습니다. 시에나는 장 전 공시에서 FY26 4분기 매출 약 18.0억 달러, 전년 대비 +33%를 발표했습니다.",
+        "changed": "AVGO는 322.66달러(+1.99%), CIEN은 233.57달러(−11.61%)로 마감했습니다. Reuters에 따르면 브로드컴은 FY27 AI 반도체 매출 전망을 1,150억 달러에서 1,250억 달러로 올렸습니다.",
+        "impact": "해석: AI 투자에 노출된 업체 사이에서도 수요 전망과 수익성에 대한 시장 평가가 다를 수 있습니다.",
+        "follow": "브로드컴의 실제 AI 매출과 시에나의 FY27 1분기 매출·마진 추이를 확인합니다.",
+        "analysis": "시에나의 FY27 1분기 매출 전망은 약 18.5억 달러(±0.5억 달러)이며 회사 추정입니다.",
+        "source": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
+        "sourceName": "Ciena 공식 IR · 12/10 실적 및 전망"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "젠슨 황, 미 하원 정보위원회 비공개 청문회 출석",
+        "highlight": {
+          "title": "공시·의회 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/9 10-Q 제출",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/10 비공개 청문회",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "위원회 후속 조치",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/10 AP 현장 보도 및 SEC 접수 기록 · 후속 조치 미확정."
+        },
+        "summary": "AP는 젠슨 황 엔비디아 CEO가 12/10 미 하원 정보위원회 비공개 청문회에 출석했다고 보도했습니다. 앞서 회사는 12/9 지연됐던 10-Q를 제출했습니다.",
+        "changed": "직전 발행본에 예정으로 표시한 출석을 확인했습니다. NVDA는 125.57달러(−5.46%)로 마감했습니다.",
+        "impact": "해석: 수출 심사와 내부통제 관련 추가 공개가 국내 HBM·서버 공급망의 고객별 전망에 영향을 줄 수 있습니다.",
+        "follow": "위원회·미국 규제기관의 공식 공개 문서와 회사 공시를 확인합니다.",
+        "analysis": "청문회 출석은 확인됐으며 후속 규제 조치와 조사 결론은 확인 불가입니다.",
+        "source": "https://apnews.com/article/80e060ae08258803638e588ab1c1a921",
+        "sourceName": "AP · 12/10 하원 정보위 출석 보도"
+      },
+      {
+        "category": "기업·실적",
+        "title": "코스트코 장 마감 후 매출 +12.7% 발표",
+        "highlight": {
+          "title": "코스트코 FY27 1분기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "순매출",
+              "value": "743.6억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "순매출 증가율",
+              "value": "+12.7%",
+              "status": "neutral"
+            },
+            {
+              "label": "희석 EPS",
+              "value": "$5.66",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/10 회사 공식 실적 · 11/22 종료 12주 기준."
+        },
+        "summary": "코스트코는 장 마감 후 FY27 1분기 순매출 743.6억 달러와 희석 EPS 5.66달러를 공개했습니다.",
+        "changed": "전년 동기 순매출 659.8억 달러, 희석 EPS 4.50달러였습니다. 당일 COST 정규장 수익률은 −1.38%였습니다.",
+        "impact": "해석: 유통 판매의 강도를 볼 때 영업 추이와 관세 환급·세금 효과를 구분할 필요가 있습니다.",
+        "follow": "다음 정규장에서 실적 발표 이후 주가와 회사 설명을 확인합니다.",
+        "analysis": "정규장 수익률은 실적 발표 전 수치입니다. 희석 EPS에는 회사가 공시한 세금·관세 환급 효과가 포함됩니다.",
+        "source": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+        "sourceName": "Costco 공식 IR · FY27 1분기"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 1.43% 하락 결제",
+        "highlight": {
+          "title": "동일 월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/9",
+              "value": "$3,776.10",
+              "status": "neutral"
+            },
+            {
+              "label": "12/10",
+              "value": "$3,722.20",
+              "status": "neutral"
+            },
+            {
+              "label": "전일비",
+              "value": "−1.43%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/10 Dow Jones Market Data·FactSet · COMEX 최근월물 GCZ26, USD/트로이온스."
+        },
+        "summary": "COMEX 최근월물 2026년 12월물(GCZ26)은 12/10 3,722.20 USD/트로이온스에 결제됐습니다.",
+        "changed": "동일 월물 12/9 대비 트로이온스당 53.90달러 하락했습니다.",
+        "impact": "해석: 금과 주식이 함께 하락했습니다. 금의 후속 방향은 달러와 실질금리 반응을 함께 보아야 합니다.",
+        "follow": "다음 거래일 GCZ26 결제값을 확인합니다.",
+        "analysis": "동일 계약의 거래일별 결제값을 사용했습니다.",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
+        "sourceName": "Dow Jones Market Data · 12/10 금 결제"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "미디어·콘텐츠",
+        "stocks": "SKYD +7.44%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/SKYD/history/"
+      },
+      {
+        "theme": "중고차 경매",
+        "stocks": "CPRT +4.48%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/CPRT/history/"
+      },
+      {
+        "theme": "농산물 가공·유통",
+        "stocks": "BG +2.37%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/BG/history/"
+      },
+      {
+        "theme": "맞춤형 AI 반도체",
+        "stocks": "AVGO +1.99%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 전일 실적 발표 이후 상승했습니다. https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/ https://finance.yahoo.com/quote/AVGO/history/"
+      },
+      {
+        "theme": "병원 운영",
+        "stocks": "UHS +1.50%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/UHS/history/"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "광통신 장비",
+        "stocks": "CIEN −11.61%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 장 전 실적을 발표했고 정규장에서 하락했습니다. https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx https://finance.yahoo.com/quote/CIEN/history/"
+      },
+      {
+        "theme": "건설·산업 장비 임대",
+        "stocks": "URI −10.24%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/URI/history/"
+      },
+      {
+        "theme": "반도체 제조 장비",
+        "stocks": "AMAT −8.92%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/AMAT/history/"
+      },
+      {
+        "theme": "보험·퇴직연금",
+        "stocks": "PFG −8.71%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 개별 등락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-10-2026 https://finance.yahoo.com/quote/PFG/history/"
+      },
+      {
+        "theme": "메모리·저장장치",
+        "stocks": "SNDK −8.55% · MU −3.97%",
+        "reason": "12/10 정규장 개별주 수익률(12/9 종가 대비). 대표주가 함께 내렸습니다. 개별 등락의 단일 원인은 확인 불가입니다. https://finance.yahoo.com/quote/SNDK/history/ https://finance.yahoo.com/quote/MU/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·메모리·장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석: SOX −4.69%와 마이크론 −3.97%를 국내 외국인 수급과 대조합니다. 브로드컴의 AI 전망은 별도로 추적합니다. https://finance.yahoo.com/quote/%5ESOX/history/ https://finance.yahoo.com/quote/MU/history/ https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+      },
+      {
+        "theme": "광통신·네트워크",
+        "stocks": "오이솔루션 · 대한광통신",
+        "reason": "해석: 시에나 급락은 글로벌 광통신 투자 심리의 참고입니다. 국내 기업의 수주·제품별 매출은 별도 공개 자료로 확인합니다. https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx"
+      },
+      {
+        "theme": "건설·산업 장비",
+        "stocks": "HD현대건설기계 · 두산밥캣",
+        "reason": "해석: 미국 장비 임대 대표주 약세를 북미 장비 판매·딜러 재고 변화와 함께 봅니다. https://finance.yahoo.com/quote/URI/history/"
+      }
+    ],
+    "watch": [
+      "12/11 23:30~12/12 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/12 04:00 KST 월러 연준 이사 결제 관련 토론, 04:15 KST 쿡 연준 이사 금융안정 관련 연설. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "12/15 22:30 KST 미국 11월 PPI. https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "연준 12월 경제전망. https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "시장 지표 보조 출처 · WSJ 국채시장, SOX 및 VIX 종가. https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7 https://finance.yahoo.com/quote/%5ESOX/history/ https://es.finance.yahoo.com/quote/%255EVIX/history/",
+      "브로드컴 전망 상향 보도 및 엔비디아 후속 공시. https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/ https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+    ],
+    "updatedAt": "2026-12-10T22:33:15.956Z"
   }
 ]
