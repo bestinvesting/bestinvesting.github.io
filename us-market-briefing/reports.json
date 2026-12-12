@@ -12824,5 +12824,439 @@
       "VIX·SOX 마감 데이터. https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=5d&interval=1d"
     ],
     "updatedAt": "2026-12-11T22:30:39.390Z"
+  },
+  {
+    "date": "2026-12-13",
+    "session": "미국장 2026-12-11 정규장 종가(16:00 ET) · 12/13 주말 휴장 · 작성 2026-12-13 07:34 KST",
+    "summary": "사실. 12/13은 주말 휴장입니다. 12/11 정규장에서 나스닥 +1.09%, SOX +4.24%, 다우 −0.31%였습니다. 주간으로 미국 3대 지수는 모두 하락했습니다. 12/11 장 마감 뒤 나스닥은 앤트로픽을 나스닥100에 편입하고 코어위브를 제외한다고 발표했습니다. 해석. 반도체 반등이 이어지는지는 오라클의 클라우드 투자·조달 계획, 마이크론의 메모리 실적과 미국 물가 지표를 함께 확인해야 합니다.",
+    "archiveHighlights": [
+      "주말 휴장 · 12/11 반도체 반등 · 나스닥 +1.09% · SOX +4.24%",
+      "나스닥100 · 앤트로픽 편입 · 코어위브 제외",
+      "브렌트유 약 −6% · 유나이티드항공 +10.81%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,066.17",
+        "change": "+0.28%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "23,587.96",
+        "change": "+1.09%"
+      },
+      {
+        "name": "DOW",
+        "value": "48,993.88",
+        "change": "−0.31%"
+      },
+      {
+        "name": "VIX",
+        "value": "23.25",
+        "change": "−11.36% · (12/11)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "4.88%",
+        "change": "−5bp · (12/11)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "9,167.84",
+        "change": "+4.24% · (12/11)"
+      },
+      {
+        "name": "금 선물",
+        "value": "$3,720.60",
+        "change": "−0.04% · (12/11)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "금요일 반도체 반등에도 3대 지수는 주간 하락",
+        "highlight": {
+          "title": "12/11 마감과 주간 등락",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "SOX 일간",
+              "value": "+4.24%",
+              "status": "neutral"
+            },
+            {
+              "label": "S&P 500 주간",
+              "value": "−3.2%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥 주간",
+              "value": "−2.5%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우 주간",
+              "value": "−3.5%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/11 AP·Reuters 마감 보도 및 세인트루이스 연은 ALFRED의 Nasdaq 지수 데이터."
+        },
+        "summary": "금요일 S&P 500 7,066.17(+0.28%), 나스닥 23,587.96(+1.09%), 다우 48,993.88(−0.31%)였습니다. 러셀 2000은 2,646.16(−0.26%)이었습니다.",
+        "changed": "12/12 발행본과 같은 정규장 종가입니다. 거래일 기준으로 SOX는 12/10 −4.69%에서 12/11 +4.24%로 돌아섰습니다.",
+        "impact": "해석. 다우와 중소형주가 내린 만큼 반등이 다른 업종으로 확산되는지 확인할 필요가 있습니다.",
+        "follow": "12/14 개장 후 상승 종목 수와 중소형주를 확인합니다.",
+        "analysis": "주간 등락은 AP 보도 기준이며 상단 카드의 등락은 전 거래일 대비입니다.",
+        "source": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+        "sourceName": "Reuters · 12/11 정규장 마감"
+      },
+      {
+        "category": "시장구조",
+        "title": "나스닥100 정기 변경 · 앤트로픽 편입, 코어위브 제외",
+        "highlight": {
+          "title": "나스닥100 정기 변경",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/3 앤트로픽 예고",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/11 전체 명단 발표",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/21 개장 전 적용",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/11 20:00 ET(12/12 10:00 KST) Nasdaq 공식 발표 · 반영 예정."
+        },
+        "summary": "나스닥이 정기 변경으로 5개 종목을 편입하고 5개를 제외합니다. 앤트로픽은 편입, 코어위브는 제외 대상입니다.",
+        "changed": "12/3 앤트로픽 편입 예고에 이어 장 마감 후 전체 변경 명단이 공개됐습니다. 12/12 아침 발행본 이후 발표입니다.",
+        "impact": "해석. 지수 추종 자금의 리밸런싱 수급과 회사별 실적·조달 여건을 구분해 확인합니다.",
+        "follow": "12/21 미국 개장 전 반영과 직전 거래일 거래량을 확인합니다.",
+        "analysis": "나스닥100(NDX) 구성 종목 변경입니다. 12/11 코어위브 정규장 하락률은 전체 명단 발표 이전 수치입니다.",
+        "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+        "sourceName": "Nasdaq 공식 보도자료 · 12/11 정기 변경"
+      },
+      {
+        "category": "거시·유가",
+        "title": "브렌트유 약 6% 하락 · 항공 강세, 에너지 약세",
+        "highlight": {
+          "title": "유가와 대표 종목",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "브렌트유",
+              "value": "약 −6%",
+              "status": "neutral"
+            },
+            {
+              "label": "유나이티드항공",
+              "value": "+10.81%",
+              "status": "neutral"
+            },
+            {
+              "label": "S&P 에너지",
+              "value": "약 −4.9%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/11 Reuters·AP 마감 보도 및 UAL 정규장 종가. 브렌트 선물 결제 등락률은 반올림."
+        },
+        "summary": "Reuters에 따르면 브렌트유 선물은 약 6% 하락 결제됐고 S&P 500 에너지 업종 지수는 약 4.9% 하락했습니다. AP는 브렌트유가 장중 4개월 저점에 닿았다고 보도했습니다.",
+        "changed": "항공 대표주 UAL은 +10.81%, DAL은 +6.76%였습니다. 석유 메이저 XOM은 −5.26%, CVX는 −5.53%였습니다.",
+        "impact": "해석: 유가 하락이 이어지면 항공 연료비 부담을 낮출 수 있습니다. 정유는 원유 재고평가와 정제마진에 미치는 영향이 다를 수 있습니다.",
+        "follow": "다음 원유 결제값과 항공유·정제마진을 각각 확인합니다.",
+        "analysis": "브렌트는 Reuters의 선물 결제 등락입니다. 항공 종목과 에너지 업종 지수는 각각의 정규장 수익률입니다.",
+        "source": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+        "sourceName": "Reuters · 12/11 브렌트 결제 및 업종 마감"
+      },
+      {
+        "category": "거시·연준",
+        "title": "쿡·월러 추가 인상 가능성 언급 · 장기금리는 하락",
+        "highlight": {
+          "title": "미국 금리·변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "연준 목표 범위",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 10년",
+              "value": "4.88%",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물 전일비",
+              "value": "−5bp",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "23.25",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 연준 공식 결정 · 12/11 재무부 CMT 및 Cboe VIX 마감(16:15 ET)."
+        },
+        "summary": "연준은 12/9 정책금리를 25bp 인상했습니다. Reuters에 따르면 쿡 이사는 추가 인상 2~3회를 지지했고 월러 이사는 2027년 추가 인상을 시사한 전망을 긍정적으로 평가했습니다.",
+        "changed": "동일 재무부 CMT 기준 10년물은 4.93%에서 4.88%로 하락했습니다. VIX는 26.23에서 23.25로 11.36% 하락했습니다.",
+        "impact": "해석: 장기금리와 변동성의 하루 하락은 긴축 경로에 대한 시장 부담이 얼마나 해소됐는지 판단하기에 이릅니다.",
+        "follow": "12/15 PPI와 이후 단기·장기 국채금리 반응을 확인합니다.",
+        "analysis": "10년물 등락은 재무부의 동일 고정만기 수익률로 계산했습니다. VIX는 Cboe 16:15 ET 마감값입니다. 추가 인상 횟수는 미확정입니다.",
+        "source": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+        "sourceName": "Reuters · 12/11 연준 인사 발언"
+      },
+      {
+        "category": "기업·실적",
+        "title": "오라클·마이크론 실적에서 AI 투자와 메모리 수요 점검",
+        "highlight": {
+          "title": "두 기업 실적 콜(KST)",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "오라클 12/15 07:00",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "마이크론 12/18 06:30",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/13 확인 · 회사 공식 IR 일정 · 실적 및 전망 미공개."
+        },
+        "summary": "오라클은 12/14 미국 장 마감 뒤 실적을 공개하고 12/15 07:00 KST에 설명회를 엽니다. 마이크론은 12/18 06:30 KST 설명회 예정입니다.",
+        "changed": "12/11 브로드컴 +8.72%, 마이크론 +6.62%, 델 −8.85%로 AI 관련주의 방향이 엇갈렸습니다. Reuters는 Dell이 서버를 공급하는 Nscale의 데이터센터 공사 일시 중단을 보도했습니다.",
+        "impact": "해석. 오라클의 클라우드 성장·자금 조달과 마이크론 메모리 가격·마진을 대조하면 수요와 증설 비용을 구분할 수 있습니다.",
+        "follow": "오라클 설비투자 가이던스와 마이크론 HBM·DRAM 출하 전망을 확인합니다.",
+        "analysis": "개별주 등락은 12/11 정규장 기준입니다. 두 실적은 발표 예정입니다.",
+        "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+        "sourceName": "Oracle 공식 IR · FY27 2분기"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "러트닉 상무장관 수출통제 청문회 예정",
+        "highlight": {
+          "title": "수출통제 청문회",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "상원 일정·증인 공지",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/17 공개 청문회",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/13 확인 · 미 상원 은행위원회 공식 일정 · 후속 조치 미확정."
+        },
+        "summary": "미 상원 은행위원회는 12/17 공개 청문회에 하워드 러트닉 상무장관이 증인으로 출석할 예정이라고 공지했습니다.",
+        "changed": "증인과 개최 일정이 공개됐습니다.",
+        "impact": "해석. 수출 허가 심사와 최종사용자 확인 절차에 관한 발언은 국내 반도체 공급망의 고객별 노출을 점검하는 데 참고할 수 있습니다.",
+        "follow": "위원회 현행 일정의 12/17 23:00 KST 개최 여부와 증언, 상무부 후속 공시를 확인합니다.",
+        "analysis": "청문회 이후 규정 개정·시행 여부는 미확정입니다.",
+        "source": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+        "sourceName": "미 상원 은행위원회 · 공개 청문회"
+      },
+      {
+        "category": "거시·경제지표",
+        "title": "11월 생산자물가·소매판매 발표 예정",
+        "highlight": {
+          "title": "경제지표 발표(KST)",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "PPI 12/15 22:30",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "소매판매 12/16 22:30",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/13 확인 · 미 노동통계국·인구조사국 공식 일정 · 11월 수치 미공개."
+        },
+        "summary": "미 노동통계국은 11월 PPI를 12/15에, 인구조사국은 11월 소매판매 속보를 12/16에 발표할 예정입니다.",
+        "changed": "12/10 CPI 공개 뒤 다음 물가와 소비 지표 발표를 앞두고 있습니다.",
+        "impact": "해석. 물가와 소비가 함께 강하면 추가 인상 기대가 커질 수 있습니다. 발표 뒤 국채금리와 세부 항목을 확인합니다.",
+        "follow": "PPI의 서비스·재화 구성과 소매판매의 주요 항목을 봅니다. 미국 11월 수출입물가도 12/17 22:30 KST에 예정돼 있습니다.",
+        "analysis": "공식 일정의 08:30 ET를 22:30 KST로 환산했습니다.",
+        "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "sourceName": "미 노동통계국 · 12월 공식 일정"
+      },
+      {
+        "category": "정책·금융",
+        "title": "미국 은행 자본 규정 최종 확정",
+        "highlight": {
+          "title": "규정 적용 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "3월 규정안 공개",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/10 최종 규정",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "2028/1/1 시행",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/10 연준·FDIC·OCC 공식 공동 발표 · 일부 조항 경과기간 적용."
+        },
+        "summary": "미국 은행 감독당국이 위험기반 자본 규정 개편을 확정했습니다. 자산 1,000억 달러 이상 은행에는 일부 증권의 미실현 손익이 규제 자본에 반영됩니다.",
+        "changed": "3월 규정안에서 최종 규정으로 진행됐습니다. 공동 발표에 따르면 대형은행의 규제 자본 요건은 전체적으로 소폭 감소할 것으로 예상됩니다.",
+        "impact": "해석: 은행별 보유증권 구성과 적용 요건에 따라 충격 흡수 여력 및 대출 정책에 미치는 영향이 다를 수 있습니다.",
+        "follow": "은행별 이행 계획과 미실현 손익의 자본 반영 범위를 확인합니다.",
+        "analysis": "Reuters 집계 S&P 500 은행 업종 지수는 12/11 약 0.8% 하락했습니다. 하락의 단독 원인이 규정이라는 근거는 확인 불가입니다.",
+        "source": "https://occ.treas.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+        "sourceName": "OCC·연준·FDIC · 12/10 최종 규정"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 소폭 하락",
+        "highlight": {
+          "title": "동일 월물 결제값",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/10",
+              "value": "$3,722.20",
+              "status": "neutral"
+            },
+            {
+              "label": "12/11",
+              "value": "$3,720.60",
+              "status": "neutral"
+            },
+            {
+              "label": "전일비",
+              "value": "−0.04%",
+              "status": "neutral"
+            },
+            {
+              "label": "주간",
+              "value": "−0.95%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/11 Dow Jones Market Data · COMEX 최근월물 2026년 12월 GCZ26 · USD/트로이온스."
+        },
+        "summary": "COMEX 금 최근월물 GCZ26이 12/11 트로이온스당 3,720.60달러에 결제됐습니다.",
+        "changed": "같은 계약의 전일 결제값 대비 −1.60달러입니다.",
+        "impact": "해석: 주식 변동성이 낮아진 날에도 금의 일간 움직임은 작았습니다. 다음 주에는 달러와 실질금리 움직임을 함께 봅니다.",
+        "follow": "다음 거래일 동일 월물 결제값을 확인합니다.",
+        "analysis": "전일 및 이번 주 수익률 모두 거래소 결제 기준입니다.",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd",
+        "sourceName": "Dow Jones Market Data · 12/11 COMEX 금 결제"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "항공",
+        "stocks": "UAL +10.81% · LUV +6.84% · DAL +6.76%",
+        "reason": "12/11 정규장 대표 종목 수익률. Reuters는 유가 하락에 따른 연료비 우려 완화를 배경으로 보도했습니다. https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/ https://tradeandticker.com/stocks"
+      },
+      {
+        "theme": "이커머스 플랫폼",
+        "stocks": "SHOP +10.31%",
+        "reason": "12/11 정규장 개별 종목 수익률. 거래량을 동반한 상승을 확인했습니다. 당일 고유 원인은 확인 불가입니다. https://www.marketbeat.com/stocks/NASDAQ/SHOP/news/ https://www.arthoralabs.com/markets/us/2026-12-11"
+      },
+      {
+        "theme": "맞춤형 AI 반도체",
+        "stocks": "AVGO +8.72%",
+        "reason": "12/11 정규장 개별 종목 수익률. 직전 실적 발표 이후 강세가 이어졌습니다. 당일 상승의 단일 원인은 확인 불가입니다. https://chartexchange.com/symbol/nasdaq-avgo/historical/ https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+      },
+      {
+        "theme": "광통신 장비",
+        "stocks": "COHR +6.96% · CIEN +4.04%",
+        "reason": "12/11 정규장 대표 종목 수익률. 두 종목이 함께 올랐습니다. 당일 고유 원인은 확인 불가입니다. https://www.arthoralabs.com/markets/us/2026-12-11 https://chartexchange.com/symbol/nyse-cien/historical"
+      },
+      {
+        "theme": "메모리·저장장치",
+        "stocks": "MU +6.62% · WDC +2.41%",
+        "reason": "12/11 정규장 개별주 수익률. 마이크론 차량용 LPDDR6 공개를 확인했습니다. 수익률에 미친 개별 재료의 영향은 확인 불가입니다. https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx https://finance.yahoo.com/quote/MU/history/ https://finance.yahoo.com/quote/WDC/history/"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "게임 소매·밈주",
+        "stocks": "GME 약 −17.6%",
+        "reason": "12/11 정규장 개별주 수익률. Reuters에 따르면 회사가 주식 수를 두 배 넘게 늘릴 계획을 발표했습니다. https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+      },
+      {
+        "theme": "독립 AI 클라우드",
+        "stocks": "IREN 약 −12% · CRWV 약 −7% · NBIS 약 −6.6%",
+        "reason": "12/11 정규장 대표 종목 수익률. Reuters가 데이터센터 투자자금 조달 우려와 함께 약세를 보도했습니다. 코어위브 지수 제외 발표는 정규장 이후입니다. https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/ https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+      },
+      {
+        "theme": "AI 서버·장비 금융",
+        "stocks": "DELL −8.85%",
+        "reason": "12/11 정규장 개별 종목 수익률. Reuters에 따르면 Dell이 서버를 공급하는 Nscale이 자금 확보 과정에서 데이터센터 공사를 일시 중단했습니다. https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/ https://www.arthoralabs.com/markets/us/2026-12-11"
+      },
+      {
+        "theme": "보험·퇴직연금 서비스",
+        "stocks": "PFG 약 −8.6%",
+        "reason": "12/11 정규장 개별주 수익률. Reuters에 따르면 일부 퇴직연금 서비스 접속이 중단됐습니다. https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+      },
+      {
+        "theme": "석유·가스",
+        "stocks": "CVX −5.53% · XOM −5.26% · COP −5.05%",
+        "reason": "12/11 정규장 개별주 수익률입니다. 별도로 S&P 500 에너지 업종 지수는 약 −4.9%였습니다. https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/ https://finance.yahoo.com/quote/CVX/history/ https://finance.yahoo.com/quote/XOM/history/ https://finance.yahoo.com/quote/COP/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석. SOX와 마이크론 반등이 국내 외국인 수급에 반영되는지를 확인합니다. 마이크론 실적에서 메모리 가격과 수요를 대조합니다. https://alfred.stlouisfed.org/series?seid=NASDAQSOX https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "theme": "광통신·네트워크",
+        "stocks": "오이솔루션 · 대한광통신",
+        "reason": "해석. 미국 광통신 대표주의 동반 상승을 참고하고 국내 업체별 수주·매출은 별도 확인합니다. https://www.arthoralabs.com/markets/us/2026-12-11"
+      },
+      {
+        "theme": "항공",
+        "stocks": "대한항공 · 제주항공",
+        "reason": "해석. 유가 하락이 지속되면 연료비에 우호적일 수 있습니다. 항공유 가격과 원달러 환율 및 연료 헤지 효과를 함께 봅니다. https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+      },
+      {
+        "theme": "정유·석유화학",
+        "stocks": "S-Oil · SK이노베이션 · 롯데케미칼",
+        "reason": "해석. 유가 하락이 원료비와 재고평가에 미치는 영향이 다릅니다. 정제마진과 제품 스프레드를 확인합니다. https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+      }
+    ],
+    "watch": [
+      "12/13 주말 휴장. 다음 미국 정규장 12/14 23:30~12/15 06:00 KST. https://www.nyse.com/trade/hours-calendars",
+      "12/15 06:00 KST 이후 오라클 실적 발표, 07:00 KST 설명회. https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+      "12/15 22:30 KST 미국 11월 PPI, 12/17 22:30 KST 미국 11월 수출입물가. https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "12/16 22:30 KST 미국 11월 소매판매. https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "12/17 23:00 KST 미 상원 은행위 수출통제 청문회. https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "12/18 06:30 KST 마이크론 실적 콜. https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+      "12/21 미국 정규장 개장 전 나스닥100 변경 적용. https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "12/11 지표 확인 · AP 주요 지수, Cboe VIX, ALFRED SOX, 미 재무부 10년 CMT. https://apnews.com/article/33be69a04075b597a0b49321d8698ea1 https://www.cboe.com/data/quotes/vix/options https://alfred.stlouisfed.org/series?seid=NASDAQSOX https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "연준 FOMC 성명 및 다음 주 시장 일정. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2 https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/"
+    ],
+    "updatedAt": "2026-12-12T22:34:37.162Z"
   }
 ]
