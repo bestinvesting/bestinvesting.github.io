@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-14",
+  "demo": false,
+  "eyebrow": "2026.12.14 · 월요일 / 07:28 KST 관측",
+  "title": "주말 반등은 혼조로,\n미국장 재개 뒤 현물 수요 확인",
+  "summary": "07:28 KST 공급자24시간 기준 BTC는0.72% 하락했고 ETH는0.04% 올라 보합권입니다. 직전 발행의 동반 반등에서 혼조로 바뀌었으며 미국 지표는 주말 이후 새 정규장이 없어12월11일 자료를 유지합니다. 최신 확인 ETF 집계도11일 동반 순유출로 그대로여서, 다음 실제 거래에서 가격과 수요의 동행 여부를 확인합니다.",
+  "takeaway": "코인 반등의 확산은 아직 미확인이고, 미국장 재개 뒤 금리·달러와 실제 ETF 수급을 함께 봅니다.",
+  "metrics": [
+    {
+      "name": "BITCOIN",
+      "symbol": "BTC / USD",
+      "value": "$47,679.03",
+      "change": "−0.72% · 공급자24h · 07:28 KST",
+      "tone": "down",
+      "source": 0
+    },
+    {
+      "name": "ETHEREUM",
+      "symbol": "ETH / USD",
+      "value": "$1,468.63",
+      "change": "+0.04% · 공급자24h · 07:28 KST",
+      "tone": "up",
+      "source": 1
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "12/11 미국 정규장 · 주말 이후",
+      "value": "23,587.96",
+      "change": "+1.09% · +253.62p",
+      "tone": "up",
+      "source": 4
+    },
+    {
+      "name": "US 2Y",
+      "symbol": "12/11 · WSJ 결제값",
+      "value": "4.755%",
+      "change": "−1.6bp · 전일WSJ 대비 산술",
+      "tone": "down",
+      "source": 5
+    },
+    {
+      "name": "US 10Y",
+      "symbol": "12/11 · WSJ 결제값",
+      "value": "4.882%",
+      "change": "−4.6bp · 전일WSJ 대비 산술",
+      "tone": "down",
+      "source": 5
+    },
+    {
+      "name": "DXY",
+      "symbol": "12/11 · 공급자 일일 CFD",
+      "value": "105.51",
+      "change": "−0.16% · 공급자 일일 표",
+      "tone": "down",
+      "source": 6
+    },
+    {
+      "name": "김치 프리미엄",
+      "symbol": "BTC · Upbit / Coinbase",
+      "value": "+1.96%",
+      "change": "07:28 KST · 전일비 미집계",
+      "source": 9
+    }
+  ],
+  "issues": [
+    {
+      "category": "거시·크립토 반응",
+      "title": "미국 새 거래는 아직, 코인 회복은 혼조",
+      "highlights": [
+        "BTC −0.72% · ETH +0.04% / 공급자24h",
+        "나스닥 +1.09% / 미국12/11",
+        "미국 지표는 직전 발행과 같은 거래일"
+      ],
+      "fact": "BTC는 최신24시간 창에서 하락했고 ETH는 소폭 상승했습니다. 나스닥23,587.96과 미2년4.755%·10년4.882%는 최근 완료된12/11 자료입니다.",
+      "change": "직전 실제12/13 발행의 BTC+2.96%·ETH+1.78%와 달리 상승이 이어지지 않았습니다. 서로 다른24시간 창의 등락률 비교이며 미국장 신규 변화는 아닙니다.",
+      "impact": "해석: 금요일 기술주 반등·금리 하락이 코인의 지속 상승을 보장하지 않습니다. 미국장 재개 전 움직임을 새 거시 정책 충격의 결과로 단정하지 않습니다.",
+      "sources": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "현물 수요",
+      "title": "ETF 주간 유입과 마지막 거래일 유출을 분리",
+      "highlights": [
+        "12/11 BTC −$197.2M · ETH −$3.0M",
+        "12/7~11 BTC +$571.3M · ETH −$21.7M",
+        "새 미국 거래일 수급은 아직 없음"
+      ],
+      "fact": "Farside 최신 입력 거래일은12/11이며 BTC·ETH 모두 순유출입니다.12/7~11 산술 누적은 BTC 순유입·ETH 순유출입니다.",
+      "change": "이는 직전 발행에서 이미 확인한 집계입니다. 주말 동안 새 거래일 ETF 흐름이 발생한 것처럼 재표기하지 않았습니다.",
+      "impact": "해석: 가격 상대강도와 해당 ETF의 설정·환매 집계는 다릅니다. 다음 실제 거래에서 BTC 주간 유입이 이어지는지, ETH 유출이 멈추는지 확인하며 자산 간 자금 이동으로 단정하지 않습니다.",
+      "sources": [
+        7,
+        8
+      ]
+    }
+  ],
+  "rotation": null,
+  "spotlight": null,
+  "story": [
+    {
+      "label": "MACRO & POLICY",
+      "title": "미국장 재개 전, 금융 여건은 최근 거래일 기준",
+      "body": "미국 금요일 나스닥 상승·금리 하락 뒤 코인의 주말 반등은 혼조로 바뀌었습니다. 새 미국 정규장이 아직 완료되지 않아 동일한금리·달러 관측값을 유지하며, 최신 코인 변동과 금요일 금융 여건을 하나의 인과로 묶지 않습니다.",
+      "note": "출처0·1·4~6 · 미국12/11과 코인12/14 07:28 KST 공급자24h"
+    },
+    {
+      "label": "CRYPTO RESPONSE",
+      "title": "의미 있는 섹터 순환은 미확인",
+      "body": "섹터 순환 점검: BTC−0.72%·ETH+0.04%·SOL−0.45%·XRP+0.20%로 관찰4종목은 혼조입니다. 이 표본만으로 시장 전체 섹터 로테이션이나 추적된 자금 이동은 확인하지 못했습니다.",
+      "note": "출처0~3 · 개별 종목 상대강도이며 전체 섹터 순위 아님"
+    }
+  ],
+  "checks": [
+    {
+      "title": "미국장 재개 뒤 동행 여부",
+      "text": "다음 완료 미국 정규장의 나스닥·2년/10년 금리·DXY와 코인 반응을 확인합니다. 휴장 직후 관측과 일일 종가를 구분합니다."
+    },
+    {
+      "title": "다음 실제 ETF 수급",
+      "text": "다음 미국 거래일 상품별 입력이 모인 뒤 BTC·ETH 순유입액을 확인합니다. 미집계 값은0으로 해석하지 않고 하루와 주간 누적을 구분합니다."
+    },
+    {
+      "title": "상대강도와 운영 위험",
+      "text": "혼조가 더 넓은 섹터 변화로 이어지는지 점검합니다. 보안 공지는 대상·버전·공식 대응을 확인하며 지갑별 위험을 네트워크 전체 장애나 가격 원인으로 확대하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coinbase BTC-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+      "asOf": "2026-12-13T22:28:13.484498+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 등락 아님"
+    },
+    {
+      "title": "Coinbase ETH-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+      "asOf": "2026-12-13T22:28:13.484931+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 등락 아님"
+    },
+    {
+      "title": "Coinbase SOL-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+      "asOf": "2026-12-13T22:28:13.426705+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 등락 아님"
+    },
+    {
+      "title": "Coinbase XRP-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+      "asOf": "2026-12-13T22:28:13.425962+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 등락 아님"
+    },
+    {
+      "title": "Nasdaq Composite 공식 개요",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+      "asOf": "2026-12-14 07:29 KST 조회 · 미국12/11 정규장23,587.96·+253.62p·+1.09% · 주말 새 정규장 없음"
+    },
+    {
+      "title": "WSJ · 12/11 미국 국채 결제값",
+      "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a",
+      "asOf": "2026-12-14 07:29 KST 재조회 · 미국12/11 결제2Y4.755%·10Y4.882% · 정확한 결제 시각 미표기 · 전일 같은WSJ 마감값 대비 산술−1.6bp·−4.6bp"
+    },
+    {
+      "title": "Investing.com DXY 일별 CFD",
+      "url": "https://kr.investing.com/indices/usdollar-historical-data",
+      "asOf": "2026-12-14 07:29 KST 조회 · 12/11 일일 행105.51·−0.16% · 페이지 상단−0.15%와 차이, 일일 표 사용 · ICE 공식 고시 아님"
+    },
+    {
+      "title": "Farside BTC ETF",
+      "url": "https://farside.co.uk/btc/",
+      "asOf": "2026-12-14 07:29 KST 조회 · 미국12/11 −$197.2M · 상품별 입력 완료, 합계는 사후 수정 가능 · 12/7~11 산술합+$571.3M"
+    },
+    {
+      "title": "Farside ETH ETF",
+      "url": "https://farside.co.uk/eth/",
+      "asOf": "2026-12-14 07:29 KST 조회 · 미국12/11 −$3.0M · 상품별 입력 완료, 합계는 사후 수정 가능 · 12/7~11 산술합−$21.7M"
+    },
+    {
+      "title": "Upbit KRW-BTC",
+      "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+      "asOf": "2026-12-13T22:28:09.743000+00:00 체결 · 64,453,000 KRW"
+    },
+    {
+      "title": "Coinbase BTC-USD ticker",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "asOf": "2026-12-13T22:28:12.562835428Z 체결 · $47689.82 USD"
+    },
+    {
+      "title": "Frankfurter USD/KRW 기준환율",
+      "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+      "asOf": "2026-12-11 기준 · USD/KRW1325.5 · 주말 이후 월요일 오전 참고값·실시간 아님 · 2026-12-13T22:28:35.657039+00:00 수신"
+    },
+    {
+      "title": "WSJ · 전일12/10 마감 비교 기준",
+      "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7",
+      "asOf": "2026-12-14 재조회 · 미국12/10 마감2Y4.771%·10Y4.928% · 재무부CMT와 구분"
+    }
+  ],
+  "publishedAt": "2026-12-13T22:30:00.683675+00:00",
+  "dataNote": "크립토2026-12-14 07:28:13 KST 수신 · Coinbase stats.last/open 공급자24시간 창, UTC당일 수익률 아님; 정확한 창 양끝 체결 시각 미제공. 미국은 주말 이후 아직 새 정규장이 완료되지 않아 최근12/11 금요일 정규장(한국12/12 06:00 종료) 사용.12/14 미국 당일 종가를 만들지 않음. Nasdaq 공식23,587.96·+253.62p·+1.09%; PreviousClose의 당일값 표시는 계산에서 제외. 금리12/11 WSJ 결제2Y4.755%·10Y4.882%, 정확한 결제 시각 미표기·CMT 아님. 같은WSJ12/10 마감4.771%·4.928% 대비 산술−1.6bp·−4.6bp이며 직전 발행본 대비 변화0과 구분. DXY12/11 공급자CFD 일일 표105.51·−0.16%(상단−0.15%와 차이),24h·ICE 고시 아님. ETF 최신12/11 BTC−$197.2M·ETH−$3.0M,12/7~11 산술 누적BTC+$571.3M·ETH−$21.7M; 직전 발행과 동일·사후 수정 가능. 김치 프리미엄=64,453,000 KRW/($47689.82 USD×2026-12-11 기준 USD/KRW1325.5)−1=+1.96%. 국내 2026-12-13T22:28:09.743000+00:00·해외 2026-12-13T22:28:12.562835428Z 체결(약2.82초 차이). USD/USDT 혼용 없음. 월요일 오전에도 주말 직전 금요일 기준환율을 쓰는 참고값이며 실시간 환율·비용 미반영. 전일 동일 시각·기준 관측이 없어 전일비 미집계.",
+  "limitations": [
+    "크립토24시간·미국 정규장·금리 결제·CFD일일·ETF 거래일은 관측 창이 다릅니다.",
+    "미 국채 전일비는 같은WSJ 시장자료의 산술 차이이며 정확한 결제 시각은 미확인입니다.",
+    "DXY 일일 표와 페이지 상단 차이를 명시하고 과거 발행본을 보존했습니다.",
+    "고정4종목 상대강도는 시장 전체 섹터 순위·추적 자금 이동이 아닙니다.",
+    "김치 프리미엄은 주말 기준환율을 계속 사용하는 참고값·전일비 미집계이며 자동 매매 판단이 아닙니다."
+  ]
+}
