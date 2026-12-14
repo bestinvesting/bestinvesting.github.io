@@ -999,5 +999,66 @@
     ],
     "createdAt": "2026-12-12T20:31:16.512Z",
     "updatedAt": "2026-12-12T20:31:16.512Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261215-0529-kst-buyback-cliff",
+    "date": "2026-12-15",
+    "title": "워시 이후 시장 추적 — 2026년 12월 15일 국내 반도체 자사주 매수 완충 소진 임박",
+    "summary": "고변동성·하방 위험 우세 유지. SK하이닉스 현행 자사주 취득 수량의 99.2%가 집행됐다는 보도로 구조적 수급 완충의 종료가 임박했다. 미국 긴축 기대와 신용위험은 지속되며 외국인 선물 매수 및 원화 강세는 일부 완충 요인이다.",
+    "asOf": "2026-12-15 05:29 KST 작성 기준. 한국 12/14 정규장 종가·언론 집계, 미국 12/14 정규장 장중·시장 호가, HY 스프레드 12/11 마감(12/14 공개).",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 15일\n\n**판정: 고변동성·하방 위험 우세 유지. 한국 반도체 수급 완충 소진 임박.** 12/13 직전 저장 보고서의 신용시장 위험 경계는 유지한다. 신규 발행 근거는 단순 지수 반등이나 외국인 연속 매도 자체가 아니라, 기존에 추적하던 SK하이닉스 자사주 취득 프로그램의 남은 수량이 매우 작아져 매수 지지 구조가 바뀔 가능성이 구체화된 점이다. 실제 종료와 후속 프로그램은 아직 확인되지 않았다.\n\n## 1. 이전 대비 관측\n\n| 지표 | 12/11 직전 저장 관측 | 12/14 최신 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.755% 마감 호가 | 4.753% 유럽 정오 호가 |\n| 미국 10년물 | 4.882% 마감 호가 | 4.874% 유럽 정오 호가 |\n| 10Y-2Y | +12.7bp | +12.1bp (장중 저점 11.7bp 보도) |\n| Fed 1월 인상 확률 | 80.4% | 약 80%; 3월 추가 인상 약 57% |\n| S&P 500 | +0.28% | -0.47% |\n| Nasdaq | +1.09% | -0.27% |\n| Dow | -0.31% | -0.52% |\n| SOX | 약 +4.2% | 반도체 지수 약 -1.2% |\n| KOSPI | 5,064.32 (-5.36%) | 5,131.24 (+1.32%) |\n| KOSDAQ | 707.88 (-3.53%) | 734.17 (+3.71%) |\n| 외국인 KOSPI 현물 | -26,909억원 | -9,652억원 |\n| 외국인 KOSPI200 선물 | +2,990계약(마감 보조) | +4,725억원(언론 집계) |\n| 삼성전자 | -5.89% | 175,500원 (-0.23%) |\n| SK하이닉스 | -8.12% | 1,191,000원 (+2.23%) |\n| 달러/원 15:30 | 1,327.7원 | 1,322.3원 |\n\n미국 지수는 12/14 장중 Reuters 관측이며 확정 종가가 아니다. 금리는 [WSJ 동일 시점 호가](https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f)로 계산했다. 이후 별도 장중 보도는 2년 4.74%, 10년 4.86%를 제시했다. 공식 H.15는 조회본에서 12/10까지만 확인됐다(2년 4.78%, 10년 4.93%). 선물 계약 수와 금액은 직접 비교하지 않으며 KRX 확정 투자자별 수급은 미확인이다.\n\n## 2. 의미 있는 구조 변화: 자사주 매수 완충 소진 임박\n\n[연합뉴스 12/14 마감 기사](https://www.yna.co.kr/amp/view/AKR20261214135200008)는 거래소 자료를 인용해 SK하이닉스가 취득 예정 1,492만주 가운데 당일 75만주를 포함한 1,480만주를 매입했다고 전했다. [KRX 자료 기반 보조 집계](https://finji.ai/finji/kr/buyback/)도 같은 수량을 제시한다. 수량 기준 진행률 99.20%, 잔여 12만주다. 직전 주에 이미 추적했던 종료 가능성이 임박한 상태로 바뀌었다. 12/15 종료 예상은 전망이며 실제 종료 공시·후속 취득 결정은 확인해야 한다. 직접 KRX 원문 재확인은 제한됐다.\n\n외국인은 7거래일 연속 현물 매도했고 12/14 기타법인은 9,382억원, 기관은 4,185억원을 순매수했다. 기타법인 매수 전체를 자사주로 간주하지 않는다. 삼성전자는 KOSPI 대비 -1.55%p, SK하이닉스는 +0.91%p였다. 자사주 지지가 감소할 경우 외국인 매도에 대한 가격 민감도가 커질 수 있으나, 기관 매수와 외국인 선물 매수, 원화 강세는 완충 요인이다. 자사주 종료 이후 가격 하락을 확정적으로 예측하지 않는다.\n\n## 3. 미국 금리·신용 및 주식시장 영향\n\n[Reuters FedWatch 보도](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/)상 1월 인상 확률은 약 80%로 직전과 유사하다. [Musalem 발언](https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/)도 추가 인상 필요성을 강조했지만 그는 2026·2027년 FOMC 투표권자가 아니며 정책 변경 발표가 아니다. 수익률곡선의 평탄화는 긴축 기대와 성장 우려가 공존할 가능성을 보여주지만 경기침체 확정 신호는 아니다.\n\n[FRED ICE BofA 하이일드 OAS](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)는 12/10 376bp에서 12/11 380bp로 확대됐다. 12/14에 공개된 과거 거래일 관측이며 당일 새로 4bp 상승한 것이 아니다. 기존 신용위험 경계를 뒷받침하되 시스템 금융위기나 새로운 신용 급변으로 판단하지 않는다.\n\n[Reuters 미국 증시](https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/)에서 반도체 지수가 Nasdaq 대비 약 -0.93%p 약세를 보였다. 기존 AI 투자·자금조달 불확실성이 지속되고 있으며 미국의 12/14 주가 약세는 한국 정규장 이후에 발생한 관측이다.\n\n## 4. 후속 확인\n\n미국: Oracle·Micron 실적과 자본지출·조달 계획, PPI, Fed 발언, HY·IG 스프레드, 주요국 중앙은행 결정 및 확정 종가·CMT. 한국: SK하이닉스 자기주식 취득 종료·추가 결정, 종료 전후 외국인·기관·기타법인 현물과 선물 수급, 신규 월물 OI·베이시스, 반도체 상대강도와 달러/원. KOSPI200 기존 고변동성·하방 위험 우세 판단은 유지하며 수급 완충 약화가 실제로 나타나는지 검증한다.",
+    "sources": [
+      {
+        "label": "연합뉴스 — 12/14 한국 마감·수급·자사주 진행",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261214135200008"
+      },
+      {
+        "label": "Finji — KRX 기반 자사주 체결 보조 집계",
+        "url": "https://finji.ai/finji/kr/buyback/"
+      },
+      {
+        "label": "한국경제 — 자사주 종료 및 수급 공백 분석",
+        "url": "https://www.hankyung.com/article/2026121490836"
+      },
+      {
+        "label": "Reuters — 미국 장중 증시",
+        "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+      },
+      {
+        "label": "Reuters — FedWatch 및 글로벌 시장",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+      },
+      {
+        "label": "WSJ — 국채 시장 호가와 금리차",
+        "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f"
+      },
+      {
+        "label": "WSJ — 금리차 장중 저점",
+        "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555"
+      },
+      {
+        "label": "Seeking Alpha/TradingView — 미국 장중 금리",
+        "url": "https://www.tradingview.com/news/seekingalpha:32b591d84094b:0-u-s-stocks-trade-lower-to-start-the-week-tech-stocks-decline/"
+      },
+      {
+        "label": "Reuters — Musalem 추가 긴축 발언",
+        "url": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+      },
+      {
+        "label": "FRED — 2년 CMT",
+        "url": "https://fred.stlouisfed.org/series/DGS2"
+      },
+      {
+        "label": "FRED — 10년 CMT",
+        "url": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      {
+        "label": "FRED — ICE BofA HY OAS",
+        "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+      }
+    ],
+    "createdAt": "2026-12-14T20:30:56.870Z",
+    "updatedAt": "2026-12-14T20:30:56.870Z"
   }
 ]
