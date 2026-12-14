@@ -13764,5 +13764,388 @@
       "FOMC 12월 공식 성명 및 주요 실적·지표 주간 전망. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2 https://www.fidelity.com/news/article/us-markets/202612130900RTRSNEWSCOMBINED_L6N47M16A_1"
     ],
     "updatedAt": "2026-12-13T22:33:25.136Z"
+  },
+  {
+    "date": "2026-12-15",
+    "session": "미국장 2026-12-14 정규장 종가(16:00 ET) · 작성 2026-12-15 07:38 KST",
+    "summary": "사실. 12/14 미국 3대 지수는 장 초반 상승분을 반납하고 하락했습니다. S&P 500 −1.15%, 나스닥 −1.18%, 다우 −1.01%, 반도체지수(SOX) −3.07%였습니다. VIX는 24.61로 올랐고 미국채 10년 고정만기 수익률은 4.86%로 2bp 하락했습니다. 장 마감 뒤 오라클은 분기 매출 221억 달러(+38%)와 클라우드 인프라 매출 100억 달러(+146%)를 발표했습니다. 해석. 반도체의 금요일 반등이 이어지지 않은 가운데 오라클의 성장 수치가 다음 정규장 반도체와 AI 인프라 종목으로 확산되는지, PPI 발표 후 금리 반응과 함께 볼 필요가 있습니다.",
+    "archiveHighlights": [
+      "장 초반 상승 반납 · 나스닥 −1.18% · SOX −3.07%",
+      "오라클 장 마감 뒤 실적 · 매출 +38% · 클라우드 인프라 +146%",
+      "VIX +5.85% · 미국채 10년 4.86%(−2bp)"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "6,984.58",
+        "change": "−1.15%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "23,308.75",
+        "change": "−1.18%"
+      },
+      {
+        "name": "DOW",
+        "value": "48,499.55",
+        "change": "−1.01%"
+      },
+      {
+        "name": "VIX",
+        "value": "24.61",
+        "change": "+5.85% · (12/14)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "4.86%",
+        "change": "−2bp · (12/14)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "8,886.08",
+        "change": "−3.07% · (12/14)"
+      },
+      {
+        "name": "금 선물",
+        "value": "$3,667.30",
+        "change": "−1.43% · (12/14 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "장 초반 상승분 반납 · 반도체 낙폭 확대",
+        "highlight": {
+          "title": "12/14 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−1.15%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−1.18%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−1.01%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−3.07%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/14 AP·Nasdaq 지수 마감 · 12/11 종가 대비."
+        },
+        "summary": "S&P 500은 오전 장중 약 1% 올랐다가 6,984.58로 마감했습니다. 나스닥은 23,308.75, 다우는 48,499.55였습니다. SOX는 8,886.08로 내렸습니다.",
+        "changed": "직전 12/11 나스닥 +1.09%, SOX +4.24%에서 각각 하락으로 전환했습니다.",
+        "impact": "해석. 대형 기술주와 은행주가 함께 내렸습니다. 다음 거래에서 장 초반 반등이 종가까지 이어지는지 확인할 필요가 있습니다.",
+        "follow": "상승·하락 종목 수와 SOX의 S&P 500 대비 수익률을 봅니다.",
+        "analysis": "SOX 수익률은 양일 종가 9,167.84와 8,886.08을 기준으로 계산했습니다. AP 지수 등락률의 표기 자릿수는 종가에서 계산한 값과 다를 수 있습니다.",
+        "source": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e",
+        "sourceName": "AP · 12/14 주요 지수 마감"
+      },
+      {
+        "category": "기업·실적",
+        "title": "오라클 · 클라우드 인프라 매출 +146%",
+        "highlight": {
+          "title": "오라클 FY27 2분기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "매출",
+              "value": "221억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "매출 전년비",
+              "value": "+38%",
+              "status": "neutral"
+            },
+            {
+              "label": "클라우드 인프라",
+              "value": "100억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "인프라 전년비",
+              "value": "+146%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/14 미국 장 마감 뒤 Oracle 공식 IR·SEC 공시 · FY27 하반기 FCF는 전망."
+        },
+        "summary": "오라클의 FY27 2분기 매출은 221억 달러, 클라우드 전체 매출은 143억 달러(+80%), 클라우드 인프라 매출은 100억 달러(+146%)였습니다. 회사는 FY27 하반기 잉여현금흐름을 약 −50억 달러로 예상했습니다.",
+        "changed": "전일 브리핑에서 예고한 실적이 12/14 미국 장 마감 후 공개됐습니다. Reuters는 2분기 매출과 3분기 매출 전망이 시장 예상을 웃돌았다고 보도했습니다.",
+        "impact": "해석. 클라우드 인프라 매출 성장과 설비 투자에 따른 현금 부담을 함께 볼 필요가 있습니다.",
+        "follow": "다음 정규장 오라클과 AI 인프라 관련주의 반응, 12/18 06:30 KST 마이크론 실적 콜을 확인합니다.",
+        "analysis": "정규장 오라클 상승률은 실적 공개 전 수치입니다. 실적 발표 후 시간외 가격은 정규장 수익률과 비교표에서 제외했습니다.",
+        "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "sourceName": "Oracle 공식 실적 · FY27 2분기"
+      },
+      {
+        "category": "거시·연준",
+        "title": "무살렘 추가 인상 필요 발언 · 장기금리 2bp 하락",
+        "highlight": {
+          "title": "12/14 정책금리·시장지표",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "연준 정책금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 2년",
+              "value": "4.72%",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 10년",
+              "value": "4.86%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "24.61",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/9 FOMC 결정 · 12/14 재무부 CMT, 16:15 ET VIX 종가, Reuters 보도."
+        },
+        "summary": "세인트루이스 연은의 무살렘 총재는 12/14 CNBC 인터뷰에서 물가를 낮추기 위해 봄까지 추가 인상이 필요하다는 견해를 밝혔습니다. 12/14 미국채 2년과 10년 고정만기 수익률은 각각 4.72%, 4.86%였습니다.",
+        "changed": "12/11 대비 2년물과 10년물은 모두 2bp 하락했습니다. 같은 기간 VIX는 23.25에서 24.61로 상승했습니다.",
+        "impact": "해석. 정책금리 견해와 당일 장기금리의 움직임은 각각 살펴야 합니다. 은행주는 자금조달 비용과 대출 성장 전망을 함께 봅니다.",
+        "follow": "12/15 22:30 KST PPI 발표 뒤 2년·10년 금리와 은행주를 확인합니다.",
+        "analysis": "무살렘 발언은 개인 견해입니다. 후속 금리 결정은 미확정입니다.",
+        "source": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/",
+        "sourceName": "Reuters · 12/14 무살렘 발언"
+      },
+      {
+        "category": "기업·임상",
+        "title": "브리스톨마이어스 · 뇌졸중 3상 1차 평가변수 미충족",
+        "highlight": {
+          "title": "LIBREXIA Stroke",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "3상 주요 결과 공개",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "1차 평가변수",
+              "value": "미충족",
+              "status": "neutral"
+            },
+            {
+              "label": "상세 결과 공개 시점",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/14 BMS 공식 발표 · LIBREXIA Stroke 3상 · 상세 데이터 발표 일정 미확정."
+        },
+        "summary": "BMS와 존슨앤드존슨은 밀벡시안의 LIBREXIA Stroke 3상이 재발성 뇌졸중 감소를 보는 1차 평가변수를 충족하지 못했다고 밝혔습니다.",
+        "changed": "12/14 결과 공개일에 BMY는 54.87달러로 −8.40% 마감했습니다.",
+        "impact": "해석. 동일 업종에서도 임상 결과가 개별주에 미치는 영향은 다를 수 있습니다.",
+        "follow": "상세 결과와 같은 물질의 다른 적응증 연구는 회사 공시를 별도로 확인합니다.",
+        "analysis": "해당 평가는 이번 임상의 1차 평가변수 기준입니다.",
+        "source": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
+        "sourceName": "BMS 공식 공지 · 12/14 임상 결과"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "COMEX 금 12월물 1.43% 하락 결제",
+        "highlight": {
+          "title": "금 선물 2026년 12월물 GCZ26",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/11 결제",
+              "value": "$3,720.60",
+              "status": "neutral"
+            },
+            {
+              "label": "12/14 결제",
+              "value": "$3,667.30",
+              "status": "neutral"
+            },
+            {
+              "label": "전 거래일 대비",
+              "value": "−1.43%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/14 Dow Jones Market Data · COMEX 최근월물 결제, USD/트로이온스."
+        },
+        "summary": "COMEX 최근월물인 2026년 12월물(GCZ26)이 3,667.30 USD/트로이온스에 결제됐습니다.",
+        "changed": "동일 계약의 12/11 결제 대비 53.30달러 하락했습니다.",
+        "impact": "해석. 주가와 금 선물이 함께 하락했습니다. 다음 결제는 달러와 실질금리 반응을 함께 확인할 필요가 있습니다.",
+        "follow": "12/15 미국 PPI 발표 뒤 같은 월물의 결제값을 비교합니다.",
+        "analysis": "양일 모두 동일 12월물의 거래소 결제값을 사용했습니다.",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1",
+        "sourceName": "WSJ·Dow Jones Market Data · 12/14 COMEX 금"
+      },
+      {
+        "category": "거시·글로벌",
+        "title": "일본 단칸 대기업 제조업 +27",
+        "highlight": {
+          "title": "일본은행 12월 단칸",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "9월 제조업 DI",
+              "value": "+24",
+              "status": "neutral"
+            },
+            {
+              "label": "12월 제조업 DI",
+              "value": "+27",
+              "status": "neutral"
+            },
+            {
+              "label": "12월 비제조업 DI",
+              "value": "+36",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/14 일본은행 공식 단칸 · 대기업 업황판단 DI, 응답 비율 차이(%p)."
+        },
+        "summary": "일본은행에 따르면 12월 대기업 제조업 업황판단 DI는 +27, 비제조업은 +36입니다.",
+        "changed": "제조업은 9월 +24에서 3p 올랐고 비제조업은 +35에서 1p 올랐습니다.",
+        "impact": "해석. 일본은행 회의를 앞두고 엔화 및 아시아 수출주에 미치는 영향을 별도로 봅니다.",
+        "follow": "12/17~18 일본은행 회의와 달러·엔, 원·달러 반응을 확인합니다.",
+        "analysis": "단칸은 업황 판단의 응답 비율 차이입니다.",
+        "source": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+        "sourceName": "일본은행 · 12/14 12월 단칸"
+      },
+      {
+        "category": "거시·정책 일정",
+        "title": "미국 PPI·소매판매와 수출통제 청문회",
+        "highlight": {
+          "title": "주요 일정(KST)",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/15 22:30 PPI",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "12/16 22:30 소매판매",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "12/17 23:00 청문회",
+              "value": "예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/15 확인 · BLS·Census·미 상원 은행위원회 공식 일정 · 결과 미발표."
+        },
+        "summary": "미국 11월 PPI와 소매판매, 러트닉 상무장관이 출석 예정인 수출통제 감독 청문회가 예정돼 있습니다.",
+        "changed": "미국 물가와 소비를 확인할 수 있는 이번 주 첫 주요 발표를 앞두고 있습니다.",
+        "impact": "해석. 물가·소비 결과는 금리 경로에, 청문회 발언은 반도체 수출 정책 기대에 영향을 줄 수 있습니다.",
+        "follow": "PPI의 서비스·재화 구성, 소비 지표의 주요 항목, 청문회 공개 증언과 공식 규정 변경 여부를 확인합니다.",
+        "analysis": "청문회 이후 조치와 발표 전 경제지표 값은 미확정입니다.",
+        "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "sourceName": "미 노동통계국 · 12월 공개 일정"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "미디어·콘텐츠",
+        "stocks": "SKYD +9.63%",
+        "reason": "12/14 정규장 개별 종목. 상승의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-14-2026 https://query2.finance.yahoo.com/v8/finance/chart/SKYD?range=5d&interval=1d"
+      },
+      {
+        "theme": "클라우드 모니터링",
+        "stocks": "DDOG +6.44%",
+        "reason": "12/14 정규장 개별 종목. 상승의 단일 원인은 확인 불가입니다. https://ph.investing.com/equities/datadog-inc-historical-data https://quant500.com/sp500-gainers-losers"
+      },
+      {
+        "theme": "전력·유틸리티",
+        "stocks": "PCG +6.18% · CEG +4.32%",
+        "reason": "12/14 대표 종목 수익률입니다. S&P 500 유틸리티 업종 지수는 별도로 +0.81%였습니다. 개별 종목 상승 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-14-2026 https://portfolio-terminal.com/markets/stock-market-close"
+      },
+      {
+        "theme": "전기차·로보택시",
+        "stocks": "TSLA +3.84%",
+        "reason": "12/14 정규장 개별 종목. 로보택시 전용 충전 시설 관련 보도가 나왔습니다. 주가 상승의 단독 원인은 확인 불가입니다. https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/ https://portfolio-terminal.com/markets/stock-market-close"
+      },
+      {
+        "theme": "저장장치",
+        "stocks": "WDC +3.77% · STX +3.17%",
+        "reason": "12/14 정규장 대표 종목 수익률. 상승의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-14-2026 https://query2.finance.yahoo.com/v8/finance/chart/WDC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/STX?range=5d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "비디오게임 퍼블리싱",
+        "stocks": "TTWO −9.40%",
+        "reason": "12/14 정규장 개별 종목. 하락의 단일 원인은 확인 불가입니다. https://quant500.com/sp500-gainers-losers https://query2.finance.yahoo.com/v8/finance/chart/TTWO?range=5d&interval=1d"
+      },
+      {
+        "theme": "대형 제약·임상",
+        "stocks": "BMY −8.40%",
+        "reason": "12/14 정규장 개별 종목. 회사가 뇌졸중 3상 주요 평가변수 미충족을 발표했습니다. https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx https://query2.finance.yahoo.com/v8/finance/chart/BMY?range=5d&interval=1d"
+      },
+      {
+        "theme": "온라인 여행 예약",
+        "stocks": "EXPE −6.02%",
+        "reason": "12/14 정규장 개별 종목. 하락의 단일 원인은 확인 불가입니다. https://techcortex.net/biggest-stock-movers-today-december-14-2026 https://query2.finance.yahoo.com/v8/finance/chart/EXPE?range=5d&interval=1d"
+      },
+      {
+        "theme": "반도체 설계·제조",
+        "stocks": "INTC −5.11% · NVDA −3.07% · MU −2.26%",
+        "reason": "12/14 정규장 개별 종목 수익률입니다. SOX 지수는 별도로 −3.07%였습니다. https://indexes.nasdaq.com/Index/Overview/sox https://query2.finance.yahoo.com/v8/finance/chart/INTC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d"
+      },
+      {
+        "theme": "미국 대형은행",
+        "stocks": "JPM −2.91% · BAC −2.36%",
+        "reason": "12/14 정규장 대표 종목 수익률. AP는 높은 금리로 인한 성장 부담 우려 속에서 은행주가 지수에 부담을 줬다고 보도했습니다. https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c https://portfolio-terminal.com/markets/stock-market-close"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "반도체·메모리",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석. SOX와 마이크론 약세의 국내 수급 반영을 보되, 장 마감 후 나온 오라클 실적과 12/18 마이크론 가이던스를 함께 확인합니다. https://indexes.nasdaq.com/Index/Overview/sox https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "theme": "전력기기·데이터센터",
+        "stocks": "HD현대일렉트릭 · LS ELECTRIC · 효성중공업",
+        "reason": "해석. 미국 전력주 강세와 오라클의 클라우드 투자는 참고 요인입니다. 국내 기업은 북미 수주와 인도 시점을 별도 확인합니다. https://portfolio-terminal.com/markets/stock-market-close https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+      },
+      {
+        "theme": "전기차·부품",
+        "stocks": "현대차 · 기아 · 현대모비스",
+        "reason": "해석. 테슬라 개별 상승이 국내 자동차에 일률적으로 이어지는지보다 차종별 수요와 로보택시 사업의 전개를 확인합니다. https://portfolio-terminal.com/markets/stock-market-close"
+      },
+      {
+        "theme": "은행",
+        "stocks": "KB금융 · 신한지주 · 하나금융지주",
+        "reason": "해석. 미국 은행주 하락이 국내 금융주 수급에 미치는 영향을 국내 금리와 원·달러 변동을 함께 놓고 확인합니다. https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+      }
+    ],
+    "watch": [
+      "12/15 23:30~12/16 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/15 22:30 KST 미국 11월 PPI · 12/17 22:30 KST 미국 11월 수출입물가. https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "12/16 22:30 KST 미국 11월 소매판매. https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "12/17 23:00 KST 미 상원 수출통제 청문회. https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "12/18 06:30 KST 마이크론 실적 콜. https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+      "12/17~18 일본은행 금융정책회의. https://www.boj.or.jp/en/about/calendar/",
+      "12/14 지표 원자료 · Nasdaq SOX, Yahoo Finance의 VIX 마감 시계열, 미 재무부 CMT. https://indexes.nasdaq.com/Index/Overview/sox https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d https://portfolio-terminal.com/markets/vix https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "오라클 SEC 실적 공시와 Reuters의 실적 보도. https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm https://wsau.com/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
+      "연준 12월 FOMC 공식 성명. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+    ],
+    "updatedAt": "2026-12-14T22:38:38.305Z"
   }
 ]
