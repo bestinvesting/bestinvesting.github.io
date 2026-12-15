@@ -1060,5 +1060,58 @@
     ],
     "createdAt": "2026-12-14T20:30:56.870Z",
     "updatedAt": "2026-12-14T20:30:56.870Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261216-0529-kst-fx-flow-stress",
+    "date": "2026-12-16",
+    "title": "워시 이후 시장 추적 — 2026년 12월 16일 원화 급락과 외국인 주식·환헤지 압력",
+    "summary": "고변동성·하방 위험 우세 유지. 국내 외국인 매도와 달러선물 매수, 원화 약세가 동반되며 기존 수급 완충 약화. 미국 AI 실적 개선에도 광범위한 위험선호 회복은 미확인.",
+    "asOf": "2026-12-16 05:29 KST 점검 기준. 한국 12/15 정규장 종가·언론 집계, 미국 12/15 정규장 장중·시장 호가.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 16일\n\n**고변동성·하방 위험 우세 유지. 국내 주식 수급 위험에 외환시장 압력까지 동반.** 직전 12/15 저장 보고서에서 완충 요인으로 평가한 원화 강세와 외국인 주가지수 선물 매수가 약화됐다.\n\n| 지표 | 직전 12/14 관측 | 최신 12/15 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.753% | 4.734% |\n| 미국 10년물 | 4.874% | 4.875% (후속 4.855%) |\n| 10Y−2Y | +12.1bp | +14.1bp |\n| Fed 1월 최소 25bp 인상 확률 | 약 80% | 82.7% |\n| S&P 500 | -0.47% | -0.84% |\n| Nasdaq | -0.27% | -0.30% |\n| Dow | -0.52% | -1.38% |\n| SOX/반도체 | 약 -1.2% | +1.0% |\n| KOSPI | 5,131.24 (+1.32%) | 5,010.04 (-2.36%) |\n| KOSDAQ | 734.17 (+3.71%) | 740.52 (+0.86%) |\n| 외국인 KOSPI 현물 | -9,652억원 | -28,034억원 |\n| 외국인 주가지수 선물 | +4,725억원 | 약 -280억원(보조 집계) |\n| 기관 KOSPI 현물 | +4,185억원 | +2,995억원 |\n| 삼성전자 | 175,500원 (-0.23%) | 171,700원 (-2.17%) |\n| SK하이닉스 | 1,191,000원 (+2.23%) | 1,155,000원 (-3.02%) |\n| 달러/원 15:30 | 1,322.3원 | 1,344.4원 (+22.1원) |\n\n미국 지수 장중, 금리는 미국 오전 동시 호가이며 후속 10년물과 2년물을 혼합하지 않는다. 한국은 정규장 종가·언론 마감 집계, 선물은 별도 보조 집계로 시장 범위와 시점 차이가 있어 직접적인 금액 비교는 제한된다. 공식 CMT 및 KRX 확정 수급 미확인.\n\n## 구조 변화\n\n[연합인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449733)에 따르면 달러/원이 1.67% 상승하고 외국인 달러선물 순매수가 장중 20만 계약을 넘었다. 이후 일부 축소됐다. 기존 달러 숏 청산 또는 환헤지 가능성이 있어 추세적 원화 약세 베팅으로 단정하지 않는다. 통화선물과 주가지수 선물은 별개다. [연합뉴스](https://www.yna.co.kr/view/AKR20261215140351008?section=market-plus/all) 기준 외국인 현물은 8거래일 누적 약 10조5,528억원 순매도, 당일은 전일 약 2.9배다. KOSPI 장중 저점은 4,899.99였다. 기타법인 8,103억원 순매수 전부를 자사주로 보지 않는다. SK하이닉스 자사주 누적 취득 약 19.13조원과 종료 수순이 보도됐지만 전일 수량 보도와 당일 추가 수량이 상충해 진행률 재계산을 보류하며 실제 종료 공시를 확인해야 한다. 삼성전자 상대수익률 +0.19%p, SK하이닉스 -0.66%p(KOSPI 대비). 주요 은행주도 약세였다.\n\n## 미국 영향\n\n[BLS PPI](https://www.bls.gov/news.release/ppi.nr0.htm) 11월 전월비 -0.1%, 전년비 +5.7%, 식품·에너지·무역서비스 제외 +0.4% 전월비, 서비스 +0.5% 전월비. 기조 물가 압력이 남아 있어 긴축 경계 유지. [Oracle 실적](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/) 매출 +38%, 클라우드 인프라 +146%, 신규 클라우드 인프라 계약 420억 달러. AI 수요 전반 붕괴와는 상반되나 계약은 즉시 실현되는 매출이 아니다. [Reuters](https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/) 장중 SOX +1%, Nasdaq -0.30%, 엔비디아 -2.5%로 기업별 차별화 지속. 자금조달·수출 위험 해소는 미확인.\n\n## 한국 영향 및 후속 확인\n\n외국인 주식 매도와 원화 급락의 동반 발생으로 기존 수급 위험에 환율 위험이 더해졌다. 다만 코스닥 상승과 기관·개인 매수는 완충이며 시스템 위기 확정은 아니다. 한국 정규장 종가는 미국 최신 장중 관측 이전이다. KOSPI200 고변동성·하방 위험 우세 유지. 원달러 1,340원대 지속, 통화선물 및 주가지수 선물 OI·베이시스·확정 수급, 자사주 종료 공시, Micron 실적과 미국 신용 스프레드, 공식 CMT 및 확정 종가를 추적한다.\n\n## 출처\n- [연합뉴스 한국 정규장 마감](https://www.yna.co.kr/view/AKR20261215140351008?section=market-plus/all)\n- [연합인포맥스 외환 마감](https://news.einfomax.co.kr/news/articleView.html?idxno=4449733)\n- [한국경제 자사주 종료 수순](https://www.hankyung.com/article/2026121521027)\n- [한국경제 종목 종가](https://markets.hankyung.com/indices/kospi)\n- [선물 보조 집계](https://snowshagal.com/market/investor-flows/)\n- [Reuters 미국 증시 및 FedWatch](https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/)\n- [Reuters 10년물 장중](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/)\n- [Investing.com 미국 오전 금리](https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825)\n- [BLS 11월 PPI](https://www.bls.gov/news.release/ppi.nr0.htm)\n- [Oracle 실적 원문](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/)",
+    "sources": [
+      {
+        "label": "연합뉴스 한국 정규장 마감",
+        "url": "https://www.yna.co.kr/view/AKR20261215140351008?section=market-plus/all"
+      },
+      {
+        "label": "연합인포맥스 외환 마감",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449733"
+      },
+      {
+        "label": "한국경제 자사주 종료 수순",
+        "url": "https://www.hankyung.com/article/2026121521027"
+      },
+      {
+        "label": "한국경제 종목 종가",
+        "url": "https://markets.hankyung.com/indices/kospi"
+      },
+      {
+        "label": "선물 보조 집계",
+        "url": "https://snowshagal.com/market/investor-flows/"
+      },
+      {
+        "label": "Reuters 미국 증시 및 FedWatch",
+        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+      },
+      {
+        "label": "Reuters 10년물 장중",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+      },
+      {
+        "label": "Investing.com 미국 오전 금리",
+        "url": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825"
+      },
+      {
+        "label": "BLS 11월 PPI",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+      },
+      {
+        "label": "Oracle 실적 원문",
+        "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+      }
+    ],
+    "createdAt": "2026-12-15T20:31:14.001Z",
+    "updatedAt": "2026-12-15T20:31:14.001Z"
   }
 ]
