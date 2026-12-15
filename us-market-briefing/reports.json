@@ -14147,5 +14147,393 @@
       "연준 12월 FOMC 공식 성명. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
     ],
     "updatedAt": "2026-12-14T22:38:38.305Z"
+  },
+  {
+    "date": "2026-12-16",
+    "session": "미국장 2026-12-15 정규장 종가(16:00 ET) · 작성 2026-12-16 07:37 KST",
+    "summary": "사실. 12/15 미국 3대 지수와 S&P 500의 11개 업종이 모두 하락했습니다. S&P 500 −1.30%, 나스닥 −0.87%, 다우 −1.62%, SOX −0.52%였습니다. 오라클 +9.86%, 클라우드플레어 +10.27%로 일부 AI 인프라주는 강세였지만 엔비디아는 −3.56%였습니다. 미국 11월 PPI는 전월 대비 −0.1%, 서비스는 +0.5%였습니다. 해석. 에너지 가격 하락이 전체 물가를 낮췄고 서비스 가격은 여전히 상승했습니다. 미국 소매판매와 마이크론 실적에서 수요를 확인할 필요가 있습니다.",
+    "archiveHighlights": [
+      "전 업종 하락 · S&P 500 −1.30% · 다우 −1.62%",
+      "AI주 엇갈림 · 오라클 +9.86% · 엔비디아 −3.56%",
+      "11월 PPI 전월비 −0.1% · 서비스 +0.5%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "6,893.46",
+        "change": "−1.30%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "23,106.43",
+        "change": "−0.87%"
+      },
+      {
+        "name": "DOW",
+        "value": "47,713.51",
+        "change": "−1.62%"
+      },
+      {
+        "name": "VIX",
+        "value": "25.40",
+        "change": "+3.21% · (12/15)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "4.84%",
+        "change": "−2bp · (12/15)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "8,840.19",
+        "change": "−0.52% · (12/15)"
+      },
+      {
+        "name": "금 선물",
+        "value": "$3,716.10",
+        "change": "+1.33% · (12/15 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "미국 3대 지수와 S&P 500 전 업종 하락",
+        "highlight": {
+          "title": "12/15 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−1.30%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−0.87%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−1.62%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−0.52%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/15 AP·Reuters 최종 마감, Yahoo Finance SOX 일별 데이터 · 12/14 종가 대비."
+        },
+        "summary": "미국 3대 지수가 이틀째 동반 하락했습니다. Reuters 집계에서 S&P 500 11개 업종이 모두 내렸으며 에너지 −2.4%, 금융 −1.6%였습니다.",
+        "changed": "다우 낙폭은 12/14 −1.01%에서 −1.62%로 커졌습니다. SOX는 장중 최대 약 2.7% 상승한 뒤 −0.52%로 마쳤습니다.",
+        "impact": "해석. 일부 AI 인프라 종목의 매수세가 시장 전반으로 이어지지 않았습니다. 다음 장에서 상승 종목 수가 회복되는지를 확인할 필요가 있습니다.",
+        "follow": "12/16 정규장에 에너지·금융 낙폭 및 반도체 업종 내 움직임을 확인합니다.",
+        "analysis": "상단 수익률은 각 지수의 전 거래일 종가 대비입니다.",
+        "source": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "sourceName": "Reuters · 12/15 뉴욕 증시 마감"
+      },
+      {
+        "category": "거시·물가",
+        "title": "11월 PPI 전월비 −0.1% · 서비스는 +0.5%",
+        "highlight": {
+          "title": "미국 11월 생산자물가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "최종수요 전월비",
+              "value": "−0.1%",
+              "status": "neutral"
+            },
+            {
+              "label": "최종수요 전년비",
+              "value": "+5.7%",
+              "status": "neutral"
+            },
+            {
+              "label": "서비스 전월비",
+              "value": "+0.5%",
+              "status": "neutral"
+            },
+            {
+              "label": "식품·에너지·무역서비스 제외",
+              "value": "+0.4%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/15 BLS 공식 발표 · 전월비 계절조정, 전년비 비계절조정."
+        },
+        "summary": "BLS에 따르면 11월 최종수요 PPI는 전월보다 0.1% 내렸습니다. 재화는 1.4%, 에너지는 6.8% 하락했고 서비스는 0.5% 상승했습니다.",
+        "changed": "10월 최종수요 PPI는 이번 발표에서 +0.1%로 집계됐습니다. 식품·에너지·무역서비스를 제외한 지표는 10월과 11월 모두 전월 대비 +0.4%였습니다.",
+        "impact": "해석. 전체 물가 하락에는 에너지 가격이 크게 기여했습니다. 서비스 가격 상승이 이어지는지 다음 물가 지표를 봐야 합니다.",
+        "follow": "12/16 미국 소매판매와 12/17 수출입물가를 확인합니다.",
+        "analysis": "전월비와 전년비, 전체와 제외 지표를 각각 구분했습니다.",
+        "source": "https://www.bls.gov/news.release/ppi.htm",
+        "sourceName": "미 노동통계국 · 11월 PPI"
+      },
+      {
+        "category": "거시·연준",
+        "title": "윌리엄스 추가 긴축 가능성 언급 · 10년물 4.84%",
+        "highlight": {
+          "title": "미 국채·변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미국채 2년",
+              "value": "4.67%",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 10년",
+              "value": "4.84%",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물 전일비",
+              "value": "−2bp",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "+3.21%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/15 재무부 CMT, VIX 16:15 ET 데이터, 뉴욕 연은 공식 연설 및 Reuters."
+        },
+        "summary": "12/15 미국채 2년물과 10년물의 고정만기 수익률은 각각 4.67%, 4.84%였습니다. Reuters에 따르면 뉴욕 연은 윌리엄스 총재는 물가 안정을 위해 내년 더 높은 금리가 필요할 가능성을 언급했습니다.",
+        "changed": "12/14 대비 2년물 −5bp, 10년물 −2bp였습니다. VIX는 24.61에서 25.40으로 상승했습니다.",
+        "impact": "해석. 연준 인사의 향후 정책 견해와 당일 시장금리 반응을 구분해 볼 필요가 있습니다.",
+        "follow": "소매판매 발표 뒤 단기 금리와 업종별 거래를 확인합니다.",
+        "analysis": "향후 기준금리 결정은 미확정입니다.",
+        "source": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+        "sourceName": "뉴욕 연은 · 12/15 윌리엄스 연설"
+      },
+      {
+        "category": "기업·실적",
+        "title": "오라클 실적 반응 · 클라우드플레어 계약 발표 후 급등",
+        "highlight": {
+          "title": "AI 인프라 대표주",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "오라클",
+              "value": "+9.86%",
+              "status": "neutral"
+            },
+            {
+              "label": "클라우드플레어",
+              "value": "+10.27%",
+              "status": "neutral"
+            },
+            {
+              "label": "클라우드플레어 계약",
+              "value": "86억 달러 초과",
+              "status": "neutral"
+            },
+            {
+              "label": "엔비디아",
+              "value": "−3.56%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/15 정규장 종가 · Oracle SEC 자료·Cloudflare 회사 공시 · 계약은 다년간 규모."
+        },
+        "summary": "오라클은 전일 장 마감 뒤 분기 매출 +38%, 클라우드 인프라 매출 +146%와 신규 클라우드 인프라 계약 420억 달러를 공개했습니다. 클라우드플레어는 7년간 86억 달러가 넘는 AI 고객 계약을 12/14 발표했습니다.",
+        "changed": "12/15 첫 정규장에서 오라클은 108.32달러(+9.86%), 클라우드플레어는 343.54달러(+10.27%)로 마쳤습니다. 엔비디아는 119.22달러(−3.56%)였습니다.",
+        "impact": "해석. 두 회사의 계약 발표가 AI 투자 수요를 보여줬지만 반도체 대표주 주가의 반응은 엇갈렸습니다. 증설비용과 매출 인식 시점을 함께 봅니다.",
+        "follow": "오라클 현금흐름과 클라우드플레어의 인프라 공급 일정, 12/18 마이크론 실적 발표를 확인합니다.",
+        "analysis": "계약 총액과 당기 매출은 별도 수치입니다. 정규장 수익률은 12/14 종가 대비입니다.",
+        "source": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+        "sourceName": "Cloudflare 공식 발표 · AI 인프라 계약"
+      },
+      {
+        "category": "기업·실적",
+        "title": "화이자 2027년 가이던스 공개 · 주가 하락",
+        "highlight": {
+          "title": "화이자 전망과 정규장 반응",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "2027 매출",
+              "value": "580억~610억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "2027 조정 EPS",
+              "value": "$2.70~$2.90",
+              "status": "neutral"
+            },
+            {
+              "label": "PFE",
+              "value": "−4.90%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/15 회사 공식 가이던스 및 12/15 정규장 종가 · 2027 수치는 전망."
+        },
+        "summary": "화이자가 2027년 매출 580억~610억 달러, 조정 희석 EPS 2.70~2.90달러를 제시했습니다.",
+        "changed": "2026년 전망을 재확인하고 2027년 전망을 새로 공개했습니다. 주가는 26.59달러로 마감했습니다.",
+        "impact": "해석. 특허 만료에 따른 매출 감소를 신규 제품이 얼마나 상쇄하는지가 관건입니다.",
+        "follow": "제품별 매출과 신약 판매 추이를 확인합니다.",
+        "analysis": "주가는 12/15 정규장 종가이며 2027 수치는 회사 전망입니다.",
+        "source": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full",
+        "sourceName": "Pfizer 공식 발표 · 2027 가이던스"
+      },
+      {
+        "category": "거시·원자재",
+        "title": "원유 약 2% 하락 · COMEX 금 12월물 반등",
+        "highlight": {
+          "title": "12/15 선물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "브렌트",
+              "value": "$83.17/배럴",
+              "status": "neutral"
+            },
+            {
+              "label": "WTI",
+              "value": "$76.08/배럴",
+              "status": "neutral"
+            },
+            {
+              "label": "COMEX 금 12월물",
+              "value": "$3,716.10",
+              "status": "neutral"
+            },
+            {
+              "label": "금 전일비",
+              "value": "+1.33%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/15 Reuters·Dow Jones 결제 보도 · 금은 COMEX 최근월물 GCZ26, USD/트로이온스."
+        },
+        "summary": "브렌트와 WTI는 각각 약 1.9% 하락 결제했습니다. Dow Jones가 보도한 COMEX 최근월물인 2026년 12월물 금은 3,716.10 USD/트로이온스에 결제됐습니다.",
+        "changed": "같은 금 월물의 12/14 결제 3,667.30달러 대비 48.80달러 상승했습니다.",
+        "impact": "해석. 수요 둔화 우려가 원유에 부담이 될 수 있습니다. 금과 원유 가격의 후속 움직임은 달러 및 실물 수요와 함께 봅니다.",
+        "follow": "미국 원유 재고 발표와 다음 동일 월물 금 결제값을 확인합니다.",
+        "analysis": "금은 양일 동일 계약의 결제값으로 등락률을 계산했습니다.",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411",
+        "sourceName": "WSJ·Dow Jones · 12/15 금 선물 결제"
+      },
+      {
+        "category": "정책·반도체",
+        "title": "미 상원 수출통제 청문회 예정",
+        "highlight": {
+          "title": "상원 수출통제 감독",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "청문회 일정·증인 공개",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "12/17 23:00 KST 청문회",
+              "value": "예정",
+              "status": "pending"
+            },
+            {
+              "label": "규정 변경 여부",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/16 확인 · 미 상원 은행위원회 공식 일정 · 후속 조치 미확정."
+        },
+        "summary": "미 상원 은행위원회는 12/17 수출통제 감독 청문회에 하워드 러트닉 상무장관이 증인으로 출석할 예정이라고 공지했습니다.",
+        "changed": "Reuters는 12/15 엔비디아가 일부 중국향 AI 칩 출하를 중단했다고 보도했습니다.",
+        "impact": "해석. 수출 허가와 최종사용자 확인 절차의 변화는 국내 반도체 공급망의 고객별 노출 판단에 영향을 줄 수 있습니다.",
+        "follow": "공개 증언과 상무부 후속 공지를 확인합니다.",
+        "analysis": "칩 출하 관련 내용은 Reuters 보도에 근거합니다. 후속 규정은 미확정입니다.",
+        "source": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+        "sourceName": "미 상원 은행위원회 · 공식 청문회 일정"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "클라우드 네트워크·보안",
+        "stocks": "NET +10.27%",
+        "reason": "12/15 정규장 대표 종목 수익률. 회사가 86억 달러를 웃도는 7년 계약을 공개했습니다. https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ https://query2.finance.yahoo.com/v8/finance/chart/NET?range=5d&interval=1d"
+      },
+      {
+        "theme": "클라우드 인프라 서비스",
+        "stocks": "ORCL +9.86%",
+        "reason": "12/15 정규장 대표 종목 수익률. 전일 장 마감 뒤 실적과 신규 계약을 발표했습니다. https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+      },
+      {
+        "theme": "생성형 AI 모델",
+        "stocks": "ANT +4.88%",
+        "reason": "12/15 정규장 대표 종목 수익률. 나스닥100 편입은 12/21 예정이며 당일 상승의 단일 원인은 확인 불가입니다. https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html https://query2.finance.yahoo.com/v8/finance/chart/ANT?range=5d&interval=1d"
+      },
+      {
+        "theme": "데이터센터 리츠",
+        "stocks": "EQIX +4.27% · DLR +2.43%",
+        "reason": "12/15 정규장 개별 종목 수익률. 대표 종목이 동반 상승했습니다. 당일 고유 원인은 확인 불가입니다. https://query2.finance.yahoo.com/v8/finance/chart/EQIX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DLR?range=5d&interval=1d"
+      },
+      {
+        "theme": "반도체 설계 IP",
+        "stocks": "ARM +2.99%",
+        "reason": "12/15 정규장 개별 종목 수익률. SOX는 별도로 −0.52%였습니다. 당일 고유 원인은 확인 불가입니다. https://query2.finance.yahoo.com/v8/finance/chart/ARM?range=5d&interval=1d https://tw.stock.yahoo.com/quote/%5ESOX"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "대형 제약",
+        "stocks": "PFE −4.90% · JNJ −1.49%",
+        "reason": "12/15 정규장 개별 종목 수익률. 화이자는 2027년 실적 전망을 공개했습니다. https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full https://query2.finance.yahoo.com/v8/finance/chart/PFE?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/JNJ?range=5d&interval=1d"
+      },
+      {
+        "theme": "가상자산 거래·보유 기업",
+        "stocks": "COIN −4.64% · MSTR −3.88%",
+        "reason": "12/15 정규장 개별 종목 수익률. 당일 개별 하락의 단일 원인은 확인 불가입니다. https://query2.finance.yahoo.com/v8/finance/chart/COIN?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MSTR?range=5d&interval=1d"
+      },
+      {
+        "theme": "AI 가속기 대표주",
+        "stocks": "NVDA −3.56%",
+        "reason": "12/15 정규장 개별 종목 수익률. Reuters는 일부 중국향 AI 칩 출하 중단을 보도했습니다. https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d"
+      },
+      {
+        "theme": "석유·가스 메이저",
+        "stocks": "XOM −3.04% · CVX −2.77%",
+        "reason": "12/15 정규장 대표 종목 수익률입니다. Reuters가 집계한 S&P 500 에너지 업종 지수는 별도로 약 −2.4%였습니다. https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/ https://query2.finance.yahoo.com/v8/finance/chart/XOM?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CVX?range=5d&interval=1d"
+      },
+      {
+        "theme": "미국 대형은행",
+        "stocks": "JPM −1.25% · WFC −0.96%",
+        "reason": "12/15 정규장 대표 종목 수익률입니다. Reuters가 집계한 S&P 500 금융 업종 지수는 별도로 약 −1.6%였습니다. https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ https://query2.finance.yahoo.com/v8/finance/chart/JPM?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/WFC?range=5d&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "반도체·메모리",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석. SOX와 엔비디아 약세를 국내 수급과 대조합니다. 마이크론 실적에서 메모리 가격·출하 전망을 확인합니다. https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "theme": "전력기기·데이터센터",
+        "stocks": "HD현대일렉트릭 · LS ELECTRIC · 효성중공업",
+        "reason": "해석. 오라클·클라우드플레어 계약을 데이터센터 수요의 참고 자료로 보고 국내 업체별 북미 수주를 확인합니다. https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+      },
+      {
+        "theme": "정유·항공",
+        "stocks": "S-Oil · SK이노베이션 · 대한항공",
+        "reason": "해석. 유가 하락은 재고 평가와 항공 연료비에 다른 방향으로 영향을 줄 수 있습니다. 정제마진·항공유·환율을 함께 확인합니다. https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+      }
+    ],
+    "watch": [
+      "12/16 23:30~12/17 06:00 KST 다음 미국 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/16 22:30 KST 미국 11월 소매판매. https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "12/17 22:30 KST 미국 11월 수출입물가. https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "12/17 23:00 KST 미 상원 수출통제 청문회. https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "12/18 06:30 KST 마이크론 실적 설명회. https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+      "12/17~18 일본은행 금융정책회의. https://www.boj.or.jp/en/about/calendar/",
+      "12/21 미국 개장 전 나스닥100 정기 변경 반영. https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+      "12/15 지수·금리 데이터. https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc https://tw.stock.yahoo.com/quote/%5ESOX https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=5d&interval=1d https://squawkflow.com/now https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "미국 11월 PPI 세부 보고서 및 12/14 COMEX 금 결제 비교 자료. https://www.bls.gov/ppi/detailed-report/ppi-detailed-report-november-2026.pdf https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1"
+    ],
+    "updatedAt": "2026-12-15T22:37:54.834Z"
   }
 ]
