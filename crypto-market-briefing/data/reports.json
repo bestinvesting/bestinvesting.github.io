@@ -1,5 +1,267 @@
 [
   {
+    "date": "2026-12-16",
+    "demo": false,
+    "publishedAt": "2026-12-15T22:33:25.650070+00:00",
+    "eyebrow": "2026.12.16 · 수요일 / 07:31 KST 관측",
+    "title": "물가 완화는 불균일,\n주식 약세 속 ETH 상대강도",
+    "summary": "07:31 KST 공급자24시간 기준 BTC는0.08% 하락했고 ETH는2.16% 상승했습니다. 미국12월15일 나스닥은0.87% 하락했으며 달러와 미 국채금리는 낮아졌습니다. 생산자물가의 전체 지수 하락과 기조 지표 상승을 구분하고, 코인 반등의 지속성과 현물 수요를 확인할 때입니다.",
+    "takeaway": "달러·금리 하락에도 주식은 약했고, ETH의 상대강도를 시장 전체 자금 순환으로 확대하지 않습니다.",
+    "sources": [
+      {
+        "title": "Coinbase BTC-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+        "asOf": "2026-12-15T22:31:26.936854+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 수익률 아님"
+      },
+      {
+        "title": "Coinbase ETH-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+        "asOf": "2026-12-15T22:31:27.040828+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 수익률 아님"
+      },
+      {
+        "title": "Coinbase SOL-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+        "asOf": "2026-12-15T22:31:26.981138+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 수익률 아님"
+      },
+      {
+        "title": "Coinbase XRP-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+        "asOf": "2026-12-15T22:31:26.931800+00:00 수신 · stats.last/open 공급자24시간 창 · UTC당일 수익률 아님"
+      },
+      {
+        "title": "Nasdaq Composite 공식 개요",
+        "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+        "asOf": "12/16 07:32 KST 조회 · 미국12/15 정규장23,106.43 · 직전23,308.75 대비−202.32p·산술−0.87% · 공식 −204.55p 표시는 산술 불일치로 제외·AP 대조"
+      },
+      {
+        "title": "미 재무부 · Daily Treasury Par Yield Curve XML",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "asOf": "12/16 07:33 KST 조회 · 12/15 CMT2Y4.67%·10Y4.84%,12/14 4.72%·4.86% 대비−5bp·−2bp · 거래일15:30 ET 전후 지표 호가 기반"
+      },
+      {
+        "title": "Investing.com DXY 일별 CFD",
+        "url": "https://kr.investing.com/indices/usdollar-historical-data",
+        "asOf": "12/16 07:32 KST 조회 · 12/15 일일105.75·−0.16% · 같은 표12/14 105.92 대비 · ICE 공식 고시·롤링24h 아님"
+      },
+      {
+        "title": "Farside BTC ETF",
+        "url": "https://farside.co.uk/btc/",
+        "asOf": "12/16 07:32 KST 조회 · 12/14 잠정 합계−$289.0M·ARKB 대시로 일부 미입력 · 12/15 전 상품 대시·합계0.0은 미집계"
+      },
+      {
+        "title": "Farside ETH ETF",
+        "url": "https://farside.co.uk/eth/",
+        "asOf": "12/16 07:32 KST 조회 · 12/14 입력 합계−$46.5M · 12/15 전 상품 대시·합계0.0은 미집계"
+      },
+      {
+        "title": "Upbit KRW-BTC",
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+        "asOf": "2026-12-15T22:31:20.264000+00:00 체결 · 61,498,000 KRW"
+      },
+      {
+        "title": "Coinbase BTC-USD ticker",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+        "asOf": "2026-12-15T22:31:26.205262186Z 체결 · $45250.01 USD"
+      },
+      {
+        "title": "Frankfurter USD/KRW 기준환율",
+        "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+        "asOf": "2026-12-15 기준 USD/KRW1341.55 · 실시간 환율 아님 · 2026-12-15T22:31:26.454377+00:00 수신"
+      },
+      {
+        "title": "AP · 미국12/15 정규장 마감",
+        "url": "https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc",
+        "asOf": "2026-12-15 21:16 UTC 보도 · 나스닥23,106.43·−202.32p · 공식 종가와 대조"
+      },
+      {
+        "title": "미 노동통계국 · 11월 생산자물가",
+        "url": "https://www.bls.gov/news.release/ppi.htm",
+        "asOf": "2026-12-15 08:30 ET(22:30 KST) 발표 · 최종수요 전월−0.1%·전년+5.7% · 식품·에너지·무역서비스 제외 전월+0.4%·전년+4.9% · 계절조정 전월비와 비조정 전년비 구분"
+      }
+    ],
+    "spotlight": null,
+    "metrics": [
+      {
+        "name": "BITCOIN",
+        "symbol": "BTC / USD",
+        "value": "$45,252.71",
+        "change": "−0.08% · 공급자24h · 07:31 KST",
+        "tone": "down",
+        "source": 0
+      },
+      {
+        "name": "ETHEREUM",
+        "symbol": "ETH / USD",
+        "value": "$1,403.84",
+        "change": "+2.16% · 공급자24h · 07:31 KST",
+        "tone": "up",
+        "source": 1
+      },
+      {
+        "name": "NASDAQ",
+        "symbol": "12/15 미국 정규장",
+        "value": "23,106.43",
+        "change": "−0.87% · −202.32p",
+        "tone": "down",
+        "source": 4
+      },
+      {
+        "name": "US 2Y",
+        "symbol": "12/15 · 미 재무부 CMT",
+        "value": "4.67%",
+        "change": "−5bp · 전 거래일 CMT 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "US 10Y",
+        "symbol": "12/15 · 미 재무부 CMT",
+        "value": "4.84%",
+        "change": "−2bp · 전 거래일 CMT 대비",
+        "tone": "down",
+        "source": 5
+      },
+      {
+        "name": "DXY",
+        "symbol": "12/15 · 공급자 일일 CFD",
+        "value": "105.75",
+        "change": "−0.16% · 공급자 전일 행 대비",
+        "tone": "down",
+        "source": 6
+      },
+      {
+        "name": "김치 프리미엄",
+        "symbol": "BTC · Upbit / Coinbase",
+        "value": "+1.31%",
+        "change": "07:31 KST · 전일비 미집계",
+        "source": 9
+      }
+    ],
+    "issues": [
+      {
+        "category": "물가·금융 여건",
+        "title": "전체 PPI는 하락, 기조 물가는 상승",
+        "highlights": [
+          "11월 최종수요 PPI 전월 −0.1%",
+          "식품·에너지·무역서비스 제외 +0.4%",
+          "2Y −5bp · 10Y −2bp / CMT"
+        ],
+        "fact": "BLS 발표에서 전체 최종수요 생산자물가는 전월보다 낮았지만 식품·에너지·무역서비스 제외 지표는 상승했습니다.",
+        "change": "전일에는 발표 대기였고 오늘은 실제 발표를 반영했습니다. 국채2년·10년 CMT는 전 거래일보다 낮았습니다.",
+        "impact": "해석: 전체 지수 하락만으로 인플레이션 해소나 정책 전환을 확정하기 어렵습니다. 달러·금리 하락은 코인에 우호적일 수 있지만 관측된 반등의 단일 원인으로 단정하지 않습니다.",
+        "sources": [
+          5,
+          6,
+          13
+        ]
+      },
+      {
+        "category": "크립토 상대강도",
+        "title": "BTC 약보합과 ETH 반등, 주식과 방향 분리",
+        "highlights": [
+          "BTC −0.08% · ETH +2.16% / 공급자24h",
+          "ETH가 BTC보다 약2.24%p 강함",
+          "나스닥 −0.87% / 미국12/15"
+        ],
+        "fact": "BTC는 약보합이고 ETH는 상승했습니다. SOL·XRP 관찰 표본도 각각+1.00%·+1.47%였지만 나스닥은 하락했습니다.",
+        "change": "직전 발행의 관찰4종목 동반 하락에서 일부 반등으로 바뀌었습니다. 서로 다른24시간 창과 미국 정규장 수익률을 구분합니다.",
+        "impact": "해석: 이는 표본 내 가격 상대강도입니다. ETH·알트 전체로의 자금 이동이나 주식과의 구조적 탈동조화가 검증된 것은 아닙니다.",
+        "sources": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "category": "실제 수급 점검",
+        "title": "14일 ETF 순유출 집계,15일은 입력 대기",
+        "highlights": [
+          "12/14 BTC 잠정 −$289.0M · 일부 미입력",
+          "12/14 ETH −$46.5M",
+          "12/15 전 상품 대시 · 수급 미집계"
+        ],
+        "fact": "Farside14일 ETH 행은 입력됐고 BTC 행에는 ARKB 대시가 남아 있습니다.15일 행의 합계0.0은 전 상품 미입력 상태입니다.",
+        "change": "전일 확인 당시14일도 미집계였으나 오늘은 이전 거래일 수급이 추가 확인됐습니다.14일 수급을15일 값으로 옮기지 않았습니다.",
+        "impact": "해석: 일부 코인 반등과 전일 ETF 순유출은 관측 기간이 다릅니다. 반등이 신규 기관 수요로 이어졌는지는15일 상품별 집계 후 판단합니다.",
+        "sources": [
+          7,
+          8
+        ]
+      }
+    ],
+    "rotation": {
+      "title": "ETH의 표본 내 상대강도, 자금 이동은 미확인",
+      "note": "Coinbase 공급자24h · 12/16 07:31 KST 수신 · 고정4종목 관찰군이며 전체 섹터 순위·자금 흐름 아님 · 출처0~3",
+      "rows": [
+        {
+          "asset": "BTC",
+          "role": "관찰 표본",
+          "price": "$45,252.71",
+          "change": "−0.08%",
+          "relative": "BTC 기준"
+        },
+        {
+          "asset": "ETH",
+          "role": "관찰 표본",
+          "price": "$1,403.84",
+          "change": "+2.16%",
+          "relative": "BTC 대비 +2.24%p"
+        },
+        {
+          "asset": "SOL",
+          "role": "관찰 표본",
+          "price": "$55.74",
+          "change": "+1.00%",
+          "relative": "BTC 대비 +1.08%p"
+        },
+        {
+          "asset": "XRP",
+          "role": "관찰 표본",
+          "price": "$0.75",
+          "change": "+1.47%",
+          "relative": "BTC 대비 +1.55%p"
+        }
+      ]
+    },
+    "story": [
+      {
+        "label": "MACRO & POLICY",
+        "title": "금리·달러 하락과 물가의 두 얼굴",
+        "body": "미국 생산자물가는 전체 지수가 전월 대비 하락했지만 식품·에너지·무역서비스를 제외하면 상승했습니다. 국채금리와 달러는 낮아졌으나 나스닥은 하락해, 금융 여건의 일부 개선을 위험선호 전반의 회복으로 보기 어렵습니다.",
+        "note": "출처4~6·13 · 미국12/15 정규장·CMT·일일 CFD 및 실제 PPI 발표"
+      },
+      {
+        "label": "CRYPTO RESPONSE",
+        "title": "ETH 반등은 가격 신호, ETF 수요는 별도 확인",
+        "body": "섹터 순환 점검: ETH·SOL·XRP가 BTC보다 강했습니다. 가격 상대강도를 실제 자금 이동으로 재표기하지 않습니다.14일 ETF 집계는 순유출을 보이지만15일은 미집계이므로, 이번 반등을 기관 매수의 결과로 확정할 수 없습니다.",
+        "note": "출처0~3·7~8 · BTC14일 일부 미입력 · 관측 기간 차이 유의"
+      }
+    ],
+    "checks": [
+      {
+        "title": "반등의 지속성과 확산",
+        "text": "동일 공급자의 다음24시간 창에서도 ETH 상대강도와 BTC 안정이 유지되는지 확인합니다. 표본 반등만으로 시장 전체 순환을 확정하지 않습니다."
+      },
+      {
+        "title": "ETF 상품별 입력 완료",
+        "text": "BTC14일 ARKB 및15일 BTC·ETH 입력을 재확인합니다. 미집계0.0은 순유입0이 아니며 잠정 합계를 확정값으로 취급하지 않습니다."
+      },
+      {
+        "title": "물가 해석의 반증 조건",
+        "text": "다음 실제 발표와 달러·국채2년·10년·주식의 반응을 함께 점검합니다. 기조 물가가 높게 유지되거나 금리·달러가 다시 오르면 금융 여건 개선 해석을 재검토합니다."
+      }
+    ],
+    "dataNote": "크립토2026-12-16 07:31:26~27 KST 수신 · Coinbase stats.last/open 공급자24시간 창이며 UTC당일 수익률 아님; 창 양끝 정확한 체결 시각 미제공. 미국 최근 완료 정규장12/15 화요일16:00 ET(한국12/16 06:00), 정상 거래일이며 휴장자료 아님. Nasdaq23,106.43은 공식 종가와AP 일치; 공식−204.55p 표시는 직전23,308.75와 산술 불일치로 제외하고 AP−202.32p·산술−0.87% 사용. 미 국채12/15 CMT2Y4.67%·10Y4.84%,12/14 같은CMT4.72%·4.86% 대비−5bp·−2bp;15:30 ET 전후 지표 호가 기반. DXY12/15 공급자CFD일일105.75·−0.16%는 같은 표12/14 105.92 대비;직전 발행 기록105.91과 공급자 재조회값에0.01 차이 있어 과거 기록 보존,단순 차감과 구분. 롤링24h·ICE고시 아님. BLS11월PPI는12/15 08:30 ET 발표,전월비 계절조정·전년비 비조정. ETF12/14 BTC잠정−$289.0M(ARKB미입력)·ETH−$46.5M;12/15전상품대시·합계0.0은미집계. 김치 프리미엄=61,498,000 KRW/($45250.01 USD×2026-12-15 기준 USD/KRW1341.55)−1=+1.31%. 국내 2026-12-15T22:31:20.264000+00:00·해외 2026-12-15T22:31:26.205262186Z 체결(약5.94초 차이). USD/USDT 혼용 없음. 환율은12/15 일일 기준이며 실시간·비용 미반영;주말환율 아님. 전일 동일 시각·기준 관측이 없어 전일비 미집계.",
+    "limitations": [
+      "코인24시간·미국 정규장·CMT·CFD일일·ETF 거래일은 서로 다른 관측 창입니다.",
+      "Nasdaq 공식 포인트 변화와 산술 불일치는AP·직전 종가로 대조했습니다. DXY 전일 공급자 재조회값과 기존 발행값은0.01 차이이며 과거 보고서는 보존했습니다.",
+      "ETF15일 미집계, BTC14일은 일부 미입력입니다. 상대강도 표는 전체 섹터 순위나 실제 자금 이동이 아닙니다.",
+      "김치 프리미엄은 비동시 체결과 일일 기준환율로 계산한 참고값·전일비 미집계이며 자동 매매 판단이 아닙니다."
+    ]
+  },
+  {
     "date": "2026-12-15",
     "demo": false,
     "eyebrow": "2026.12.15 · 화요일 / 07:32 KST 관측",
