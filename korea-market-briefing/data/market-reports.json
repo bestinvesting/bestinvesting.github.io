@@ -1,5 +1,95 @@
 [
   {
+    "id": "kospi200-daily-2026-12-16",
+    "reportType": "daily",
+    "date": "2026-12-16",
+    "title": "KOSPI200 Daily Report — 2026년 12월 16일",
+    "summary": "작은 하락 갭 이후 추가 하락과 막판 낙폭 축소. 기관 내부 수급 차별화·원화 약세, 미국 SOX/오라클 반등과 지수 약세, PPI 기조 압력을 분리해 점검합니다.",
+    "asOf": "국내 12/15 완료장·15:35 수급 / 미국 현지 12/15 14:34 EST 배포 장중 기사·11월 PPI 공식 / 12/16 06:01 KST 자료 확인",
+    "publishedAt": "2026-12-15T21:02:51Z",
+    "originalCreatedAt": "2026-12-15T21:02:51Z",
+    "notice": "정상 거래일. 미국 지수는 장중 기사 관측·확정 종가 아님. 최신 VKOSPI·OI·스큐·RV 괴리 미검증. Omdia 수치는 장기 전망으로 구분.",
+    "sources": [
+      {
+        "title": "cal",
+        "url": "https://traderda.com/market/market-holidays",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "krx",
+        "url": "https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "price",
+        "url": "https://www.yna.co.kr/view/AKR20261215155700008",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "flow",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261215140500008",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "close",
+        "url": "https://www.yna.co.kr/view/AKR20261215140351008?section=market-plus%2Fall",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "us",
+        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "usclock",
+        "url": "https://www.marketscreener.com/news/oracle-jumps-but-us-stocks-decline-as-oil-weighs-ce7850dfda8cf626",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "memory",
+        "url": "https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "ppi",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "fx",
+        "url": "https://www.yna.co.kr/view/AKR20261215140400002?section=market-plus%2Fall",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "rates",
+        "url": "https://www.yna.co.kr/view/AKR20261215157800008?section=market-plus%2Fall",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "global",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "bls",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "boj",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      },
+      {
+        "title": "prev",
+        "url": "https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-15.json",
+        "asOf": "12/16 06:01 KST 자료 확인; 수치 기준일·관측 상태는 본문 참조"
+      }
+    ],
+    "body": "# KOSPI200 Daily Report — 2026년 12월 16일\n\n**오늘 정상 거래일, 현물 09:00~15:30 KST.** KRX 시간 공지와 KRX 기반 당일 캘린더를 대조했습니다. 수능 지연은 적용되지 않으며 검색 시점 당일 임시휴장 공지는 확인되지 않았습니다. [KRX](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm) · [거래일](https://traderda.com/market/market-holidays)\n\n자료 확인 **12/16 06:01 KST**. 국내 최근 완료장은 **12/15**. 미국은 **현지 12/15 14:34 EST(한국 12/16 04:34) 배포 Reuters 장중 기사**이며 개별 호가시각은 별도 미확인입니다. **미국 확정 종가가 아닙니다.**\n\n## P1·P2 | 핵심 3개 — 사실 → 해석 → 검증\n\n1. **작은 하락 갭 뒤 추가 하락, 막판 일부 회복이었습니다.** 12/15 KOSPI200은 **781.21p 개장→765.87p 마감, 전일 대비 -19.55p**. 시가 이후 **-15.34p**는 계산값입니다. 같은 날 15:45 시세표의 **2027년 3월 선물 760.20p(-18.95p)**와 현물 종가 차는 **-5.67p**이나 종료시각이 달라 동시점 베이시스가 아닙니다. [KRX·인포맥스 인용 시세](https://www.yna.co.kr/view/AKR20261215155700008)\n   \n   12/15 **15:35 집계 KOSPI 현물**은 외국인 **-28,239.2억원**, 기관 **+3,014.5억원**, 개인 **+16,904.6억원**, 기타법인 **+8,109.4억원**. 기관 안에서도 금융투자 **+8,478.2억원**, 투신 **-4,014.0억원**으로 갈렸습니다. 해당 시점 집계로 최종 확정치와 구분합니다. [동일 시각 수급](https://www.yna.co.kr/amp/view/AKR20261215140500008) → 기관 합계 순매수가 곧 광범위한 흡수력 회복은 아닙니다. KOSPI가 장중 낙폭을 줄였다는 마감 보도도 **오후 추세 전환의 증거로 단정하지 않고**, 분봉·시간대별 수급으로 검증합니다. [마감 경로](https://www.yna.co.kr/view/AKR20261215140351008?section=market-plus%2Fall)\n\n2. **미국 반도체 반등과 AI 내부 차별화가 공존합니다.** 위 미국 장중 기사 집계는 S&P500 **6,926.04p(-0.84%)**, Nasdaq **23,238.03p(-0.30%)**, SOX **+1%**, 오라클 **+11.5%**, 엔비디아 **-2.5%**입니다. → 오라클의 실적·전망에 대한 긍정 반응이 지수 전반 회복으로 확산되지는 않았습니다. 국내 반도체 동반 회복과 시장 폭을 별도로 봅니다. [Reuters](https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/) · [기사 시각](https://www.marketscreener.com/news/oracle-jumps-but-us-stocks-decline-as-oil-weighs-ce7850dfda8cf626)\n   \n   **12/15 Reuters가 전한 Omdia 전망**은 **2028년부터 메모리 공급 초과·가격 하락 가능성**입니다. 장기 예측이며 당일 가격 하락이나 확정 실적으로 바꾸지 않습니다. → 단기 미국 반도체 반등과 국내 메모리 업황 기대가 엇갈릴 수 있다는 연구 가설입니다. [전망 보도](https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/)\n\n3. **PPI 하락에도 기조 물가는 강했고 원화는 약해졌습니다.** **12/15 22:30 KST 발표 BLS 11월 PPI**는 최종수요 **전월 -0.1%(계절조정), 전년 +5.7%**. 식품·에너지·무역서비스 제외는 **전월 +0.4%**입니다. → 헤드라인 하락만으로 긴축 부담 해소를 주장하기 어렵습니다. [BLS 원문](https://www.bls.gov/news.release/ppi.nr0.htm)\n   \n   국내 **12/15 15:30 원·달러 1,344.40원**은 미국 PPI 발표 전 값입니다. 같은 날 금리 마감은 **3년 3.531%(-2.7bp), 10년 3.588%(-3.5bp)**. 미국 현지 12/15 Reuters 기사 관측의 **10년물 4.855%**도 공식 종가가 아닌 장중 참고값입니다. → 원화 약세·주가 하락과 금리 하락이 공존하는 위험회피 해석을 우선 검증합니다. [환율](https://www.yna.co.kr/view/AKR20261215140400002?section=market-plus%2Fall) · [국내 금리](https://www.yna.co.kr/view/AKR20261215157800008?section=market-plus%2Fall) · [미국 장중 금리](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/)\n\n## P3·P4 | 직전 가설: 유지, 기관 흡수 해석은 약화\n\n- **One-line Thesis:** [직전 Daily](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-15.json)의 갭·장중 분리를 유지합니다.\n- **Variant View:** 기관 순매수와 미국 SOX 반등만으로 국내 바닥 확인은 이릅니다.\n- **Blind Spot:** 자사주 수급 공백, 장기 업황 전망의 과잉 적용, 미국 장중값·종가 혼동입니다.\n- **Thesis Invalidation:** 반도체 동반 회복·외국인 매도 완화·현선물 오후 회복이 지속되면 경계를 완화합니다.\n\nMY ORIGINAL VIEW v1: 흡수 지속이면 회복, 신호 충돌이면 혼조, 흡수 약화면 하방 재시험. FALSIFY: 흡수력 오판·물가/업황 역풍·비동시점 데이터가 실패 경로입니다. CROWD VIEW: 미수집. MY REVISED VIEW v2: **가설 유지**, 기관 합계의 개선을 추세 회복 근거로 삼는 해석은 약화합니다. 확률·정량 점수는 미산출입니다.\n\n## P5 | 장중 확인 조건 — 전략가설, 주문 아님\n\n- **갭·장초 추세/반전:** 첫 15분 시가·VWAP 회복/재이탈, 반도체 동조·외국인 현선물을 확인합니다. 갭 방향과 시가 이후 방향을 별도 분류합니다.\n- **오전→오후·변동성 돌파:** 당일 첫 범위 돌파에 거래량·실제 흡수가 붙는지 보고, 오후 환율·현선물 동조로 재판정합니다. 전일 진폭을 고정 돌파폭으로 복제하지 않습니다.\n- **종가·옵션 헤지:** 14:30 이후 차익/비차익·기관 세부주체·기타법인을 분리합니다. 막판 낙폭 축소의 재현성을 보되 IV·델타·주체 확인 전 감마·핀·헤지 방향은 보류합니다.\n\n최신 **VKOSPI·IV 기간구조·OI·풋콜·스큐·동일 기간 RV 괴리·파생 주체별 최종 수급·프로그램 확정치**, 오늘 NDF·야간선물은 미검증입니다. 판단은 **Neutral·조건 확인 우선**. 계좌·비용·검증 성과 없이 주문·수량·목표가·승률을 만들지 않습니다.\n\n## 이벤트 — 한국시간\n\n- **12/17 22:30 미국 11월 수출입물가.** [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm)\n- **12/17~18 BOJ 회의, 18일 정책결정:** 발표시각 미정. [BOJ](https://www.boj.or.jp/en/about/calendar/index.htm)\n\n기존 07:30 한국 일일 시황과 별도인 전략 연구·의사결정 보조 자료입니다.",
+    "originalBody": "# KOSPI200 Daily Report — 2026년 12월 16일\n\n**오늘 정상 거래일, 현물 09:00~15:30 KST.** KRX 시간 공지와 KRX 기반 당일 캘린더를 대조했습니다. 수능 지연은 적용되지 않으며 검색 시점 당일 임시휴장 공지는 확인되지 않았습니다. [KRX](https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm) · [거래일](https://traderda.com/market/market-holidays)\n\n자료 확인 **12/16 06:01 KST**. 국내 최근 완료장은 **12/15**. 미국은 **현지 12/15 14:34 EST(한국 12/16 04:34) 배포 Reuters 장중 기사**이며 개별 호가시각은 별도 미확인입니다. **미국 확정 종가가 아닙니다.**\n\n## P1·P2 | 핵심 3개 — 사실 → 해석 → 검증\n\n1. **작은 하락 갭 뒤 추가 하락, 막판 일부 회복이었습니다.** 12/15 KOSPI200은 **781.21p 개장→765.87p 마감, 전일 대비 -19.55p**. 시가 이후 **-15.34p**는 계산값입니다. 같은 날 15:45 시세표의 **2027년 3월 선물 760.20p(-18.95p)**와 현물 종가 차는 **-5.67p**이나 종료시각이 달라 동시점 베이시스가 아닙니다. [KRX·인포맥스 인용 시세](https://www.yna.co.kr/view/AKR20261215155700008)\n   \n   12/15 **15:35 집계 KOSPI 현물**은 외국인 **-28,239.2억원**, 기관 **+3,014.5억원**, 개인 **+16,904.6억원**, 기타법인 **+8,109.4억원**. 기관 안에서도 금융투자 **+8,478.2억원**, 투신 **-4,014.0억원**으로 갈렸습니다. 해당 시점 집계로 최종 확정치와 구분합니다. [동일 시각 수급](https://www.yna.co.kr/amp/view/AKR20261215140500008) → 기관 합계 순매수가 곧 광범위한 흡수력 회복은 아닙니다. KOSPI가 장중 낙폭을 줄였다는 마감 보도도 **오후 추세 전환의 증거로 단정하지 않고**, 분봉·시간대별 수급으로 검증합니다. [마감 경로](https://www.yna.co.kr/view/AKR20261215140351008?section=market-plus%2Fall)\n\n2. **미국 반도체 반등과 AI 내부 차별화가 공존합니다.** 위 미국 장중 기사 집계는 S&P500 **6,926.04p(-0.84%)**, Nasdaq **23,238.03p(-0.30%)**, SOX **+1%**, 오라클 **+11.5%**, 엔비디아 **-2.5%**입니다. → 오라클의 실적·전망에 대한 긍정 반응이 지수 전반 회복으로 확산되지는 않았습니다. 국내 반도체 동반 회복과 시장 폭을 별도로 봅니다. [Reuters](https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/) · [기사 시각](https://www.marketscreener.com/news/oracle-jumps-but-us-stocks-decline-as-oil-weighs-ce7850dfda8cf626)\n   \n   **12/15 Reuters가 전한 Omdia 전망**은 **2028년부터 메모리 공급 초과·가격 하락 가능성**입니다. 장기 예측이며 당일 가격 하락이나 확정 실적으로 바꾸지 않습니다. → 단기 미국 반도체 반등과 국내 메모리 업황 기대가 엇갈릴 수 있다는 연구 가설입니다. [전망 보도](https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/)\n\n3. **PPI 하락에도 기조 물가는 강했고 원화는 약해졌습니다.** **12/15 22:30 KST 발표 BLS 11월 PPI**는 최종수요 **전월 -0.1%(계절조정), 전년 +5.7%**. 식품·에너지·무역서비스 제외는 **전월 +0.4%**입니다. → 헤드라인 하락만으로 긴축 부담 해소를 주장하기 어렵습니다. [BLS 원문](https://www.bls.gov/news.release/ppi.nr0.htm)\n   \n   국내 **12/15 15:30 원·달러 1,344.40원**은 미국 PPI 발표 전 값입니다. 같은 날 금리 마감은 **3년 3.531%(-2.7bp), 10년 3.588%(-3.5bp)**. 미국 현지 12/15 Reuters 기사 관측의 **10년물 4.855%**도 공식 종가가 아닌 장중 참고값입니다. → 원화 약세·주가 하락과 금리 하락이 공존하는 위험회피 해석을 우선 검증합니다. [환율](https://www.yna.co.kr/view/AKR20261215140400002?section=market-plus%2Fall) · [국내 금리](https://www.yna.co.kr/view/AKR20261215157800008?section=market-plus%2Fall) · [미국 장중 금리](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/)\n\n## P3·P4 | 직전 가설: 유지, 기관 흡수 해석은 약화\n\n- **One-line Thesis:** [직전 Daily](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-15.json)의 갭·장중 분리를 유지합니다.\n- **Variant View:** 기관 순매수와 미국 SOX 반등만으로 국내 바닥 확인은 이릅니다.\n- **Blind Spot:** 자사주 수급 공백, 장기 업황 전망의 과잉 적용, 미국 장중값·종가 혼동입니다.\n- **Thesis Invalidation:** 반도체 동반 회복·외국인 매도 완화·현선물 오후 회복이 지속되면 경계를 완화합니다.\n\nMY ORIGINAL VIEW v1: 흡수 지속이면 회복, 신호 충돌이면 혼조, 흡수 약화면 하방 재시험. FALSIFY: 흡수력 오판·물가/업황 역풍·비동시점 데이터가 실패 경로입니다. CROWD VIEW: 미수집. MY REVISED VIEW v2: **가설 유지**, 기관 합계의 개선을 추세 회복 근거로 삼는 해석은 약화합니다. 확률·정량 점수는 미산출입니다.\n\n## P5 | 장중 확인 조건 — 전략가설, 주문 아님\n\n- **갭·장초 추세/반전:** 첫 15분 시가·VWAP 회복/재이탈, 반도체 동조·외국인 현선물을 확인합니다. 갭 방향과 시가 이후 방향을 별도 분류합니다.\n- **오전→오후·변동성 돌파:** 당일 첫 범위 돌파에 거래량·실제 흡수가 붙는지 보고, 오후 환율·현선물 동조로 재판정합니다. 전일 진폭을 고정 돌파폭으로 복제하지 않습니다.\n- **종가·옵션 헤지:** 14:30 이후 차익/비차익·기관 세부주체·기타법인을 분리합니다. 막판 낙폭 축소의 재현성을 보되 IV·델타·주체 확인 전 감마·핀·헤지 방향은 보류합니다.\n\n최신 **VKOSPI·IV 기간구조·OI·풋콜·스큐·동일 기간 RV 괴리·파생 주체별 최종 수급·프로그램 확정치**, 오늘 NDF·야간선물은 미검증입니다. 판단은 **Neutral·조건 확인 우선**. 계좌·비용·검증 성과 없이 주문·수량·목표가·승률을 만들지 않습니다.\n\n## 이벤트 — 한국시간\n\n- **12/17 22:30 미국 11월 수출입물가.** [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm)\n- **12/17~18 BOJ 회의, 18일 정책결정:** 발표시각 미정. [BOJ](https://www.boj.or.jp/en/about/calendar/index.htm)\n\n기존 07:30 한국 일일 시황과 별도인 전략 연구·의사결정 보조 자료입니다."
+  },
+  {
     "id": "kospi200-daily-2026-12-15",
     "reportType": "daily",
     "date": "2026-12-15",
