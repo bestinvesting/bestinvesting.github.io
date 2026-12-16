@@ -1113,5 +1113,62 @@
     ],
     "createdAt": "2026-12-15T20:31:14.001Z",
     "updatedAt": "2026-12-15T20:31:14.001Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261217-0529-kst-chip-policy-divergence",
+    "date": "2026-12-17",
+    "title": "워시 이후 시장 추적 — 2026년 12월 17일 반도체 정책 완충과 원화 약세의 괴리",
+    "summary": "고변동성·하방 위험 우세 유지. 미중 반도체 협력 신호 및 Micron의 장기 공급계약은 신규 완충 요인이나 원화 약세와 외국인 현물 매도 지속, SK하이닉스 자사주 매입 종료 보도로 광범위한 레짐 반전은 미확인.",
+    "asOf": "2026-12-17 05:29 KST 점검 개시. 한국 12/16 정규장 종가·언론 집계, 미국 12/16 장중 지수 및 시장 금리 호가. FRED 공식 CMT 조회본은 12/14까지.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 17일\n\n**판정: 고변동성·하방 위험 우세 유지, 반도체 정책·수요 완충 신규 발생.** 직전 12/16 보고서의 환율·외국인 수급 위험은 유지한다. 발행 근거는 단순 반등이 아니라 미중 정상 만찬 이후 반도체 교역에 관한 중국 측 공식 발표, Micron·Apple 장기 공급계약의 공식 발표, 기존 자사주 취득 종료 보도다.\n\n| 지표 | 직전 12/15 저장 관측 | 12/16 신규 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.734% | 4.668% |\n| 미국 10년물 | 4.875% (후속 4.855%) | 4.867% |\n| Fed 1월 최소 25bp 인상 확률 | 82.7% | 82.7% |\n| S&P 500 | -0.84% | +1.22% |\n| Nasdaq | -0.30% | +1.54% |\n| Dow | -1.38% | +0.63% |\n| SOX | +1.00% | +5.70% |\n| KOSPI | 5,010.04 (-2.36%) | 5,039.69 (+0.59%) |\n| KOSDAQ | 740.52 (+0.86%) | 732.52 (-1.08%) |\n| 외국인 KOSPI 현물 | -28,034억원 | -9,418억원 |\n| 외국인 주가지수 선물 | 약 -280억원(보조) | +1,544계약(언론 마감) |\n| 기관 현물 | +2,995억원 | +2,156억원 |\n| 삼성전자 | -2.17% | +1.34% |\n| SK하이닉스 | -3.02% | +1.82% |\n| 달러/원 15:30 | 1,344.4원 | 1,350.0원 (+5.6원) |\n\n미국 지수는 Reuters 장중 보도 기준으로 확정 종가가 아니다. 금리는 WSJ의 별도 장중 호가로 이전 보고서와 시각이 다르다. 해당 호가의 10Y−2Y는 +19.9bp이며 Reuters가 별도로 보도한 곡선 저점과 혼합하지 않는다. FRED 공식 CMT 조회본은 12/14 2년 4.72%, 10년 4.86%까지 확인됐다. 한국은 정규장 종가 및 언론 집계이고 선물의 계약 수와 기존 금액은 직접 비교하지 않는다.\n\n## 신규 사실과 해석\n- [중국 외교부 공식 발표](https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261216_12080827.html)는 12/15 미국 현지 정상 만찬에서 미국의 대중 반도체 수출 확대 의향 및 협력 공감대를 밝혔다. [ABC](https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735)는 미국 측 독자 발표를 확인하지 못했다. 실제 규정 개정이나 수출 허가를 의미하지 않는다.\n- [Apple·Micron 공식 발표](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)는 약 85억 달러 규모의 직접 재정 약정과 미국 버지니아 생산 LPDDR5X 협력을 확인했다. 생산은 2028년 시작 예정이므로 당기 매출이나 HBM 계약으로 간주하지 않는다. 메모리 수요 안정성을 뒷받침하지만 국내 업체에는 미국 현지 공급망 경쟁이라는 중기 변수도 된다.\n- 미국 SOX의 Nasdaq 대비 초과수익률은 장중 약 +4.16%p로 반도체 중심 반등이다. Fed 인상 확률은 직전과 동일하며 달러 지수는 Reuters 보도에서 21개월 고점에 도달했다. 긴축·신용 위험 해소를 입증하지 않는다.\n- 한국 외국인 현물 매도는 9거래일 연속이나 당일 규모는 약 66% 축소됐다. 삼성전자와 SK하이닉스의 KOSPI 대비 상대수익률은 각각 +0.75%p, +1.23%p. 뉴스1은 SK하이닉스 20조원 자사주 취득 완료를 보도했으나 DART/KRX 원문은 미확인이다. 선물 순매수는 완충 요인이지만 신규 롱인지 숏 청산인지는 OI 확인이 필요하다.\n- 서울 외환시장은 이틀간 27.7원 상승했다. ETF 분배금 환전설은 확인되지 않은 시장 설명이며 실제 자금 흐름과 동일시하지 않는다.\n\n## 미국·한국 영향 및 후속 확인\n미국: 반도체 수출정책 불확실성 완화 가능성과 장기 메모리 계약은 긍정적이나, 추가 긴축 기대와 기존 AI 인프라 금융 위험은 지속된다. 한국: 반도체 상대강도 회복과 선물 매수는 긍정적이지만 원화 약세·외국인 현물 이탈과 자사주 매수 종료 이후 수급 공백이 상충한다. KOSPI200 고변동성·하방 위험 우세 유지. 수출규제의 미국 측 공식 문서, Micron 실적·가이던스, 원달러 1,350원대 지속 여부, KRX 확정 현선물 및 OI·베이시스, 자사주 취득 결과 공시, 미국 확정 종가·CMT·신용 스프레드를 추적한다.\n\n## 출처\n- [중국 외교부 12/15 정상 만찬 발표](https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261216_12080827.html)\n- [ABC 미국 측 확인 제한](https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735)\n- [Apple·Micron 계약 원문](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)\n- [Reuters 미국 장중 증시·FedWatch](https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/)\n- [Reuters 달러·글로벌 시장](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/)\n- [WSJ 미국 국채 호가](https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de)\n- [FRED 2년 CMT](https://fred.stlouisfed.org/series/DGS2)\n- [FRED 10년 CMT](https://fred.stlouisfed.org/series/DGS10)\n- [인포스탁데일리 한국 마감](https://www.infostockdaily.co.kr/news/articleView.html?idxno=219496)\n- [뉴스1 한국 마감·자사주 완료 보도](https://www.news1.kr/finance/market-exr/6389090)\n- [연합인포맥스 서울 외환 마감](https://kbthink.com/news-list/view.html?newsId=20261216163656546)",
+    "sources": [
+      {
+        "label": "중국 외교부 12/15 정상 만찬 발표",
+        "url": "https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261216_12080827.html"
+      },
+      {
+        "label": "ABC 미국 측 확인 제한",
+        "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+      },
+      {
+        "label": "Apple·Micron 계약 원문",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      },
+      {
+        "label": "Reuters 미국 장중 증시·FedWatch",
+        "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+      },
+      {
+        "label": "Reuters 달러·글로벌 시장",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+      },
+      {
+        "label": "WSJ 미국 국채 호가",
+        "url": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de"
+      },
+      {
+        "label": "FRED 2년 CMT",
+        "url": "https://fred.stlouisfed.org/series/DGS2"
+      },
+      {
+        "label": "FRED 10년 CMT",
+        "url": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      {
+        "label": "인포스탁데일리 한국 마감",
+        "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219496"
+      },
+      {
+        "label": "뉴스1 한국 마감·자사주 완료 보도",
+        "url": "https://www.news1.kr/finance/market-exr/6389090"
+      },
+      {
+        "label": "연합인포맥스 서울 외환 마감",
+        "url": "https://kbthink.com/news-list/view.html?newsId=20261216163656546"
+      }
+    ],
+    "createdAt": "2026-12-16T20:30:59.107Z",
+    "updatedAt": "2026-12-16T20:30:59.107Z"
   }
 ]
