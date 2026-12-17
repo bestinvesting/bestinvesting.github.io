@@ -1170,5 +1170,70 @@
     ],
     "createdAt": "2026-12-16T20:30:59.107Z",
     "updatedAt": "2026-12-16T20:30:59.107Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261218-0529-kst-global-tightening",
+    "date": "2026-12-18",
+    "title": "워시 이후 시장 추적 — 2026년 12월 18일 글로벌 긴축 확대와 반도체 반등의 병존",
+    "summary": "고변동성·하방 위험 우세 유지. ECB 인상 및 미국 국채금리 반등·Fed 추가 인상 기대 강화가 반도체 반등과 병존. Micron 미국 HBM 패키징 투자 계획은 장기 수요 및 경쟁 변수.",
+    "asOf": "2026-12-18 05:29 KST 점검 개시·작성 기준. 한국 12/17 정규장 종가·언론 집계, 미국 12/17 장중 지수·오후 시장 금리 호가, Fed 선물 13:35 ET. 공식 CMT 12/16까지.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 18일\n\n**판정: 고변동성·하방 위험 우세 유지. 반도체 중심 위험선호 회복과 글로벌 통화긴축 확대가 병존.** 직전 보고서의 반도체 정책·수요 완충은 유지하되 ECB의 실제 금리 인상과 미국 국채금리 반등, 연방기금 선물의 추가 인상 기대 강화, Micron의 미국 HBM 패키징 투자 발표를 신규 구조 변화로 판단한다. 단순 지수 반등만을 발행 근거로 삼지 않는다.\n\n| 지표 | 12/16 직전 저장 관측 | 12/17 최신 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.668% | 4.796% |\n| 미국 10년물 | 4.867% | 4.979% |\n| Fed 1월 25bp 인상 확률 | 82.7% (직전 CME 보도) | 88.2% (별도 선물 기반 계산) |\n| S&P 500 | +1.22% | +2.88% |\n| Nasdaq | +1.54% | +3.86% |\n| Dow | +0.63% | +1.92% |\n| SOX | +5.70% | 7% 이상 상승 |\n| KOSPI | 5,039.69 (+0.59%) | 5,153.66 (+2.26%) |\n| KOSDAQ | 732.52 (-1.08%) | 743.46 (+1.49%) |\n| 외국인 KOSPI 현물 | -9,418억원 | -4,827억원 |\n| 외국인 주가지수 선물 | +1,544계약(언론 집계) | +1,438계약(정규장 보조 집계) |\n| 기관 현물 | +2,156억원 | +8,375억원 |\n| 삼성전자 | +1.34% | 179,000원 (+2.87%) |\n| SK하이닉스 | +1.82% | 1,224,000원 (+4.08%) |\n| 달러/원 15:30 | 1,350.0원 | 1,344.8원 |\n\n미국 지수는 12/17 정규장 장중 Reuters 보도, 금리는 미국 오후 시장 호가. 직전 보고서의 장중 수치와 시각이 다르다. 12/16 미국 확정 마감 S&P +1.17%, Nasdaq +1.48%, Dow +0.43%, SOX +5.99%로 보정한다. 미 재무부 12/16 공식 CMT는 2년 4.71%, 10년 4.90%; 12/17 공식값은 조회본에서 미확인. Reuters의 동일 기사 전일 대비 2년 +8.25bp, 10년 +8.42bp로 수익률곡선은 약 20bp 수준이다. 한국 주가는 정규장 종가, 현물은 언론 마감 집계, 선물은 보조 자료이며 정규장·야간 합산 범위가 다를 수 있다. KRX 원본 확정 수급은 미확인.\n\n## 신규 구조 변화\n\n1. [ECB 공식 결정](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html): 12/17 25bp 인상, 12/23부터 예금금리 2.75%. 2027년 물가 전망 3.1%, 근원 2.8%로 상향. 에너지 충격의 지속이 배경이며 추가 경로는 확약하지 않았다. 미국 긴축 위험에 유럽 긴축이 가세했다. 영국은 4% 동결, 일본은 12/18 결정 전이므로 전 세계 동시 인상을 확정하지 않는다.\n2. [연방기금 선물 기반 계산](https://www.investing.com/central-banks/fed-rate-monitor?%3Butm_campaign=official_account): 12/17 13:35 ET 기준 1월 4.25~4.50% 도달 확률 88.2%(동일 출처 전일 85.8%, 전주 76.3%), 3월 4.50~4.75% 확률 62.5%(전일 55.7%). 직전 저장의 CME 보도와 계산 출처가 달라 직접적인 5.5%p 변동으로 단정하지 않는다. Reuters는 신규 실업수당 18.1만건을 보도했으나 17개 이상 주 실업급여 시스템 사이버 공격 및 연휴 시점으로 과소 집계 가능성이 있다. 수입물가 상승과 Fed 관계자의 추가 인상 발언은 긴축 위험을 뒷받침한다.\n3. [Micron 공식 발표](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx): 뉴욕 Marcy HBM 첨단 패키징 시설 250억 달러 투자 계획, 2028년 파일럿, 2031년 본 시설 생산 예정. 장기 수요 기대와 미국 공급망 경쟁 심화를 동시에 시사한다. 즉시 가동되는 생산능력이나 확정된 당기 매출이 아니다. 분기 실적은 미국 정규장 마감 후 발표 예정으로 이번 관측에 포함하지 않았다. Reuters는 미국 측 H200보다 고성능인 AI 칩의 중국 판매 배제 발언도 보도했다. 전면 수출규제 완화는 미확인.\n4. 한국 외국인 현물 순매도는 10거래일 연속이나 직전 대비 약 49% 축소, 기관 매수 확대와 외국인 선물 순매수가 반등을 완충한다. 삼성전자·SK하이닉스 KOSPI 대비 초과수익률 +0.61%p, +1.82%p. 달러/원은 5.2원 하락했으나 이틀간의 급등을 일부만 되돌렸다. 보조 자료의 선물 OI 증가와 음의 베이시스는 신규 롱 확정 근거가 아니며 KRX 확인이 필요하다.\n\n## 미국·한국 영향 및 후속 확인\n\n미국: 반도체 반등이 전 업종으로 확산되고 VIX 장중 20.42로 하락했지만 미국 금리가 동시에 상승하고 유럽도 긴축에 나섰다. 위험자산 가격 회복을 통화완화 신호로 오인하지 않는다. 한국: 외국인 매도 둔화와 기관 매수, 원화 반등은 단기 완충이나 외국인 현물 순매수 전환과 자사주 종료 이후 수급 안정은 미확인이다. HBM 투자 확대는 장기 수요 신호인 동시에 국내 메모리 기업의 미국 현지 경쟁 변수다. KOSPI200 고변동성·하방 위험 우세 판단 유지, 반도체 반등 가능성 확대. Micron 실적·가이던스, BOJ 결정 및 엔화, 미국 10년물 5% 접근 지속 여부, Fed 선물 경로, HY·IG 신용 스프레드, 원달러와 KRX 현선물·OI·베이시스를 확인한다.\n\n## 출처\n- [ECB 12/17 통화정책 결정 원문](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)\n- [Reuters 12/17 미국 국채 시장](https://www.livemint.com/market/us-yields-rise-as-risk-appetite-returns-11797537408014.html)\n- [미 재무부 공식 CMT](https://home.treasury.gov/)\n- [Investing.com 연방기금 선물 기반 금리 확률](https://www.investing.com/central-banks/fed-rate-monitor?%3Butm_campaign=official_account)\n- [Reuters 미국 증시 장중](https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/)\n- [Reuters 12/16 미국 증시 마감](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/)\n- [Reuters 신규 실업수당과 집계 제한](https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/)\n- [Micron HBM 패키징 투자 공식 발표](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx)\n- [파이낸셜뉴스 한국 마감](https://www.fnnews.com/news/202612171556334713)\n- [연합뉴스TV 한국 종목 마감](https://www.youtube.com/watch?v=q4YdAZJLoq4)\n- [한국 선물 보조 집계](https://www.kstocklab.com/foreign-futures)\n- [연합인포맥스 서울 외환 마감](https://news.einfomax.co.kr/news/articleView.html?idxno=4450170)\n- [Reuters 영국·유럽·일본 통화정책](https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/)",
+    "sources": [
+      {
+        "label": "ECB 12/17 통화정책 결정 원문",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "label": "Reuters 12/17 미국 국채 시장",
+        "url": "https://www.livemint.com/market/us-yields-rise-as-risk-appetite-returns-11797537408014.html"
+      },
+      {
+        "label": "미 재무부 공식 CMT",
+        "url": "https://home.treasury.gov/"
+      },
+      {
+        "label": "Investing.com 연방기금 선물 기반 금리 확률",
+        "url": "https://www.investing.com/central-banks/fed-rate-monitor?%3Butm_campaign=official_account"
+      },
+      {
+        "label": "Reuters 미국 증시 장중",
+        "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+      },
+      {
+        "label": "Reuters 12/16 미국 증시 마감",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+      },
+      {
+        "label": "Reuters 신규 실업수당과 집계 제한",
+        "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/"
+      },
+      {
+        "label": "Micron HBM 패키징 투자 공식 발표",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+      },
+      {
+        "label": "파이낸셜뉴스 한국 마감",
+        "url": "https://www.fnnews.com/news/202612171556334713"
+      },
+      {
+        "label": "연합뉴스TV 한국 종목 마감",
+        "url": "https://www.youtube.com/watch?v=q4YdAZJLoq4"
+      },
+      {
+        "label": "한국 선물 보조 집계",
+        "url": "https://www.kstocklab.com/foreign-futures"
+      },
+      {
+        "label": "연합인포맥스 서울 외환 마감",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450170"
+      },
+      {
+        "label": "Reuters 영국·유럽·일본 통화정책",
+        "url": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
+      }
+    ],
+    "createdAt": "2026-12-17T20:31:30.909Z",
+    "updatedAt": "2026-12-17T20:31:30.909Z"
   }
 ]
