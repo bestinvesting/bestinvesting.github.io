@@ -1,0 +1,70 @@
+{
+  "id": "kospi200-daily-2026-12-18",
+  "reportType": "daily",
+  "date": "2026-12-18",
+  "title": "KOSPI200 Daily Report — 2026년 12월 18일",
+  "summary": "상승 갭 이후 시가 대비 후퇴·기관 중심 수급 전환. 미국 반도체 장중 반등과 금리 상승이 동행하며 마이크론·BOJ 전후 재검증.",
+  "asOf": "2026-12-18 06:05 KST 작성·검증 / 국내 12/17 완료장 / 미국 주식 12/17 11:48 ET 장중·미 10년 금리 12/17 런던 18:00 게재 기사 관측, 종가 미검증",
+  "publishedAt": "2026-12-17T21:05:12Z",
+  "originalCreatedAt": "2026-12-17T21:05:12Z",
+  "notice": "정상 거래일. 미국 장중 관측으로 확정 종가 아님. 마이크론 설명회 전·실적 수치 미검증. VKOSPI·OI·스큐·RV 괴리 미검증. 기존 07:30 시황과 별도.",
+  "sources": [
+    {
+      "title": "한국 당일 거래일 캘린더",
+      "url": "https://traderda.com/market/market-holidays",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    },
+    {
+      "title": "KRX 기타 시장안내",
+      "url": "https://kind.krx.co.kr/investwarn/investattentEtcMarket.do?method=searchInvestAttentEtcMarketMain",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    },
+    {
+      "title": "KRX·연합인포맥스 지수선물 시세",
+      "url": "https://www.yna.co.kr/view/AKR20261217156200008",
+      "asOf": "2026-12-17 15:45 KST 집계"
+    },
+    {
+      "title": "KRX·연합인포맥스 현물 수급",
+      "url": "https://www.yna.co.kr/view/AKR20261217141400008",
+      "asOf": "2026-12-17 15:35 KST 잠정"
+    },
+    {
+      "title": "Reuters 미국 주식 장중",
+      "url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bset%2Bto%2Brise%2Bat%2Bopen%2Bas%2Bchip%2Brally%2Brolls%2Bon%3B%2BLutnick%2BNvidia%2Btestimony%2Bawaited/27486829.html",
+      "asOf": "2026-12-17 11:48 ET 장중"
+    },
+    {
+      "title": "Reuters 글로벌 시장 장중",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-rally-with-ai-linked-shares-euro-up-after-ecb-hike-7vuoq3hfeppw53e.html",
+      "asOf": "2026-12-17 런던 18:00 게재 기사·장중"
+    },
+    {
+      "title": "서울 원·달러 15:30 기준가",
+      "url": "https://www.yna.co.kr/view/AKR20261217153300002",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    },
+    {
+      "title": "예탁결제원 국채 금리",
+      "url": "https://bondomni.ksd.or.kr/jsp/detail.jsp?lang=kor&mappingId=BDM0202W&section=bond-rates",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    },
+    {
+      "title": "Micron 공식 설명회 일정",
+      "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    },
+    {
+      "title": "BOJ 공식 발표 일정",
+      "url": "https://www.boj.or.jp/en/about/calendar/",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    },
+    {
+      "title": "직전 Daily Report",
+      "url": "https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-17.json",
+      "asOf": "2026-12-18 작성 시 확인; 본문 기준일 참조"
+    }
+  ],
+  "body": "# KOSPI200 Daily Report — 2026년 12월 18일\n\n작성·검증: 2026-12-18 06:05 KST. 국내 기준은 최근 완료된 12/17 거래일. 미국은 아래 기사에 명시된 장중 관측이며, 이번 작성에서 12/17 정규장 최종 종가는 검증하지 못했다.\n\n거래일 확인: KRX 공지·휴장일 페이지와 KRX 기반 당일 캘린더를 대조했다. 오늘은 정상 거래일, 현물 정규장 09:00~15:30 KST이며 수능 지연 개장일이 아니다. 공식 휴장일 조회표는 검색 결과에 행이 노출되지 않아 당일 판정은 보조 캘린더로 교차 확인했다. [KRX 공지](https://kind.krx.co.kr/investwarn/investattentEtcMarket.do?method=searchInvestAttentEtcMarketMain) · [KRX 휴장일](https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp) · [12/18 거래일·시간](https://traderda.com/market/market-holidays)\n\n## 핵심 변화 3개\n\n### 1. 지수는 상승했지만 시가 이후에는 후퇴\n\n사실: 12/17 KOSPI200은 시가 798.01, 종가 790.84, 전일 대비 +18.99포인트. 시가→종가는 −7.17포인트(직접 계산)다. 2027년 3월 선물은 784.75로 마감했다. 현물과 선물의 비동시점 종가차는 −6.09포인트(직접 계산)이며 동시점 베이시스나 차익거래 수익이 아니다. [12/17 15:45 집계, KRX·연합인포맥스](https://www.yna.co.kr/view/AKR20261217156200008)\n\n해석: 전일 대비 상승을 장초 추세 추종 성공으로 해석하면 안 된다. 미국 반도체 상승을 반영한 갭과 국내장 매수 지속성은 별개의 문제다.\n\n후속 검증·전략가설: 오늘 상승 갭이 나더라도 첫 고점 돌파 후 시가·VWAP 유지와 두 반도체 대형주의 동조를 확인한다. 실패하면 갭 축소/반전 후보로만 분류하며 자동 매수·매도 신호로 확정하지 않는다.\n\n### 2. 외국인 매도는 남고, 지지 주체는 기관으로 이동\n\n사실: 12/17 유가증권시장 현물 순매수는 기관 +8,374.9억원, 외국인 −4,835.6억원, 개인 −3,761.6억원, 기타법인 +215.5억원. 기관 안에서는 금융투자 +5,939.6억원, 연기금등 +955.6억원이다. 모두 15:35 잠정 집계이며 KOSPI200 구성종목만의 수급은 아니다. [KRX·연합인포맥스](https://www.yna.co.kr/view/AKR20261217141400008)\n\n해석: 직전 보고서의 기타법인 중심 지지에서 기관 중심으로 무게가 바뀌었다. 외국인 매도 축소는 매수 전환과 다르고, 금융투자 매수만으로 프로그램 차익거래나 장기자금 유입을 단정할 수 없다.\n\n후속 검증·전략가설: 오전 외국인 현물·선물이 동조하는지, 오후 기관 매수가 유지되는지 나눠 확인한다. 종가 수급 판단에는 비차익 프로그램·종가 동시호가의 실제 유입을 추가해야 한다. 현물만 보고 옵션 헤지 방향을 추론하지 않는다.\n\n### 3. 미국 반도체 반등과 금리 상승이 동행\n\n사실: 미국 12/17 11:48 ET(12/18 01:48 KST) Reuters 기사 관측에서 S&P500 +2.78%, Nasdaq Composite +3.66%, SOX 약 +7%, 마이크론 +4.7%였다. 모두 장중값이며 종가가 아니다. 대중국 칩 수출 허용 기대와 제한 논의가 함께 보도돼 정책 확정으로 간주하지 않는다. [Reuters 재전송](https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bset%2Bto%2Brise%2Bat%2Bopen%2Bas%2Bchip%2Brally%2Brolls%2Bon%3B%2BLutnick%2BNvidia%2Btestimony%2Bawaited/27486829.html)\n\n12/17 런던 18:00 게재 글로벌 기사에서는 미 10년 금리 4.975%, 전일 늦은 시각 대비 +8.02bp로 제시됐다(장중, 종가 아님). 국내 12/17 국고채 3년 3.510%, 10년 3.645%로 전일 3.475%·3.573%보다 상승했다. 원·달러는 12/17 15:30 1,344.8원으로 전일 동시각 대비 −5.2원이며 당일 장전 NDF가 아니다. [미 금리 관측](https://www.lse.co.uk/news/global-markets-stocks-rally-with-ai-linked-shares-euro-up-after-ecb-hike-7vuoq3hfeppw53e.html) · [예탁결제원 국채 통계](https://bondomni.ksd.or.kr/jsp/detail.jsp?lang=kor&mappingId=BDM0202W&section=bond-rates) · [서울 환율](https://www.yna.co.kr/view/AKR20261217153300002)\n\n해석: 반도체는 갭 상승 요인이지만 금리 상승은 오후 추격의 제약 요인이다. 원화 강세만으로 외국인 위험선호 복귀를 선언할 수 없다.\n\n후속 검증·전략가설: 마이크론 실적·가이던스와 시간외 반응을 확인한 뒤 반도체 신호를 갱신한다. BOJ 결정 이후 엔화·원화·선물이 함께 흔들리는지 점검하고 오전 추세를 오후에 자동 연장하지 않는다.\n\n## 오늘 장중 확인 조건 — 아직 검증되지 않은 전략가설\n\n- 갭·장초: 갭 크기와 시가 이후 수익률을 분리한다. 시가/VWAP 재이탈 여부와 시장 확산도를 함께 관찰한다.\n- 오전·오후: BOJ 발표 전후를 별도 구간으로 기록한다. 환율 반등·금리 상승·외국인 선물 약화가 겹치면 오전 강세의 지속 가설을 보류한다.\n- 변동성 돌파: 개장 범위 돌파 뒤 재진입 여부·거래량·실제 스프레드를 확인한다. 갭을 장중 실현변동성에 섞어 옵션의 고평가/저평가를 판정하지 않는다.\n- 종가·옵션 헤지: 차익/비차익 프로그램과 동시호가를 분리한다. 행사가별 OI·체결·델타·감마·포지션 보유 주체가 없으므로 딜러 감마 부호나 헤지 매수/매도를 단정하지 않는다.\n\n## 직전 가설 업데이트\n\n[12/17 보고서](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-17.json) 대비 **유지**: 갭과 국내장 추세 분리. **수정**: 기타법인 지지보다 기관 매수 지속성을 우선 감시. **보류**: 미국 종가·마이크론 실적 확인 전 반도체 추세의 확정 판단.\n\n핵심 가설: 반도체 반등이 국내 갭을 지지하더라도 장초 유지 조건이 필요하다. 근거: 국내 시가 후 후퇴와 기관 매수. 반증 조건: 반도체 동반 약세·시가 이탈·외국인 현선물 동반 매도. 남는 위험: 금리·정책 이벤트가 반등을 중단할 수 있다. 원가설→반증 점검→수급 지속 확인 후 재판정하며, 군중 의견은 미수집이다.\n\n자료 한계: 최신 VKOSPI 수준·기간구조·급변, OI·풋콜·스큐·RV 괴리, 투자자별 선물/옵션·프로그램 수급은 원자료 미검증. 추정 수치·딜러 포지션·미검증 확률·주문 수량을 제시하지 않는다. 시계열 점검은 동시점 베이시스, 갭/장중 RV 분리, 이벤트 전후 수급 순으로 진행한다.\n\n## 이벤트\n\n- **12/18 06:30 KST**: 마이크론 실적 설명회(미국 12/17 16:30 ET). 작성 시점 설명회 전이며 실적 수치는 미검증. [공식 IR 일정](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx)\n- **12/18, 시각 미정**: BOJ 통화정책 성명. 결정 전후 오후 레짐 변화 확인. [공식 일정](https://www.boj.or.jp/en/about/calendar/)\n\n투자 실행 지시가 아닌 전략 연구용 조건 점검이다. 기존 한국 일일 시황과 별도 시장리포트다.",
+  "originalBody": "# KOSPI200 Daily Report — 2026년 12월 18일\n\n작성·검증: 2026-12-18 06:05 KST. 국내 기준은 최근 완료된 12/17 거래일. 미국은 아래 기사에 명시된 장중 관측이며, 이번 작성에서 12/17 정규장 최종 종가는 검증하지 못했다.\n\n거래일 확인: KRX 공지·휴장일 페이지와 KRX 기반 당일 캘린더를 대조했다. 오늘은 정상 거래일, 현물 정규장 09:00~15:30 KST이며 수능 지연 개장일이 아니다. 공식 휴장일 조회표는 검색 결과에 행이 노출되지 않아 당일 판정은 보조 캘린더로 교차 확인했다. [KRX 공지](https://kind.krx.co.kr/investwarn/investattentEtcMarket.do?method=searchInvestAttentEtcMarketMain) · [KRX 휴장일](https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp) · [12/18 거래일·시간](https://traderda.com/market/market-holidays)\n\n## 핵심 변화 3개\n\n### 1. 지수는 상승했지만 시가 이후에는 후퇴\n\n사실: 12/17 KOSPI200은 시가 798.01, 종가 790.84, 전일 대비 +18.99포인트. 시가→종가는 −7.17포인트(직접 계산)다. 2027년 3월 선물은 784.75로 마감했다. 현물과 선물의 비동시점 종가차는 −6.09포인트(직접 계산)이며 동시점 베이시스나 차익거래 수익이 아니다. [12/17 15:45 집계, KRX·연합인포맥스](https://www.yna.co.kr/view/AKR20261217156200008)\n\n해석: 전일 대비 상승을 장초 추세 추종 성공으로 해석하면 안 된다. 미국 반도체 상승을 반영한 갭과 국내장 매수 지속성은 별개의 문제다.\n\n후속 검증·전략가설: 오늘 상승 갭이 나더라도 첫 고점 돌파 후 시가·VWAP 유지와 두 반도체 대형주의 동조를 확인한다. 실패하면 갭 축소/반전 후보로만 분류하며 자동 매수·매도 신호로 확정하지 않는다.\n\n### 2. 외국인 매도는 남고, 지지 주체는 기관으로 이동\n\n사실: 12/17 유가증권시장 현물 순매수는 기관 +8,374.9억원, 외국인 −4,835.6억원, 개인 −3,761.6억원, 기타법인 +215.5억원. 기관 안에서는 금융투자 +5,939.6억원, 연기금등 +955.6억원이다. 모두 15:35 잠정 집계이며 KOSPI200 구성종목만의 수급은 아니다. [KRX·연합인포맥스](https://www.yna.co.kr/view/AKR20261217141400008)\n\n해석: 직전 보고서의 기타법인 중심 지지에서 기관 중심으로 무게가 바뀌었다. 외국인 매도 축소는 매수 전환과 다르고, 금융투자 매수만으로 프로그램 차익거래나 장기자금 유입을 단정할 수 없다.\n\n후속 검증·전략가설: 오전 외국인 현물·선물이 동조하는지, 오후 기관 매수가 유지되는지 나눠 확인한다. 종가 수급 판단에는 비차익 프로그램·종가 동시호가의 실제 유입을 추가해야 한다. 현물만 보고 옵션 헤지 방향을 추론하지 않는다.\n\n### 3. 미국 반도체 반등과 금리 상승이 동행\n\n사실: 미국 12/17 11:48 ET(12/18 01:48 KST) Reuters 기사 관측에서 S&P500 +2.78%, Nasdaq Composite +3.66%, SOX 약 +7%, 마이크론 +4.7%였다. 모두 장중값이며 종가가 아니다. 대중국 칩 수출 허용 기대와 제한 논의가 함께 보도돼 정책 확정으로 간주하지 않는다. [Reuters 재전송](https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bset%2Bto%2Brise%2Bat%2Bopen%2Bas%2Bchip%2Brally%2Brolls%2Bon%3B%2BLutnick%2BNvidia%2Btestimony%2Bawaited/27486829.html)\n\n12/17 런던 18:00 게재 글로벌 기사에서는 미 10년 금리 4.975%, 전일 늦은 시각 대비 +8.02bp로 제시됐다(장중, 종가 아님). 국내 12/17 국고채 3년 3.510%, 10년 3.645%로 전일 3.475%·3.573%보다 상승했다. 원·달러는 12/17 15:30 1,344.8원으로 전일 동시각 대비 −5.2원이며 당일 장전 NDF가 아니다. [미 금리 관측](https://www.lse.co.uk/news/global-markets-stocks-rally-with-ai-linked-shares-euro-up-after-ecb-hike-7vuoq3hfeppw53e.html) · [예탁결제원 국채 통계](https://bondomni.ksd.or.kr/jsp/detail.jsp?lang=kor&mappingId=BDM0202W&section=bond-rates) · [서울 환율](https://www.yna.co.kr/view/AKR20261217153300002)\n\n해석: 반도체는 갭 상승 요인이지만 금리 상승은 오후 추격의 제약 요인이다. 원화 강세만으로 외국인 위험선호 복귀를 선언할 수 없다.\n\n후속 검증·전략가설: 마이크론 실적·가이던스와 시간외 반응을 확인한 뒤 반도체 신호를 갱신한다. BOJ 결정 이후 엔화·원화·선물이 함께 흔들리는지 점검하고 오전 추세를 오후에 자동 연장하지 않는다.\n\n## 오늘 장중 확인 조건 — 아직 검증되지 않은 전략가설\n\n- 갭·장초: 갭 크기와 시가 이후 수익률을 분리한다. 시가/VWAP 재이탈 여부와 시장 확산도를 함께 관찰한다.\n- 오전·오후: BOJ 발표 전후를 별도 구간으로 기록한다. 환율 반등·금리 상승·외국인 선물 약화가 겹치면 오전 강세의 지속 가설을 보류한다.\n- 변동성 돌파: 개장 범위 돌파 뒤 재진입 여부·거래량·실제 스프레드를 확인한다. 갭을 장중 실현변동성에 섞어 옵션의 고평가/저평가를 판정하지 않는다.\n- 종가·옵션 헤지: 차익/비차익 프로그램과 동시호가를 분리한다. 행사가별 OI·체결·델타·감마·포지션 보유 주체가 없으므로 딜러 감마 부호나 헤지 매수/매도를 단정하지 않는다.\n\n## 직전 가설 업데이트\n\n[12/17 보고서](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-17.json) 대비 **유지**: 갭과 국내장 추세 분리. **수정**: 기타법인 지지보다 기관 매수 지속성을 우선 감시. **보류**: 미국 종가·마이크론 실적 확인 전 반도체 추세의 확정 판단.\n\n핵심 가설: 반도체 반등이 국내 갭을 지지하더라도 장초 유지 조건이 필요하다. 근거: 국내 시가 후 후퇴와 기관 매수. 반증 조건: 반도체 동반 약세·시가 이탈·외국인 현선물 동반 매도. 남는 위험: 금리·정책 이벤트가 반등을 중단할 수 있다. 원가설→반증 점검→수급 지속 확인 후 재판정하며, 군중 의견은 미수집이다.\n\n자료 한계: 최신 VKOSPI 수준·기간구조·급변, OI·풋콜·스큐·RV 괴리, 투자자별 선물/옵션·프로그램 수급은 원자료 미검증. 추정 수치·딜러 포지션·미검증 확률·주문 수량을 제시하지 않는다. 시계열 점검은 동시점 베이시스, 갭/장중 RV 분리, 이벤트 전후 수급 순으로 진행한다.\n\n## 이벤트\n\n- **12/18 06:30 KST**: 마이크론 실적 설명회(미국 12/17 16:30 ET). 작성 시점 설명회 전이며 실적 수치는 미검증. [공식 IR 일정](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx)\n- **12/18, 시각 미정**: BOJ 통화정책 성명. 결정 전후 오후 레짐 변화 확인. [공식 일정](https://www.boj.or.jp/en/about/calendar/)\n\n투자 실행 지시가 아닌 전략 연구용 조건 점검이다. 기존 한국 일일 시황과 별도 시장리포트다."
+}
