@@ -14919,5 +14919,426 @@
       "12/17~18 일본은행 금융정책회의. https://www.boj.or.jp/en/about/calendar/"
     ],
     "updatedAt": "2026-12-16T22:31:31.493Z"
+  },
+  {
+    "date": "2026-12-18",
+    "session": "미국장 2026-12-17 정규장 종가(16:00 ET) · 작성 2026-12-18 07:36 KST",
+    "summary": "사실. 12/17 미국 증시는 반도체 주도로 이틀째 상승했습니다. S&P 500 +3.19%, 나스닥 +4.14%, 다우 +2.21%, SOX +8.65%였습니다. 미국채 10년물은 4.99%(+9bp), 11월 수입물가는 전월비 +0.8%였습니다. 마이크론은 정규장에서 +7.24%였고, 장 마감 뒤 분기 매출 636.1억 달러와 다음 분기 매출 전망 680억 달러를 발표한 뒤 시간외 초기 거래에서 약 5% 하락했습니다. 해석. 반도체 강세와 금리 상승이 겹쳤습니다. 다음 정규장에서 마이크론 실적 반응과 업종별 상승 폭을 확인할 필요가 있습니다.",
+    "archiveHighlights": [
+      "반도체 주도 급등 · SOX +8.65% · 나스닥 +4.14%",
+      "마이크론 장후 · 분기 매출 636.1억 달러 · 시간외 초기 약 −5%",
+      "미국채 10년 4.99%(+9bp) · 수입물가 전월비 +0.8%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,196.60",
+        "change": "+3.19%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,420.18",
+        "change": "+4.14%"
+      },
+      {
+        "name": "DOW",
+        "value": "48,973.79",
+        "change": "+2.21%"
+      },
+      {
+        "name": "VIX",
+        "value": "20.38",
+        "change": "−14.26% · (12/17)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "4.99%",
+        "change": "+9bp · (12/17)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "10,180.03",
+        "change": "+8.65% · (12/17)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월물)",
+        "value": "$3,714.30",
+        "change": "+2.67% · (12/17 결제)"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "AI 가속기·통신칩",
+        "stocks": "NVDA +11.75% · AMD +11.60% · AVGO +7.87%",
+        "reason": "개별 종목 수익률. 반도체 지수 SOX는 별도로 +8.65%였습니다. 12/17 정규장 전일비. https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/ https://www.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AMD?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=5d&interval=1d"
+      },
+      {
+        "theme": "기업용 저장장치",
+        "stocks": "STX +11.14% · WDC +9.27%",
+        "reason": "대표 종목 동반 상승. 개별 기업의 당일 추가 재료는 확인되지 않았습니다. 12/17 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/STX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/WDC?range=5d&interval=1d"
+      },
+      {
+        "theme": "DRAM·HBM",
+        "stocks": "MU +7.24%",
+        "reason": "마이크론 종가는 실적 발표 전에 형성됐습니다. 장후 반응은 별도 이슈에 기록했습니다. 12/17 정규장 전일비. https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d"
+      },
+      {
+        "theme": "클라우드 인프라·네트워크",
+        "stocks": "ORCL +6.75% · NET +5.03%",
+        "reason": "대표 종목 수익률. 업종 지수 수익률은 별도입니다. 12/17 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NET?range=5d&interval=1d"
+      },
+      {
+        "theme": "개인맞춤형 항암 백신",
+        "stocks": "MRNA +9.61% · MRK +2.70%",
+        "reason": "대표 종목 수익률. 두 회사가 방광암 병용요법 중간 단계 연구 결과를 발표했습니다. 상세 데이터와 후속 개발은 확인이 필요합니다. 12/17 정규장 전일비. https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/ https://query2.finance.yahoo.com/v8/finance/chart/MRNA?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MRK?range=5d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "미국 주택건설",
+        "stocks": "LEN −5.49% · DHI −0.29% · ITB +0.04%",
+        "reason": "두 종목 하락. 주택건설 대용 ETF ITB는 상승했으나 S&P 500 대비 3.16%p 낮았습니다. 상대수익률은 반올림 전 값으로 계산했습니다. 12/17 정규장 전일비. https://investors.lennar.com/press-releases/2026/12-16-2026-213047809 https://query2.finance.yahoo.com/v8/finance/chart/LEN?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DHI?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ITB?range=5d&interval=1d"
+      },
+      {
+        "theme": "IT 컨설팅",
+        "stocks": "ACN −3.13%",
+        "reason": "대표 종목 하락. 2분기 매출 전망이 시장 예상보다 낮았습니다. 12/17 정규장 전일비. https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/ https://query2.finance.yahoo.com/v8/finance/chart/ACN?range=5d&interval=1d"
+      },
+      {
+        "theme": "생활필수품",
+        "stocks": "PG −0.51% · KO −0.38% · XLP +0.34%",
+        "reason": "두 종목 하락. 업종 대용 ETF XLP는 상승했으나 S&P 500 대비 2.85%p 낮았습니다. 12/17 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/PG?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KO?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=1d"
+      },
+      {
+        "theme": "대형 제약",
+        "stocks": "LLY −0.46% · JNJ −0.23% · XLV +0.83%",
+        "reason": "두 종목 하락. 헬스케어 대용 ETF XLV는 상승했으나 S&P 500 대비 2.36%p 낮았습니다. 12/17 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/LLY?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/JNJ?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=1d"
+      },
+      {
+        "theme": "미국 항공 상대약세",
+        "stocks": "AAL 0.00% · UAL +0.43% · DAL +0.89%",
+        "reason": "AAL 보합, UAL·DAL 상승. S&P 500 대비 각각 3.19%p, 2.76%p, 2.30%p 낮았습니다. 12/17 정규장 전일비. https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33 https://query2.finance.yahoo.com/v8/finance/chart/AAL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/UAL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DAL?range=5d&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석. SOX 급등과 마이크론 시간외 하락이 엇갈렸습니다. 제품별 가격과 HBM 출하 전망, 국내 외국인 수급을 확인합니다. https://www.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "theme": "반도체 수출·후공정",
+        "stocks": "삼성전자 · SK하이닉스 · 하나마이크론",
+        "reason": "해석. 수출통제 집행 변화는 고객과 생산 거점에 따라 영향이 다릅니다. 청문회 후속 공식 문서를 확인합니다. https://www.banking.senate.gov/hearings/oversight-of-us-export-controls"
+      },
+      {
+        "theme": "전력기기·데이터센터",
+        "stocks": "HD현대일렉트릭 · LS ELECTRIC · 효성중공업",
+        "reason": "해석. 미국 AI 인프라 반등의 국내 영향은 북미 신규 수주 및 납기를 통해 확인합니다. https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+      },
+      {
+        "theme": "건설·금리 민감주",
+        "stocks": "현대건설 · GS건설",
+        "reason": "해석. 미국 주택 지표와 금리를 해외 수요 참고 자료로 보고, 국내 금리와 분양 지표를 따로 확인합니다. https://investors.lennar.com/press-releases/2026/12-16-2026-213047809 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      }
+    ],
+    "watch": [
+      "12/18 23:30~12/19 06:00 KST 미국 다음 정규장. 지수 선물·지수 옵션·개별주 옵션 만기일. https://www.nyse.com/publicdocs/nyse/ICE_NYSE_2026_Yearly_Trading_Calendar.pdf",
+      "12/18 미국 정규장 마이크론 실적 후 첫 거래 및 종가. https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "12/19 00:00 KST 미국 11월 주별 고용·실업 통계. https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "12/21 미국 개장 전 나스닥100 정기 변경 반영. https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "반도체 급등 · 나스닥 +4.14%",
+        "highlight": {
+          "title": "12/17 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+3.19%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+4.14%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+2.21%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "+8.65%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17 AP·Reuters 최종 마감 및 Nasdaq SOX 일별 시세."
+        },
+        "summary": "미국 3대 지수는 이틀 연속 상승했습니다. 다우는 1,057.37포인트 올랐고 SOX는 10,180.03에 마감했습니다.",
+        "changed": "전일 +5.99%였던 SOX는 이날 +8.65% 올라 이틀 누적 약 +15.2%였습니다.",
+        "impact": "해석. 반도체 밖으로 상승 폭이 넓어지는지 다음 거래를 확인할 필요가 있습니다.",
+        "follow": "12/18 미국 만기 거래일의 업종 움직임과 거래량을 확인합니다.",
+        "analysis": "지수 마감 및 SOX 종가 자료. https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33 https://www.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/",
+        "source": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+        "sourceName": "Reuters · 뉴욕 증시 마감"
+      },
+      {
+        "category": "거시·연준",
+        "title": "미국채 10년물 4.99% · 연준 목표금리 4.00~4.25%",
+        "highlight": {
+          "title": "미국 금리와 변동성",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "2년물",
+              "value": "4.81% · +10bp",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물",
+              "value": "4.99% · +9bp",
+              "status": "neutral"
+            },
+            {
+              "label": "연준 목표금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "20.38 · −14.26%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17 재무부 고정만기 및 VIX 16:15 ET 마감 · 연준 12/9 결정, 다음 결정 미확정."
+        },
+        "summary": "재무부 고정만기 금리는 2년물 4.81%, 10년물 4.99%였습니다. 연준은 12/9 목표 범위를 25bp 올렸고, 12/16 보먼 부의장은 새 지표에 따라 정책 견해를 조정할 수 있다고 밝혔습니다.",
+        "changed": "2년물은 전일 4.71%에서, 10년물은 4.90%에서 올랐습니다. VIX는 23.77에서 20.38로 내렸습니다.",
+        "impact": "해석. 금리가 높은 수준을 유지하면 주택 수요와 장기 성장주의 밸류에이션에 부담이 될 수 있습니다.",
+        "follow": "다음 거래일 10년물의 5% 부근 움직임과 단기금리를 확인합니다.",
+        "analysis": "재무부 금리, 연준 보먼 연설, VIX 마감값. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "sourceName": "미 연준 · 12/9 FOMC 성명"
+      },
+      {
+        "category": "거시·물가",
+        "title": "11월 수입물가 +0.8% · 비연료 +0.9%",
+        "highlight": {
+          "title": "미국 11월 수출입물가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "수입 전월비",
+              "value": "+0.8%",
+              "status": "neutral"
+            },
+            {
+              "label": "비연료 수입",
+              "value": "+0.9%",
+              "status": "neutral"
+            },
+            {
+              "label": "연료 수입",
+              "value": "−0.2%",
+              "status": "neutral"
+            },
+            {
+              "label": "수출 전월비",
+              "value": "−0.7%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17 BLS 공식 발표 · 11월 전월비 · 추후 수정 가능."
+        },
+        "summary": "11월 미국 수입물가는 전월 대비 0.8% 올랐습니다. 비연료 수입가는 0.9% 상승했고 연료는 0.2% 하락했습니다. 수출물가는 0.7% 내렸습니다.",
+        "changed": "전체 수입물가 상승률은 10월 +1.1%에서 둔화했습니다. 수출물가는 10월 +1.3%에서 하락 전환했습니다.",
+        "impact": "해석. 소비자물가에 얼마나 전가될지는 기업이 비용을 판매 가격에 반영하는 정도에 달려 있습니다.",
+        "follow": "후속 지표에서 비연료 수입가격 상승이 이어지는지 확인합니다.",
+        "analysis": "BLS 수출입가격의 전월비입니다.",
+        "source": "https://www.bls.gov/news.release/ximpim.htm",
+        "sourceName": "미 노동통계국 · 11월 수출입물가"
+      },
+      {
+        "category": "기업·실적",
+        "title": "마이크론 장후 실적 · 매출 636.1억 달러",
+        "highlight": {
+          "title": "마이크론 실적과 주가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "정규장",
+              "value": "+7.24%",
+              "status": "neutral"
+            },
+            {
+              "label": "시간외 초기",
+              "value": "약 −5%",
+              "status": "neutral"
+            },
+            {
+              "label": "1분기 매출",
+              "value": "636.1억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "2분기 매출 전망",
+              "value": "680억 달러",
+              "status": "neutral"
+            }
+          ],
+          "note": "미국 12/17 회사 공시 및 16:25 ET 갱신 보도 · 시간외 초기 관측 · 2분기 실적 미확정."
+        },
+        "summary": "마이크론은 장후 회계연도 2027년 1분기 매출 636.1억 달러, 조정 EPS 39.93달러를 발표했습니다. 2분기 매출 전망은 680억 달러±15억 달러였습니다.",
+        "changed": "정규장에서는 859.81달러(+7.24%)였습니다. 16:25 ET 갱신 보도에서 실적 발표 직후 시간외 주가는 약 5% 하락했습니다.",
+        "impact": "해석. 국내 메모리주에는 실적 발표 전후 주가 반응이 다른 신호를 줍니다. 제품별 가격, 출하량, 설비투자 전망을 확인합니다.",
+        "follow": "12/18 미국 정규장에서 실적 발표 이후 첫 종가를 확인합니다.",
+        "analysis": "정규장 가격과 시간외 초기 시세. https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+        "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "sourceName": "Micron IR · 2027 회계연도 1분기"
+      },
+      {
+        "category": "정책·수출통제",
+        "title": "미 상원 AI 칩 수출통제 청문회 개최",
+        "highlight": {
+          "title": "수출통제 감독",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/17 청문회",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "상무장관 공개 증언",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "후속 규정·허가",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/17 상원 은행위원회 및 상원의원 공개 자료 · 후속 조치 미확정."
+        },
+        "summary": "러트닉 상무장관은 상원 은행위원회에서 첨단 AI 칩의 중국 유입과 수출통제 집행에 대한 질문에 답했습니다.",
+        "changed": "전일 예정으로 안내된 청문회가 열렸습니다. 증언 이후 구체적인 규정 변경은 확인되지 않았습니다.",
+        "impact": "해석. 향후 허가 조건이 바뀌면 GPU와 메모리 공급망의 지역별 주문에 영향을 줄 수 있습니다.",
+        "follow": "미 상무부 산업안보국(BIS) 후속 공고를 확인합니다.",
+        "analysis": "위원회 공식 일정. https://www.banking.senate.gov/hearings/oversight-of-us-export-controls",
+        "source": "https://www.reed.senate.gov/news/releases/reed-grills-lutnick-over-nvidia-ai-chip-export-scandal",
+        "sourceName": "미 상원 · 12/17 청문회"
+      },
+      {
+        "category": "원자재",
+        "title": "COMEX 금 12월물 +2.67%",
+        "highlight": {
+          "title": "12/17 금 선물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "COMEX 12월물",
+              "value": "$3,714.30",
+              "status": "neutral"
+            },
+            {
+              "label": "동일 월물 전일비",
+              "value": "+2.67%",
+              "status": "neutral"
+            },
+            {
+              "label": "가격 차이",
+              "value": "+$96.50",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17 Dow Jones 결제 보도 · 최근월물 GCZ26 · USD/트로이온스."
+        },
+        "summary": "COMEX 금 2026년 12월물(GCZ26)은 3,714.30 USD/트로이온스에 결제됐습니다.",
+        "changed": "같은 계약의 12/16 결제값 3,617.80달러보다 96.50달러 올랐습니다.",
+        "impact": "해석. 미 국채 금리와 금이 모두 상승했습니다. 후속 결제는 달러 흐름과 함께 확인합니다.",
+        "follow": "다음 거래일 동일 월물 결제값을 확인합니다.",
+        "analysis": "양일 동일 월물 결제값을 비교했습니다.",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a",
+        "sourceName": "WSJ·Dow Jones · COMEX 금 결제"
+      },
+      {
+        "category": "기업·실적",
+        "title": "레나·액센츄어 실적 반응 약세",
+        "highlight": {
+          "title": "12/17 실적 발표 종목",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "레나 주가",
+              "value": "−5.49%",
+              "status": "neutral"
+            },
+            {
+              "label": "레나 신규 주문",
+              "value": "전년비 −20%",
+              "status": "neutral"
+            },
+            {
+              "label": "액센츄어 주가",
+              "value": "−3.13%",
+              "status": "neutral"
+            },
+            {
+              "label": "액센츄어 2Q 매출 전망",
+              "value": "178.5~185억 달러",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/16~17 회사 공시·Reuters 및 12/17 종가 · 2분기 실적 미확정."
+        },
+        "summary": "레나는 4분기 신규 주문이 전년보다 20% 줄었다고 발표했습니다. 액센츄어의 2분기 매출 전망은 178.5억~185억 달러로 Reuters가 인용한 시장 예상 186.6억 달러를 밑돌았습니다.",
+        "changed": "S&P 500이 3.19% 오른 날 두 종목은 하락했습니다.",
+        "impact": "해석. 주택 주문과 IT 고객의 재량 지출을 보면 시장 반등 속에서도 수요가 취약한 부문을 파악할 수 있습니다.",
+        "follow": "주택 신규 주문과 모기지 금리, IT 서비스 신규 수주를 확인합니다.",
+        "analysis": "회사 공시와 Reuters 전망 비교. https://investors.lennar.com/press-releases/2026/12-16-2026-213047809 https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/",
+        "source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+        "sourceName": "SEC · Accenture 1분기 공시"
+      },
+      {
+        "category": "글로벌·통화정책",
+        "title": "ECB 25bp 인상 · 영란은행 4.00% 동결",
+        "highlight": {
+          "title": "12/17 유럽 통화정책",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "ECB",
+              "value": "+25bp",
+              "status": "neutral"
+            },
+            {
+              "label": "영란은행",
+              "value": "4.00%",
+              "status": "neutral"
+            },
+            {
+              "label": "영란은행 투표",
+              "value": "동결 5 · 인상 4",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17 ECB·영란은행 공식 발표 · 향후 결정 미확정."
+        },
+        "summary": "ECB는 세 정책금리를 25bp 올렸습니다. 영란은행은 5대 4로 기준금리를 4.00%에 유지했습니다.",
+        "changed": "영란은행의 소수 의견은 25bp 인상이었습니다.",
+        "impact": "해석. 주요국 금리 경로가 엇갈리면 미국 금리와 함께 유로와 엔의 움직임을 볼 필요가 있습니다.",
+        "follow": "미국·유럽 채권과 주요 환율의 후속 반응을 확인합니다.",
+        "analysis": "영란은행 공식 통화정책 발표. https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "sourceName": "ECB · 12/17 통화정책 결정"
+      }
+    ],
+    "updatedAt": "2026-12-17T22:38:11.976Z"
   }
 ]
