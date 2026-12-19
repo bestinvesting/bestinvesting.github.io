@@ -15724,5 +15724,460 @@
       }
     ],
     "updatedAt": "2026-12-18T22:32:27.414Z"
+  },
+  {
+    "date": "2026-12-20",
+    "session": "일요일 주말 휴장 · 미국장 2026-12-18 정규장 종가(16:00 ET) · 작성 2026-12-20 07:33 KST",
+    "summary": "사실. 미국 주식시장은 주말 휴장입니다. 마지막 정규장인 12/18에는 S&P 500 +1.46%, 나스닥 +1.92%, 다우 +1.23%였고 S&P 500의 11개 업종이 모두 상승했습니다. 주간 기준으로 나스닥 +5.51%, S&P 500 +3.33%, 다우 +1.19%였습니다. 금요일 SOX는 +0.14%였지만 마이크론은 실적 발표 후 첫 정규장에서 −6.22%였습니다. 미국채 10년물은 4.98%, COMEX 금 2026년 12월물은 3,659.10 USD/트로이온스에 결제됐습니다. 해석. 주말 이후에는 금요일 상승세가 이어지는지와 메모리주 약세가 분리되는지 확인합니다. 다음 정규장은 12/21 23:30 KST에 시작하며 나스닥100 정기 변경이 개장 전에 반영됩니다. 12/23에는 미국 PCE 물가와 3분기 GDP 3차 추계가 예정돼 있습니다.",
+    "archiveHighlights": [
+      "일요일 휴장 · 12/18 마감 · S&P 500 +1.46% · 전 업종 상승",
+      "주간 나스닥 +5.51% · S&P 500 +3.33%",
+      "반도체 상대약세 · SOX +0.14% · 마이크론 −6.22%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change": "+1.46%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,888.18",
+        "change": "+1.92%"
+      },
+      {
+        "name": "DOW",
+        "value": "49,574.63",
+        "change": "+1.23%"
+      },
+      {
+        "name": "VIX",
+        "value": "17.39",
+        "change": "−14.67% · (12/18)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "4.98%",
+        "change": "−1bp · (12/18)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "10,194.41",
+        "change": "+0.14% · (12/18)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월물)",
+        "value": "$3,659.10",
+        "change": "−1.49% · (12/18 결제)"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "크루즈",
+        "stocks": "NCLH +6.96% · CCL +6.51% · RCL +5.91%",
+        "reason": "세 대표 종목 수익률. 카니발이 4분기 실적과 배당 인상을 발표했습니다. 12/18 정규장 전일비. https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535 https://query2.finance.yahoo.com/v8/finance/chart/NCLH?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CCL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/RCL?range=5d&interval=1d"
+      },
+      {
+        "theme": "전기차",
+        "stocks": "TSLA +4.60%",
+        "reason": "테슬라 개별 종목 수익률. 시장 전체 전기차 업종 수익률은 별도입니다. 12/18 정규장 전일비. https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535 https://query2.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=1d"
+      },
+      {
+        "theme": "기업 소프트웨어·클라우드",
+        "stocks": "PLTR +4.86% · MSFT +2.95%",
+        "reason": "두 대표 종목 상승. Reuters는 마이크로소프트를 기술 업종 상승에 기여한 종목으로 지목했습니다. 12/18 정규장 전일비. https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535 https://query2.finance.yahoo.com/v8/finance/chart/PLTR?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=1d"
+      },
+      {
+        "theme": "석유·가스 메이저",
+        "stocks": "XOM +2.78% · CVX +1.95% · XLE +2.32%",
+        "reason": "XOM과 CVX는 종목 수익률이며 XLE는 에너지 업종 대용 ETF 수익률입니다. 12/18 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/XOM?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CVX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=1d"
+      },
+      {
+        "theme": "미국 항공",
+        "stocks": "AAL +2.83% · DAL +1.92% · UAL +1.54%",
+        "reason": "세 대표 종목의 종가가 상승했습니다. 개별 상승의 단일 원인은 확인되지 않았습니다. 12/18 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/AAL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DAL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/UAL?range=5d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "메모리",
+        "stocks": "MU −6.22%",
+        "reason": "대표 종목이 실제 하락했습니다. 마이크론의 실적 공개 후 첫 정규장이었으며 Reuters는 일부 제품의 수요 부담을 함께 보도했습니다. 12/18 정규장 전일비. https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535 https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d"
+      },
+      {
+        "theme": "저장장치",
+        "stocks": "WDC −3.93% · STX −2.73%",
+        "reason": "두 대표 종목이 실제 하락했습니다. SOX는 별도로 +0.14%였습니다. 12/18 정규장 전일비. https://www.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://query2.finance.yahoo.com/v8/finance/chart/WDC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/STX?range=5d&interval=1d"
+      },
+      {
+        "theme": "스포츠웨어",
+        "stocks": "NKE −6.65% · LULU −1.85% · ONON −0.59%",
+        "reason": "세 대표 종목이 실제 하락했습니다. 나이키가 전날 장후 분기 매출 감소를 발표했습니다. 12/18 정규장 전일비. https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000222/q2fy27exhibit991er.htm https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/ https://query2.finance.yahoo.com/v8/finance/chart/NKE?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LULU?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ONON?range=5d&interval=1d"
+      },
+      {
+        "theme": "비만치료제 대표주",
+        "stocks": "NVO −4.28% · LLY −0.75%",
+        "reason": "대표 종목은 실제 하락했습니다. 헬스케어 대용 ETF XLV는 +0.13%로 S&P 500 대비 1.32%p 낮았습니다. 상대수익률은 반올림 전 기준입니다. 12/18 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NVO?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LLY?range=5d&interval=1d"
+      },
+      {
+        "theme": "미국 주택건설",
+        "stocks": "LEN −3.13% · DHI −1.32% · ITB −0.75%",
+        "reason": "LEN과 DHI는 개별 종목 수익률이며 ITB는 업종 대용 ETF 수익률입니다. 두 종목과 ETF 모두 실제 하락했습니다. 12/18 정규장 전일비. https://investors.lennar.com/press-releases/2026/12-16-2026-213047809 https://query2.finance.yahoo.com/v8/finance/chart/LEN?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DHI?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ITB?range=5d&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·후공정",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체",
+        "reason": "해석. SOX 소폭 상승과 마이크론 약세를 함께 보고 HBM·범용 메모리의 수요를 구분합니다. https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+      },
+      {
+        "theme": "데이터센터 전력기기",
+        "stocks": "HD현대일렉트릭 · LS ELECTRIC · 효성중공업",
+        "reason": "해석. 미국 대형 기술주의 주가 반등이 국내 공급사의 계약·납기 변화로 이어지는지 확인합니다. https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+      },
+      {
+        "theme": "완성차·부품",
+        "stocks": "현대차 · 기아 · 현대모비스",
+        "reason": "해석. 미국 소비심리 개선과 테슬라의 주가 상승을 참고하고 현지 판매량과 인센티브는 별도로 확인합니다. https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/ https://query2.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=1d"
+      },
+      {
+        "theme": "의류 OEM·브랜드",
+        "stocks": "영원무역 · 한세실업 · F&F",
+        "reason": "해석. 나이키 사례를 참고하되 국내 업체별 고객과 제품 구성이 다르므로 실제 주문 및 재고 추이를 확인합니다. https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000222/q2fy27exhibit991er.htm"
+      },
+      {
+        "theme": "조선·여행",
+        "stocks": "HD현대중공업 · 한화오션 · 하나투어",
+        "reason": "해석. 크루즈 예약과 선박 발주는 시차가 있습니다. 예약 동향과 국내 업체의 실제 수주·여행 수요를 구분합니다. https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm"
+      }
+    ],
+    "watch": [
+      "12/20 미국 정규장 주말 휴장. 다음 정규장 12/21 23:30~12/22 06:00 KST. https://www.nyse.com/trade/hours-calendars",
+      "12/21 미국 개장 전 나스닥100 정기 변경 반영. https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+      "12/21 일본은행 보완예금 및 기본대출 새 금리 적용. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "12/23 22:30 KST 미국 11월 개인소득·지출 및 PCE 물가, 3분기 GDP 3차 추계. https://www.bea.gov/news/schedule?full=1",
+      "미국 현지 12/24 NYSE 13:00 ET 조기 종료(12/25 03:00 KST), 12/25 성탄절 휴장. https://www.nyse.com/trade/hours-calendars"
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "3대 지수 사흘째 상승 · S&P 500 전 업종 강세",
+        "highlight": {
+          "title": "12/18 미국 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+1.46%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+1.92%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+1.23%",
+              "status": "neutral"
+            },
+            {
+              "label": "상승 업종",
+              "value": "11 / 11",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/18 AP·Reuters 마감 · 업종 수는 S&P 500 11개 분류 기준."
+        },
+        "summary": "미국 3대 지수는 사흘 연속 상승했습니다. Reuters에 따르면 S&P 500의 11개 업종이 모두 올랐고 경기소비재 업종은 약 2.1% 상승했습니다.",
+        "changed": "SOX 상승률은 전일 +8.65%에서 +0.14%로 둔화했습니다. VIX는 20.38에서 17.39로 낮아졌습니다.",
+        "impact": "해석. 상승은 업종 전반으로 넓어졌지만 반도체 지수는 S&P 500보다 1.31%p 뒤처졌습니다. 차이는 반올림 전 등락률 기준입니다.",
+        "follow": "12/21 미국 정규장에서 나스닥100 정기 변경 이후 업종별 거래를 확인합니다.",
+        "analysis": "3대 지수·SOX·VIX 마감 자료. https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac https://www.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d",
+        "source": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+        "sourceName": "Reuters · 12/18 미국 증시 마감"
+      },
+      {
+        "category": "시장구조·주간",
+        "title": "나스닥 주간 +5.51% · S&P 500 +3.33%",
+        "highlight": {
+          "title": "12/18 종료 주간",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "나스닥",
+              "value": "+5.51%",
+              "status": "neutral"
+            },
+            {
+              "label": "S&P 500",
+              "value": "+3.33%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+1.19%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/18 Reuters 종가 집계 · 전주 12/11 마감 대비."
+        },
+        "summary": "12/18 종료 주간에 나스닥은 5.51%, S&P 500은 3.33%, 다우는 1.19% 상승했습니다.",
+        "changed": "Reuters에 따르면 S&P 500과 다우는 3주 만에 주간 상승으로 돌아섰습니다.",
+        "impact": "해석. 나스닥의 주간 반등 폭이 컸지만 금요일의 메모리주 약세는 다음 거래에서 별도로 확인할 필요가 있습니다.",
+        "follow": "12/21 나스닥100 변경 반영 이후 지수와 반도체 업종 방향을 비교합니다.",
+        "analysis": "금요일 하루 등락률과 주간 수익률은 비교 기준이 다릅니다. https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+        "source": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+        "sourceName": "Reuters · 12/18 종료 주간 마감"
+      },
+      {
+        "category": "거시·소비",
+        "title": "미시간대 소비심리 56.4 · 두 달째 개선",
+        "highlight": {
+          "title": "미국 12월 소비심리",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "11월",
+              "value": "51.5",
+              "status": "neutral"
+            },
+            {
+              "label": "12월 잠정",
+              "value": "55.7",
+              "status": "neutral"
+            },
+            {
+              "label": "12월 확정",
+              "value": "56.4",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/18 미시간대 공식 조사 및 Reuters · 확정 설문치."
+        },
+        "summary": "미시간대 12월 소비심리지수 확정치는 56.4였습니다. 조사기관은 소득·연령·주택 보유·지역별로 개선이 나타났지만 경제 전망의 불확실성이 여전하다고 밝혔습니다.",
+        "changed": "11월 51.5에서 4.9포인트 올랐고 12월 잠정치 55.7보다 0.7포인트 높았습니다.",
+        "impact": "해석. 심리 개선이 지출 증가로 이어지는지는 별도 소비 통계를 확인해야 합니다.",
+        "follow": "12/23 미국 개인소득·소비지출 및 PCE 물가를 확인합니다.",
+        "analysis": "확정치와 앞선 잠정치 비교. https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+        "source": "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/",
+        "sourceName": "미시간대 · 12월 소비자 조사"
+      },
+      {
+        "category": "거시·연준",
+        "title": "윌리엄스 긴축 필요성 언급 · 10년물 4.98%",
+        "highlight": {
+          "title": "연준과 미 국채",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "연준 목표금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 2년",
+              "value": "4.81% · 0bp",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 10년",
+              "value": "4.98% · −1bp",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/18 재무부 고정만기 및 Reuters 인터뷰 보도 · 향후 금리 결정 미확정."
+        },
+        "summary": "Reuters가 인용한 CNBC 인터뷰에서 뉴욕 연은 윌리엄스 총재는 수요에서 비롯된 인플레이션 압력에 더 긴축적인 정책이 필요하다고 말했습니다. 연준 목표 범위는 4.00~4.25%입니다.",
+        "changed": "10년물은 전일 4.99%에서 4.98%로 1bp 하락했고 2년물은 4.81%로 보합이었습니다.",
+        "impact": "해석. 장기금리 소폭 하락만으로 연준의 정책 경로 변경을 판단하기는 어렵습니다.",
+        "follow": "12/23 PCE 발표 전후 단기·장기 금리 반응을 확인합니다.",
+        "analysis": "재무부 공식 수익률 및 12/9 연준 성명. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+        "sourceName": "Reuters · 12/18 윌리엄스 발언"
+      },
+      {
+        "category": "정책·일본은행",
+        "title": "일본은행 정책금리 목표 1.50%",
+        "highlight": {
+          "title": "12/18 일본은행 결정",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "익일물 목표",
+              "value": "약 1.50%",
+              "status": "neutral"
+            },
+            {
+              "label": "정책위원 투표",
+              "value": "7 대 2",
+              "status": "neutral"
+            },
+            {
+              "label": "보완예금 금리 적용",
+              "value": "12/21",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/18 일본은행 공식 성명 · 후속 정책 결정 미확정."
+        },
+        "summary": "일본은행은 무담보 익일물 콜금리를 약 1.50%로 유도하기로 결정했습니다. 보완예금 금리와 기본대출 금리 변경은 12/21부터 적용됩니다.",
+        "changed": "기존 정책금리 수준에서 인상했습니다. Reuters에 따르면 우에다 총재 회견 뒤 엔화는 장중 상승 폭을 일부 반납했습니다.",
+        "impact": "해석. 엔화 방향과 해외 금리 차가 국내 환율과 외국인 수급에 미치는 영향을 확인할 필요가 있습니다.",
+        "follow": "12/21 적용 이후 엔화와 일본 국채금리 움직임을 확인합니다.",
+        "analysis": "회견 이후 시장 반응. https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+        "source": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "sourceName": "일본은행 · 12/18 금융정책 결정"
+      },
+      {
+        "category": "기업·실적",
+        "title": "마이크론 실적 후 첫 정규장 −6.22%",
+        "highlight": {
+          "title": "마이크론과 반도체",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "마이크론 종가",
+              "value": "$806.37",
+              "status": "neutral"
+            },
+            {
+              "label": "마이크론",
+              "value": "−6.22%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "+0.14%",
+              "status": "neutral"
+            },
+            {
+              "label": "다음 분기 매출 전망",
+              "value": "680억 달러",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17 Micron IR·12/18 Reuters 및 일별 종가 · 다음 분기 매출은 회사 전망."
+        },
+        "summary": "마이크론은 12/17 장후 다음 분기 매출을 680억 달러±15억 달러로 전망했습니다. Reuters는 수출통제와 중국 소비 수요 둔화가 일부 제품의 수요에 부담이 된다는 회사 설명을 전했습니다.",
+        "changed": "실적 발표 전 정규장 종가 859.81달러에서 첫 정규장 종가 806.37달러로 6.22% 내렸습니다. 같은 날 SOX는 0.14% 올랐습니다.",
+        "impact": "해석. AI용 메모리와 소비자용 제품의 수요를 나눠 봐야 국내 메모리주 영향을 가늠할 수 있습니다.",
+        "follow": "메모리 가격과 업체별 HBM·범용 제품 출하 전망을 확인합니다.",
+        "analysis": "회사 공시, 12/18 마감 및 정규장 수익률. https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535 https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d",
+        "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "sourceName": "Micron IR · 2027 회계연도 1분기"
+      },
+      {
+        "category": "기업·실적",
+        "title": "경기소비재 속 차별화 · 카니발 상승, 나이키 하락",
+        "highlight": {
+          "title": "소비 대표주 실적과 주가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "카니발",
+              "value": "+6.51%",
+              "status": "neutral"
+            },
+            {
+              "label": "카니발 분기 배당",
+              "value": "+33%",
+              "status": "neutral"
+            },
+            {
+              "label": "나이키",
+              "value": "−6.65%",
+              "status": "neutral"
+            },
+            {
+              "label": "나이키 분기 매출",
+              "value": "전년비 −11%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/17~18 회사 공시 및 12/18 종가 · 배당은 회사 발표 기준."
+        },
+        "summary": "카니발은 4분기 실적과 분기 배당 33% 인상을 발표했습니다. 나이키는 회계연도 2027년 2분기 매출이 110억 달러로 전년보다 11% 줄었다고 발표했습니다.",
+        "changed": "12/18 카니발은 31.25달러, 나이키는 31.75달러로 마감했습니다. S&P 500 경기소비재 업종은 약 2.1% 올랐습니다.",
+        "impact": "해석. 여행과 스포츠웨어 실적이 달랐습니다. 한 종목의 실적을 소비 전반에 적용하기보다 예약과 상품 수요를 구분합니다.",
+        "follow": "카니발 예약 추이와 나이키 지역별 판매·비용 조정의 영향을 확인합니다.",
+        "analysis": "나이키 공시 및 주가 동향. https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000222/q2fy27exhibit991er.htm https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/",
+        "source": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+        "sourceName": "SEC · Carnival 4분기 실적"
+      },
+      {
+        "category": "원자재",
+        "title": "COMEX 금 12월물 −1.49%",
+        "highlight": {
+          "title": "12/18 금 선물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "COMEX 12월물",
+              "value": "$3,659.10",
+              "status": "neutral"
+            },
+            {
+              "label": "동일 월물 전일비",
+              "value": "−1.49%",
+              "status": "neutral"
+            },
+            {
+              "label": "가격 차이",
+              "value": "−$55.20",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/18 AP 월물별 결제표와 Dow Jones 최근월물 보도 · GCZ26 · USD/트로이온스."
+        },
+        "summary": "COMEX 최근월물인 2026년 12월물(GCZ26)은 3,659.10 USD/트로이온스에 결제됐습니다.",
+        "changed": "같은 계약의 12/17 결제값 3,714.30달러보다 55.20달러 내렸습니다.",
+        "impact": "해석. 주식과 금의 방향이 갈렸습니다. 다음 거래에서 달러와 금리 움직임을 함께 봅니다.",
+        "follow": "다음 거래일 동일 월물 결제를 확인하고 월물 전환 시 계약월을 표시합니다.",
+        "analysis": "동일 계약 양일 결제를 비교했습니다. https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9 COMEX GCZ26 동일 월물 결제 대조. https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+Z26&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund",
+        "source": "https://nz.finance.yahoo.com/news/bc-gold-silver-200014122.html",
+        "sourceName": "AP · 12/18 금 선물 월물별 결제"
+      },
+      {
+        "category": "일정·시장",
+        "title": "주말 휴장 · 다음 거래 12/21 · 12/23 PCE",
+        "highlight": {
+          "title": "성탄절 주간 주요 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/20 미국 정규장",
+              "value": "주말 휴장",
+              "status": "current"
+            },
+            {
+              "label": "12/21 23:30 KST",
+              "value": "정규장 개장 예정",
+              "status": "pending"
+            },
+            {
+              "label": "12/23 22:30 KST",
+              "value": "PCE·GDP 발표 예정",
+              "status": "pending"
+            },
+            {
+              "label": "미국 현지 12/25",
+              "value": "성탄절 휴장 예정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/20 KST 확인 · NYSE·Nasdaq·BEA 공식 일정 · 지표 수치 발표 전."
+        },
+        "summary": "12/21 미국 정규장은 KST 23:30에 열립니다. 나스닥100 정기 변경은 개장 전 적용됩니다. BEA는 12/23 22:30 KST에 11월 개인소득·지출과 PCE 물가, 3분기 GDP 3차 추계를 발표할 예정입니다.",
+        "changed": "미국 현지 12/24는 13:00 ET(12/25 03:00 KST) 조기 종료, 12/25는 성탄절 휴장입니다.",
+        "impact": "해석. 거래 시간이 줄어드는 주에는 지표 발표 뒤 가격과 거래량을 함께 확인할 필요가 있습니다.",
+        "follow": "12/21 개장 초 편입·편출 종목 거래와 12/23 금리 반응을 확인합니다.",
+        "analysis": "나스닥100 정기 변경과 BEA 발표 일정. https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12 https://www.bea.gov/news/schedule?full=1",
+        "source": "https://www.nyse.com/trade/hours-calendars",
+        "sourceName": "NYSE · 거래시간과 휴장일"
+      }
+    ],
+    "updatedAt": "2026-12-19T22:34:02.756Z"
   }
 ]
