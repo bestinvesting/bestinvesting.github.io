@@ -1300,5 +1300,74 @@
     ],
     "createdAt": "2026-12-18T20:31:19.559Z",
     "updatedAt": "2026-12-18T20:31:19.559Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261221-0529-kst-chip-export-senate",
+    "date": "2026-12-21",
+    "title": "워시 이후 시장 추적 — 2026년 12월 21일 미국 반도체 수출규제 입법 진전",
+    "summary": "고변동성·하방 위험 우세 유지. 미국 상원의 초당적 반도체 수출통제 패키지 통과로 대중 수출 완화 기대 약화 및 동맹국 장비 규제 위험 확대. 하원·최종 법률·시장 반응 미확인.",
+    "asOf": "2026-12-21 05:29 KST 점검 기준. 미국·한국 12/18 정규장 종가, 미국 CMT 12/18, 환율 12/19 07:00 KST, 정책 뉴스 12/20 미국 현지 보도. 주말 신규 정규장 거래 없음.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 21일\n\n**판정: 고변동성·하방 위험 우세 유지. 반도체 정책 위험 재확대.** 직전 저장 보고서(12/19)는 일본 긴축 현실화와 마이크론 수요 경고, 12/20 점검은 미국 증시 반등과 신용 스프레드 완화를 확인했다. 이번 발행 근거는 단순 일일 등락이 아니라 12/20 미국 상원의 반도체 수출규제 패키지 통과라는 실제 입법 단계 진전이다.\n\n## 확인된 사실과 이전 대비 변화\n- [Reuters 상원 통과 보도](https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/)와 [AP 교차 확인](https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac): 상원이 12/20 초당적으로 AI OVERWATCH, Chip Security, MATCH 관련 조항을 포함한 패키지를 통과시켰다. 첨단 AI 칩 수출 통제, 칩 추적·전용 방지, 동맹국의 대중 반도체 장비 판매·유지보수 통제 강화가 주요 내용이다. ASML의 DUV 침지 노광장비도 관련 대상으로 보도됐다. 하원은 12/21 심의 예정이며 법률 확정·시행은 아니다. 최종 법문 및 기업별 적용 범위는 미확인이다. [상원 외교위원회 MATCH 발의 취지](https://www.foreign.senate.gov/press/rep/release/risch-ricketts-kim-introduce-match-act-level-the-global-playing-field-for-us-tech)는 동맹국 간 통제 조율이 목적임을 보여준다(4월 발의 자료, 이번 통과 법문과 구분).\n- 12/17 보고서의 미중 반도체 수출 완화 가능성과 반대 방향의 입법 진전이다. 12/19 보고서의 메모리 수요 제약 위험에 정책 집행 불확실성이 추가됐다. 아직 실제 주문 감소 또는 매출 손실은 확인되지 않았다.\n- [한미 정상회담 공식 브리핑](https://www.korea.kr/briefing/presidentView.do?newsId=148978358)과 [Reuters 회담 보도](https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/): 무역 불균형과 주둔 비용에 대한 미국 측 압박이 부각됐으나 양측은 협의를 지속하기로 했다. 새 관세율·철군 결정·900억 달러의 신규 지급 의무가 확정됐다는 근거는 없다. 한국 고유 위험 프리미엄의 잠재 변수로만 분류한다.\n\n## 주요 시장 지표\n| 지표 | 직전 저장 12/19(12/18 장중 등) | 최신 확인(12/18 마감 등) |\n|---|---:|---:|\n| 미국 2년물 | 4.793% | 4.81% |\n| 미국 10년물 | 4.972% | 4.98% |\n| 10Y−2Y | 17.9bp | 17bp |\n| Fed 1월 추가 인상 확률 | 85.8% | 82.7% (인포맥스 후속 CME 집계) |\n| 2027년 추가 긴축 기대 | 약 58bp | 약 58bp |\n| S&P 500 | +1.34% | +1.46% |\n| Nasdaq | +1.55% | +1.92% |\n| Dow | +1.29% | +1.23% |\n| SOX | -0.20% | +0.14% |\n| 마이크론 | -6.30% | -6.20% |\n| KOSPI | 5,150.48 (-0.06%) | 동일 |\n| 외국인 KOSPI 현물 | -6,043억원 (별도 -2,930억원) | 약 -2,900억원 (언론 후속 집계) |\n| 외국인 지수선물 | +4,135계약 | 동일 (보조 집계) |\n| 삼성전자 | -0.50% | 동일 |\n| SK하이닉스 | +0.08% | 동일 |\n| 달러/원 | 1,338.1원 (15:30) | 1,343.5원 (12/19 07:00) |\n\n미국 금리는 [재무부 공식 CMT](https://home.treasury.gov/), 미국 지수는 [Reuters 마감](https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/)과 [글로벌 시장 마감](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/), SOX는 [연합뉴스 주간 전망](https://stock.mk.co.kr/news/view/1220583), 한국 정규장 및 환율은 [국내 마감 집계](https://www.finomy.com/news/articleView.html?idxno=270495), [뉴스1 환율](https://www.news1.kr/finance/market-exr/6391832), [연합인포맥스 야간 마감](https://real.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261219073602201), 선물은 [보조 집계](https://www.kstocklab.com/foreign-futures)를 참조했다. Fed 확률은 관측 시각과 출처 차이가 있어 동일 시점 비교가 아니다. 한국 KRX 확정 수급 원본 미확인. 12/20 점검 이후 새 정규장 거래는 없어 종가 변화 자체를 새 레짐 근거로 사용하지 않는다.\n\n## 미국·한국 시장 영향(해석)\n미국: 반도체의 3거래일 급반등에도 중국 매출 접근성 및 장비 판매·서비스 규제 불확실성이 커질 수 있다. Nvidia·장비주와 나스닥의 상대강도 악화 여부가 중요하다. 금리 5% 근접 및 추가 긴축 기대는 유지되어 정책 위험과 할인율 부담이 병존한다. 미국 내 투자 수요 전체가 감소한다고 단정하지 않는다.\n한국: 삼성전자·SK하이닉스는 중국 생산기지 장비 반입·유지보수, 고객사 수요와 HBM 공급망 관련 불확실성에 노출될 수 있다. 특정 업체의 허가 취소나 직접 규제 대상 편입은 확인되지 않았다. 외국인 현물 11거래일 연속 매도와 원화 약세가 기존 위험이며 선물 매수는 완충이지만 미결제약정과 분리해 해석한다. 12/21 개장은 상원 통과 및 정상회담 결과의 첫 정규장 반응을 확인할 기회다.\n\n## 후속 확인\n- 12/21 미국 하원 심의·표결, 최종 법문과 대통령 서명, BIS 시행 규정 및 한국 기업 예외·허가 범위.\n- 미국 SOX/Nasdaq 상대수익률, Nvidia·ASML·Micron, 삼성전자·SK하이닉스/KOSPI 상대수익률, 원달러 및 외국인 현선물·OI·베이시스.\n- [Reuters 주간 일정](https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/): 12/23 PCE 물가 발표와 Fed 경로 재가격화 여부.\n- Site 전용 조회·저장 연결은 확인했으나 get_site와 instructions revision 직접 검증은 불가했다. 공개된 입법 최종 원문과 KRX 확정 수급은 추가 검증 대상이다.",
+    "sources": [
+      {
+        "label": "Reuters 미국 상원 수출통제 통과",
+        "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+      },
+      {
+        "label": "AP 상원 패키지 교차 확인",
+        "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+      },
+      {
+        "label": "상원 외교위원회 MATCH 발의 취지",
+        "url": "https://www.foreign.senate.gov/press/rep/release/risch-ricketts-kim-introduce-match-act-level-the-global-playing-field-for-us-tech"
+      },
+      {
+        "label": "한미 정상회담 공식 브리핑",
+        "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148978358"
+      },
+      {
+        "label": "Reuters 한미 정상회담",
+        "url": "https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/"
+      },
+      {
+        "label": "미국 재무부 CMT",
+        "url": "https://home.treasury.gov/"
+      },
+      {
+        "label": "Reuters 미국 증시 마감",
+        "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+      },
+      {
+        "label": "Reuters 글로벌 시장과 금리 기대",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      },
+      {
+        "label": "연합뉴스 주간 전망 및 SOX",
+        "url": "https://stock.mk.co.kr/news/view/1220583"
+      },
+      {
+        "label": "국내 증시 마감",
+        "url": "https://www.finomy.com/news/articleView.html?idxno=270495"
+      },
+      {
+        "label": "뉴스1 주간 환율",
+        "url": "https://www.news1.kr/finance/market-exr/6391832"
+      },
+      {
+        "label": "연합인포맥스 야간 환율과 CME",
+        "url": "https://real.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261219073602201"
+      },
+      {
+        "label": "외국인 선물 보조 집계",
+        "url": "https://www.kstocklab.com/foreign-futures"
+      },
+      {
+        "label": "Reuters 주간 PCE 일정",
+        "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+      }
+    ],
+    "createdAt": "2026-12-20T20:31:45.633Z",
+    "updatedAt": "2026-12-20T20:31:45.633Z"
   }
 ]
