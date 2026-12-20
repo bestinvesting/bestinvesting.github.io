@@ -1,5 +1,85 @@
 [
   {
+    "id": "kospi200-daily-2026-12-21",
+    "reportType": "daily",
+    "date": "2026-12-21",
+    "title": "KOSPI200 Daily Report — 2026년 12월 21일",
+    "summary": "미국 지수 반등·마이크론 약세에 주말 상원 수출통제 법안 보도 추가. 국내 반도체 동조·기관 지속성·원화와 금리의 충돌 확인.",
+    "asOf": "2026-12-21 06:06 KST 작성·검증; 국내·미국 최근 완료장 12/18, 입법 보도 12/20 19:55 UTC",
+    "publishedAt": "2026-12-20T21:06:24Z",
+    "originalCreatedAt": "2026-12-20T21:06:24Z",
+    "notice": "정상 거래 예정일. 미국값은 현지 12/18 완료장으로 오늘 새벽 종가 아님. 수출통제 상원 통과는 시행 확정과 구별. VKOSPI·OI·스큐·RV 괴리 미검증.",
+    "sources": [
+      {
+        "title": "거래일 캘린더",
+        "url": "https://traderda.com/market/market-holidays",
+        "asOf": "12/20 화면의 12/21 다음 거래일 안내"
+      },
+      {
+        "title": "KRX 시장안내",
+        "url": "https://kind.krx.co.kr/investwarn/investattentEtcMarket.do?method=searchInvestAttentEtcMarketMain",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "KRX·인포맥스 지수선물 시세",
+        "url": "https://www.yna.co.kr/view/AKR20261218139000008",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "KRX·인포맥스 현물 수급",
+        "url": "https://www.yna.co.kr/view/AKR20261218124600008",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "Reuters 미국 마감",
+        "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-weighs-on-chip-rally-5095535",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "Reuters 수출통제 법안 보도",
+        "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+        "asOf": "2026-12-20 19:55 UTC 보도"
+      },
+      {
+        "title": "서울 원·달러",
+        "url": "https://www.news1.kr/finance/market-exr/6391832",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "국고채 마감",
+        "url": "https://www.yna.co.kr/view/AKR20261218142500008",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "Reuters 글로벌 금리",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "BOJ 결정문",
+        "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "BEA 일정",
+        "url": "https://bea.gov/news/schedule",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "NYSE 일정",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "asOf": "2026-12-21 06:06 KST 확인; 개별 기준일·시각은 본문 참조"
+      },
+      {
+        "title": "직전 Weekly",
+        "url": "https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-20.json",
+        "asOf": "2026-12-20 주간호"
+      }
+    ],
+    "body": "# KOSPI200 Daily Report — 2026년 12월 21일\n\n작성·확인: 2026-12-21 06:06 KST. 국내 최근 완료장은 12/18, 미국도 현지 12/18 금요일 정규장 종가다. 미국 주말 휴장 중이므로 이를 오늘 새벽 종가로 바꾸어 부르지 않는다. 실시간 선물·NDF는 미검증이다.\n\n오늘은 정상 거래 예정일, 현물 정규장 09:00~15:30 KST이며 수능 지연 개장이 아니다. KRX 시장안내와 거래일 캘린더를 대조했다. 캘린더 조회본은 12/20 일요일 화면이지만 다음 개장을 12/21 09:00으로 명시한다. 검색에서 오늘 임시휴장 공지는 확인되지 않았다. [KRX 안내](https://kind.krx.co.kr/investwarn/investattentEtcMarket.do?method=searchInvestAttentEtcMarketMain) · [거래일·시간](https://traderda.com/market/market-holidays)\n\n## 핵심 3개 — 사실 → 해석 → 검증\n\n**1. 미국 반등 이후, 주말 수출통제가 새 변수다.**\n\n사실: 미국 12/18 종가는 S&P500 **7,301.33(+1.46%)**, Nasdaq Composite **24,888.18(+1.92%)**. 마이크론은 **−6.2%**, SOX는 약 **+0.1%**로 지수와 메모리주가 엇갈렸다. [Reuters 마감 재전송](https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-weighs-on-chip-rally-5095535)\n\n이후 Reuters **12/20 19:55 UTC(12/21 04:55 KST)** 보도는 상원의 첨단칩·장비 수출통제 법안 통과와 미국 월요일 하원 심의 예정을 전했다. 상원 통과와 법률 확정·시행은 다르며, 한국 기업별 적용은 아직 확인하지 못했다. [새 보도](https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/)\n\n해석: 금요일 지수 상승을 국내 반도체의 자동 상승 갭 신호로 쓰기 어렵다. 검증가설: 삼성전자·SK하이닉스의 시초가 동조, 시가 이후 시장 확산, 수출통제 후속 공시를 확인한다. 장비·메모리·AI 전체를 같은 반응으로 묶지 않는다.\n\n**2. 국내 지수는 보합, 매수 흡수는 기관 중심이다.**\n\n사실: 12/18 KOSPI200은 시가 **788.96→종가 790.88**, 전일 대비 **+0.04포인트**. 3월 선물 종가 **782.55**와의 **−8.33포인트** 차이는 계산값이나 비동시점 종가차이지 실시간 베이시스가 아니다. [12/18 15:45 시세표](https://www.yna.co.kr/view/AKR20261218139000008)\n\n유가증권시장 전체 현물은 12/18 **15:35 잠정** 기관 **+4,227.9억원**, 외국인 **−2,920.5억원**, 개인 **−1,997.4억원**. 기관 안에서도 금융투자 **+5,346.9억원**, 투신 **−1,280.9억원**으로 갈렸다. KOSPI200 전용 수급이나 최종 일보와 구별한다. [KRX·인포맥스 집계](https://www.yna.co.kr/view/AKR20261218124600008)\n\n해석: 외국인 매도 축소는 매수 전환이 아니고 기관 매수도 단일 장기자금 신호가 아니다. 검증가설: 오전 현물·선물 방향과 오후 기관 매수 지속성을 분리하고, 종가 동시호가·비차익 유입을 실제 시각으로 확인한다.\n\n**3. 원화 안정과 금리 부담이 공존한다.**\n\n사실: 12/18 서울 **15:30 원·달러 1,338.1원(전일 동시각 대비 −6.7원)**. 국내 마감 금리는 **국고 3년 3.543%(+3.3bp), 10년 3.677%(+3.2bp)**다. 미국 12/18 마감 글로벌 기사 관측은 **2년 4.815%, 10년 4.979%**이며 오늘 실시간 금리가 아니다. [환율](https://www.news1.kr/finance/market-exr/6391832) · [국내 금리](https://www.yna.co.kr/view/AKR20261218142500008) · [미국 관측](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/)\n\n해석: 원화 강세만으로 위험선호 복귀를 단정할 수 없다. 검증가설: 개장 후 환율 반등·금리 상승·외국인 선물 약화가 겹치는지 확인하고 오전 강세를 오후까지 자동 연장하지 않는다.\n\n## 오늘 확인 조건 — 수익성 미검증 전략가설\n\n- **갭·장초 추세/반전:** 갭과 시가 이후 수익률 분리. 첫 범위 돌파 후 시가·VWAP 유지와 반도체 동조가 붙는지, 재이탈하면 갭 축소로 전환되는지 기록한다.\n- **오후·변동성:** 오전 범위 돌파가 오후에도 유지되는지 환율·수급으로 재평가한다. 짧은 급등락을 저변동 전환으로 해석하지 않는다.\n- **종가·옵션 헤지:** 금융투자 매수를 프로그램과 동일시하지 않는다. 차익/비차익·행사가별 체결·델타 변화가 없으면 종가 움직임을 딜러 헤지 탓으로 단정하지 않는다.\n\n## 직전 가설 업데이트\n\n[직전 Weekly](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-20.json) 대비 **유지:** 갭과 추세 분리·기관 지속성 확인. **수정:** 마이크론 약세에 주말 수출통제 입법 위험을 추가. **보류:** 공식 VKOSPI·기간구조·OI·풋콜·스큐·RV 괴리와 투자자별 파생 수급. 보조 집계를 공식 검증값으로 승격하거나 미확인 수치를 만들지 않는다.\n\n- **One-line Thesis:** 미국 반등보다 국내 반도체·수급의 실제 정렬이 중요하다.\n- **Variant View:** 지수 플러스만으로 국내 장초 추세를 가정하지 않는다.\n- **Blind Spot:** 입법 최종 내용·적용 범위와 옵션 포지션 자료 부재.\n- **Thesis Invalidation:** 반도체 확산·현선물 동반 유입·시가 지지가 반복되면 경계 가설 재평가.\n\n원가설→정책 위험으로 반증 점검→위 수정안 순이다. 군중 의견은 미수집. 실행 판단은 별도이며 계좌정보 없는 주문·수량·확률·R/R·종합 점수는 제시하지 않는다.\n\n## 이벤트 — 한국시간\n\n- **오늘 12/21:** BOJ 정책금리 목표 약 **1.5%** 적용 개시. 이미 발표된 결정이며 엔화·아시아 금리 추가 반응을 확인한다. [BOJ 원문](https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)\n- **12/23 22:30:** 미국 GDP 최종 추계·개인소득/소비·PCE 물가(미 동부 **08:30**). [BEA](https://bea.gov/news/schedule)\n- **12/24 미국장:** **13:00 ET 조기 종료(12/25 03:00 KST)**. 성탄절 단축 거래주의 유동성에 유의한다. [NYSE](https://www.nyse.com/trade/hours-calendars)\n\n전략 연구용 조건 점검이며 기존 한국 일일 시황과 별도 시장리포트다.",
+    "originalBody": "# KOSPI200 Daily Report — 2026년 12월 21일\n\n작성·확인: 2026-12-21 06:06 KST. 국내 최근 완료장은 12/18, 미국도 현지 12/18 금요일 정규장 종가다. 미국 주말 휴장 중이므로 이를 오늘 새벽 종가로 바꾸어 부르지 않는다. 실시간 선물·NDF는 미검증이다.\n\n오늘은 정상 거래 예정일, 현물 정규장 09:00~15:30 KST이며 수능 지연 개장이 아니다. KRX 시장안내와 거래일 캘린더를 대조했다. 캘린더 조회본은 12/20 일요일 화면이지만 다음 개장을 12/21 09:00으로 명시한다. 검색에서 오늘 임시휴장 공지는 확인되지 않았다. [KRX 안내](https://kind.krx.co.kr/investwarn/investattentEtcMarket.do?method=searchInvestAttentEtcMarketMain) · [거래일·시간](https://traderda.com/market/market-holidays)\n\n## 핵심 3개 — 사실 → 해석 → 검증\n\n**1. 미국 반등 이후, 주말 수출통제가 새 변수다.**\n\n사실: 미국 12/18 종가는 S&P500 **7,301.33(+1.46%)**, Nasdaq Composite **24,888.18(+1.92%)**. 마이크론은 **−6.2%**, SOX는 약 **+0.1%**로 지수와 메모리주가 엇갈렸다. [Reuters 마감 재전송](https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-weighs-on-chip-rally-5095535)\n\n이후 Reuters **12/20 19:55 UTC(12/21 04:55 KST)** 보도는 상원의 첨단칩·장비 수출통제 법안 통과와 미국 월요일 하원 심의 예정을 전했다. 상원 통과와 법률 확정·시행은 다르며, 한국 기업별 적용은 아직 확인하지 못했다. [새 보도](https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/)\n\n해석: 금요일 지수 상승을 국내 반도체의 자동 상승 갭 신호로 쓰기 어렵다. 검증가설: 삼성전자·SK하이닉스의 시초가 동조, 시가 이후 시장 확산, 수출통제 후속 공시를 확인한다. 장비·메모리·AI 전체를 같은 반응으로 묶지 않는다.\n\n**2. 국내 지수는 보합, 매수 흡수는 기관 중심이다.**\n\n사실: 12/18 KOSPI200은 시가 **788.96→종가 790.88**, 전일 대비 **+0.04포인트**. 3월 선물 종가 **782.55**와의 **−8.33포인트** 차이는 계산값이나 비동시점 종가차이지 실시간 베이시스가 아니다. [12/18 15:45 시세표](https://www.yna.co.kr/view/AKR20261218139000008)\n\n유가증권시장 전체 현물은 12/18 **15:35 잠정** 기관 **+4,227.9억원**, 외국인 **−2,920.5억원**, 개인 **−1,997.4억원**. 기관 안에서도 금융투자 **+5,346.9억원**, 투신 **−1,280.9억원**으로 갈렸다. KOSPI200 전용 수급이나 최종 일보와 구별한다. [KRX·인포맥스 집계](https://www.yna.co.kr/view/AKR20261218124600008)\n\n해석: 외국인 매도 축소는 매수 전환이 아니고 기관 매수도 단일 장기자금 신호가 아니다. 검증가설: 오전 현물·선물 방향과 오후 기관 매수 지속성을 분리하고, 종가 동시호가·비차익 유입을 실제 시각으로 확인한다.\n\n**3. 원화 안정과 금리 부담이 공존한다.**\n\n사실: 12/18 서울 **15:30 원·달러 1,338.1원(전일 동시각 대비 −6.7원)**. 국내 마감 금리는 **국고 3년 3.543%(+3.3bp), 10년 3.677%(+3.2bp)**다. 미국 12/18 마감 글로벌 기사 관측은 **2년 4.815%, 10년 4.979%**이며 오늘 실시간 금리가 아니다. [환율](https://www.news1.kr/finance/market-exr/6391832) · [국내 금리](https://www.yna.co.kr/view/AKR20261218142500008) · [미국 관측](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/)\n\n해석: 원화 강세만으로 위험선호 복귀를 단정할 수 없다. 검증가설: 개장 후 환율 반등·금리 상승·외국인 선물 약화가 겹치는지 확인하고 오전 강세를 오후까지 자동 연장하지 않는다.\n\n## 오늘 확인 조건 — 수익성 미검증 전략가설\n\n- **갭·장초 추세/반전:** 갭과 시가 이후 수익률 분리. 첫 범위 돌파 후 시가·VWAP 유지와 반도체 동조가 붙는지, 재이탈하면 갭 축소로 전환되는지 기록한다.\n- **오후·변동성:** 오전 범위 돌파가 오후에도 유지되는지 환율·수급으로 재평가한다. 짧은 급등락을 저변동 전환으로 해석하지 않는다.\n- **종가·옵션 헤지:** 금융투자 매수를 프로그램과 동일시하지 않는다. 차익/비차익·행사가별 체결·델타 변화가 없으면 종가 움직임을 딜러 헤지 탓으로 단정하지 않는다.\n\n## 직전 가설 업데이트\n\n[직전 Weekly](https://bestinvesting.github.io/korea-market-briefing/data/market-reports/2026-12-20.json) 대비 **유지:** 갭과 추세 분리·기관 지속성 확인. **수정:** 마이크론 약세에 주말 수출통제 입법 위험을 추가. **보류:** 공식 VKOSPI·기간구조·OI·풋콜·스큐·RV 괴리와 투자자별 파생 수급. 보조 집계를 공식 검증값으로 승격하거나 미확인 수치를 만들지 않는다.\n\n- **One-line Thesis:** 미국 반등보다 국내 반도체·수급의 실제 정렬이 중요하다.\n- **Variant View:** 지수 플러스만으로 국내 장초 추세를 가정하지 않는다.\n- **Blind Spot:** 입법 최종 내용·적용 범위와 옵션 포지션 자료 부재.\n- **Thesis Invalidation:** 반도체 확산·현선물 동반 유입·시가 지지가 반복되면 경계 가설 재평가.\n\n원가설→정책 위험으로 반증 점검→위 수정안 순이다. 군중 의견은 미수집. 실행 판단은 별도이며 계좌정보 없는 주문·수량·확률·R/R·종합 점수는 제시하지 않는다.\n\n## 이벤트 — 한국시간\n\n- **오늘 12/21:** BOJ 정책금리 목표 약 **1.5%** 적용 개시. 이미 발표된 결정이며 엔화·아시아 금리 추가 반응을 확인한다. [BOJ 원문](https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)\n- **12/23 22:30:** 미국 GDP 최종 추계·개인소득/소비·PCE 물가(미 동부 **08:30**). [BEA](https://bea.gov/news/schedule)\n- **12/24 미국장:** **13:00 ET 조기 종료(12/25 03:00 KST)**. 성탄절 단축 거래주의 유동성에 유의한다. [NYSE](https://www.nyse.com/trade/hours-calendars)\n\n전략 연구용 조건 점검이며 기존 한국 일일 시황과 별도 시장리포트다."
+  },
+  {
     "id": "kospi200-weekly-2026-12-20",
     "reportType": "weekly",
     "date": "2026-12-20",
