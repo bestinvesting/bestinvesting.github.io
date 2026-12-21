@@ -1369,5 +1369,62 @@
     ],
     "createdAt": "2026-12-20T20:31:45.633Z",
     "updatedAt": "2026-12-20T20:31:45.633Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261222-0529-kst-yield-five-korea-exports",
+    "date": "2026-12-22",
+    "title": "워시 이후 시장 추적 — 2026년 12월 22일 미국 10년물 5% 장중 돌파·한국 수출 완충",
+    "summary": "고변동성·하방 위험 우세 유지. 미국 10년물 5% 장중 돌파와 반도체 상대약세 재현, 한국은 수출 호조와 원화 회복·기관 매수로 단기 완충 강화. 외국인 현물 이탈 지속.",
+    "asOf": "2026-12-22 05:29 KST 점검 기준. 미국 12/21 정규장 장중(14:02 ET 주가지수 등), 금리 장중 비동시 호가; 한국 12/21 정규장 종가 및 15:30 환율, 언론 수급 집계; 관세청 12/1~20 잠정 통관 수출.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 22일\n\n**판정: 고변동성·하방 위험 우세 유지. 미국 할인율 부담과 한국 수출·환율 완충의 분화.** 직전 12/21 보고서는 미국 상원 수출통제 입법 진전을 경고했다. 오늘의 새 정보는 추적해 온 미국 10년물 5% 문턱의 장중 돌파와 실제 한국 반도체 수출 통계 발표다. 단순 주가 반등이나 법안 반복 보도만으로 발행하지 않는다. 5% 종가 안착이나 중기 상승 레짐 전환은 미확인이다.\n\n## 이전 대비 관측\n\n| 지표 | 직전(12/18 마감 등) | 최신(12/21) |\n|---|---:|---:|\n| 미국 2년물 | 4.81% 공식 CMT | 4.824% 미국 오전 시장 호가 |\n| 미국 10년물 | 4.98% 공식 CMT | 5.02% Reuters 장중 |\n| Fed 1월 인상 기대 | 82.7% | 약 85% Reuters; MarketWatch 82.7% |\n| S&P 500 | +1.46% | +0.45% |\n| Nasdaq | +1.92% | +0.23% |\n| Dow | +1.23% | +0.31% |\n| SOX | +0.14% | 약 -2% |\n| KOSPI | 5,150.48 (-0.06%) | 5,290.34 (+2.72%) |\n| KOSDAQ | 746.92 (+0.47%) | 759.19 (+1.64%) |\n| 외국인 KOSPI 현물 | 약 -2,900억원(후속 보도) | -4,137억원(연합뉴스 16:26) |\n| 외국인 KOSPI200 선물 | +4,135계약(보조 집계) | +1,379억원(언론 집계, 단위 달라 직접 비교 불가) |\n| 삼성전자 | -0.50% | +4.21%, 185,600원 |\n| SK하이닉스 | +0.08% | +1.80%, 1,247,000원 |\n| 달러/원 15:30 | 1,338.1원 | 1,332.4원 (-5.7원) |\n\n미국 주가지수는 [Reuters 14:02 ET 장중 보도](https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/) 기준. 국채 호가는 [MarketWatch 오전 금리](https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/bond-yields-nudge-higher-as-equity-rally-damps-haven-demand-Fkf0iDABwlsyvc1qowTb)와 [Reuters 글로벌 시장](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/)의 비동시 관측이므로 장단기 스프레드는 산출하지 않았다. 미국 12/21 공식 CMT·정규장 종가는 미확인. Fed 확률은 관측시각·출처가 달라 유의미한 상승으로 단정하지 않으며 6월까지 추가 25bp 인상이 가격에 반영됐다는 Reuters 보도를 참고한다. 국내 수치는 [연합뉴스 마감](https://www.yna.co.kr/view/AKR20261221122851008), [전자신문 마감](https://www.etnews.com/20261221000340), [연합뉴스 환율](https://www.yna.co.kr/view/AKR20261221130000002?section=industry%2Felectronics) 참조. 외국인 현물은 15:30 보도 -6,001억원과 후속 -4,137억원 사이 차이가 있어 KRX 확정 원본은 미확인이다. 직전 야간 환율 1,343.5원과 비교하지 않고 동일 15:30 기준을 사용했다.\n\n## 검증된 새 사실과 해석\n\n- **미국 금리:** 10년물 5.02% 장중 관측은 앞서 추적한 5% 위험 문턱을 넘은 신호다. 2년물 및 Fed 추가 인상 기대는 높은 수준을 유지한다. 국채 종가와 PCE를 확인하기 전에는 지속적 돌파나 긴축 가속을 확정하지 않는다.\n- **미국 반도체:** 14:02 ET 기준 광범위 지수 상승에도 SOX 약 2% 하락. Nasdaq 대비 약 2.2%p 상대약세로 직전 반도체 반등의 지속성을 경계한다. [Nasdaq 공식 SOX](https://indexes.nasdaqomx.com/Index/Overview/sox)에도 장중 약세가 나타났다. [Reuters 하원 표결 예정 보도](https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/)에 따르면 하원 표결은 16:00 ET 전후 예정(12/22 06:00 KST 전후)으로 점검 시점 결과는 확인되지 않았다. 정책 위험과 주가 하락의 단일 인과는 확정하지 않는다.\n- **한국 수출:** [머니투데이 관세청 발표 보도](https://www.mt.co.kr/economy/2026/12/21/2026122108302544830) 및 [더팩트 수출 상세](https://news.tf.co.kr/read/economy/2403456.htm)에 따르면 12/1~20 수출 잠정 789억 달러(+83.5% YoY), 반도체 393억 달러(+237.3% YoY, 비중 49.8%). 이는 국내 메모리 매출·외화 유입 기대에 실물 근거를 더하지만 단가·물량 분해, 기업별 실적, 다음 달 지속성은 미확인이다. 관세청 원문 직접 검증은 제한됐다.\n- **한국 수급·환율:** 원화는 15:30 기준 3거래일 연속 회복, 기관은 1조2,962억원 순매수, 외국인은 12거래일 연속 현물 순매도. 매도 규모는 이전 11거래일 평균 1.1조원대보다 작으나 직전 후속 집계 약 2,900억원보다는 증가했다. 삼성전자는 KOSPI 대비 +1.49%p, SK하이닉스는 -0.92%p로 차별화됐다. 수급 공백 해소나 외국인 추세적 복귀로 단정하지 않는다.\n\n## 미국·한국 영향 및 후속 점검\n\n미국: 반등에도 장기 할인율 상승과 반도체 상대약세가 함께 나타나 기술주 중심 위험선호의 지속성이 낮아질 수 있다. 한국: 실제 수출 호조와 원화 회복, 기관 매수는 단기 완충 강화 근거다. 그러나 미국 반도체 약세와 외국인 현물 매도는 남아 있다. KOSPI200의 중기 레짐은 고변동성·하방 위험 우세를 유지하되 한국 단기 완충을 상향 평가한다.\n\n후속: 미국 10년물 공식 CMT 및 5% 지속 여부, 12/23 PCE와 Fed 선물 재가격화, 하원 표결·최종 법문 및 기업별 허가 범위, KRX 확정 현선물·미결제약정, 동일 시각 환율과 삼성전자·SK하이닉스의 상대강도, 수출 최종치와 가격·물량 분해.",
+    "sources": [
+      {
+        "label": "Reuters 미국 장중 지수 및 SOX",
+        "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+      },
+      {
+        "label": "Reuters 10년물 및 Fed 경로",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+      },
+      {
+        "label": "MarketWatch 2년물 오전 호가",
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/bond-yields-nudge-higher-as-equity-rally-damps-haven-demand-Fkf0iDABwlsyvc1qowTb"
+      },
+      {
+        "label": "미국 재무부 공식 CMT 조회",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "label": "Nasdaq SOX 공식",
+        "url": "https://indexes.nasdaqomx.com/Index/Overview/sox"
+      },
+      {
+        "label": "Reuters 하원 표결 예정",
+        "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      },
+      {
+        "label": "연합뉴스 한국 증시 마감",
+        "url": "https://www.yna.co.kr/view/AKR20261221122851008"
+      },
+      {
+        "label": "연합뉴스 외환시장",
+        "url": "https://www.yna.co.kr/view/AKR20261221130000002?section=industry%2Felectronics"
+      },
+      {
+        "label": "전자신문 15:30 수급",
+        "url": "https://www.etnews.com/20261221000340"
+      },
+      {
+        "label": "머니투데이 관세청 수출 통계 보도",
+        "url": "https://www.mt.co.kr/economy/2026/12/21/2026122108302544830"
+      },
+      {
+        "label": "더팩트 반도체 수출 상세",
+        "url": "https://news.tf.co.kr/read/economy/2403456.htm"
+      }
+    ],
+    "createdAt": "2026-12-21T20:31:53.950Z",
+    "updatedAt": "2026-12-21T20:31:53.950Z"
   }
 ]
