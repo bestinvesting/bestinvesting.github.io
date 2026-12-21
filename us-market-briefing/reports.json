@@ -16668,5 +16668,384 @@
       }
     ],
     "updatedAt": "2026-12-20T22:32:30.640Z"
+  },
+  {
+    "date": "2026-12-22",
+    "session": "미국장 2026-12-21 정규장 종가(16:00 ET) · 작성 2026-12-22 07:31 KST",
+    "summary": "사실. 12/21 미국 3대 지수는 나흘째 상승했습니다. S&P 500 +0.66%, 나스닥 +0.52%, 다우 +0.45%였습니다. 알파벳과 메타가 올랐고 반도체 지수는 −0.67%, 나스닥100 편입 첫날 앤트로픽은 −4.24%였습니다. 미 국채 10년물은 5.02%(+4bp), COMEX 금 12월물은 3,617.30 USD/트로이온스(−1.14%)였습니다. 미 하원은 반도체 수출통제 법안을 통과시켰습니다. 해석. 대형 기술주 반등이 반도체 장비주로 확산되지는 않았습니다. 법안의 후속 절차와 12/23 PCE 발표 전후 금리 반응을 확인합니다.",
+    "archiveHighlights": [
+      "대형주 강세로 나흘째 상승 · S&P 500 +0.66% · SOX −0.67%",
+      "미 하원 반도체 수출통제 법안 331 대 0 통과",
+      "미국채 10년 5.02%(+4bp) · 앤트로픽 편입 첫날 −4.24%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,349.16",
+        "change": "+0.66%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "25,017.28",
+        "change": "+0.52%"
+      },
+      {
+        "name": "DOW",
+        "value": "49,799.83",
+        "change": "+0.45%"
+      },
+      {
+        "name": "VIX",
+        "value": "17.00",
+        "change": "−2.24% · (12/21)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "5.02%",
+        "change": "+4bp · (12/21)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "10,125.62",
+        "change": "−0.67% · (12/21)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월물)",
+        "value": "$3,617.30",
+        "change": "−1.14% · (12/21 결제)"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "미국 완성차",
+        "stocks": "GM +7.44% · F +5.40%",
+        "reason": "두 대표 종목이 동반 상승했습니다. GM은 이날 나스닥100에 편입됐습니다. 12/21 정규장 전일비. https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/ https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12 https://query2.finance.yahoo.com/v8/finance/chart/GM?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/F?range=5d&interval=1d"
+      },
+      {
+        "theme": "인터넷 광고·플랫폼",
+        "stocks": "GOOGL +2.72% · META +1.41%",
+        "reason": "두 종목은 개별 수익률입니다. 통신서비스 대용 ETF XLC는 별도로 +1.09%였습니다. 12/21 정규장 전일비. https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/ https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/META?range=5d&interval=1d"
+      },
+      {
+        "theme": "네트워크 보안",
+        "stocks": "NET +6.18% · FTNT +2.80%",
+        "reason": "대표 종목이 동반 상승했습니다. 업종 전체의 등락률은 별도입니다. 12/21 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/NET?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/FTNT?range=5d&interval=1d"
+      },
+      {
+        "theme": "자동차 온라인 거래",
+        "stocks": "CARS +31.96%",
+        "reason": "개별 종목 급등. 캐피털원이 주당 17달러 현금 인수 계약을 발표했습니다. 12/21 정규장 전일비. https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom https://query2.finance.yahoo.com/v8/finance/chart/CARS?range=5d&interval=1d"
+      },
+      {
+        "theme": "석유·가스 메이저",
+        "stocks": "XOM +1.03% · CVX +1.85%",
+        "reason": "두 종목이 상승했고 에너지 업종 대용 ETF XLE는 별도로 +0.83%였습니다. 12/21 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=1d https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c https://query2.finance.yahoo.com/v8/finance/chart/XOM?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CVX?range=5d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "생성형 AI 모델",
+        "stocks": "ANT −4.24%",
+        "reason": "앤트로픽은 나스닥100에 반영된 첫날 하락했습니다. 나스닥 종합은 +0.52%로 마감했습니다. 12/21 정규장 전일비. https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12 https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2 https://query2.finance.yahoo.com/v8/finance/chart/ANT?range=5d&interval=1d"
+      },
+      {
+        "theme": "반도체 장비",
+        "stocks": "AMAT −3.20% · LRCX −3.07% · KLAC −3.78% · ASML −1.80%",
+        "reason": "네 대표 종목이 실제 하락했습니다. SOX 등락률은 별도로 −0.67%였습니다. 12/21 정규장 전일비. https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/ https://query2.finance.yahoo.com/v8/finance/chart/AMAT?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LRCX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KLAC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ASML?range=5d&interval=1d"
+      },
+      {
+        "theme": "메모리·저장장치 일부",
+        "stocks": "MU −0.79% · STX −0.31%",
+        "reason": "두 종목은 하락했습니다. 웨스턴디지털은 +0.37%로 같은 분야 안에서도 방향이 엇갈렸습니다. 12/21 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/WDC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/STX?range=5d&interval=1d"
+      },
+      {
+        "theme": "주택건설",
+        "stocks": "DHI −1.81% · LEN −1.78% · ITB −1.22%",
+        "reason": "DHI·LEN은 개별 종목, ITB는 업종 대용 ETF입니다. 모두 하락했고 ITB는 S&P 500 대비 1.88%p 낮았습니다. 12/21 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/DHI?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LEN?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ITB?range=5d&interval=1d"
+      },
+      {
+        "theme": "생활필수품",
+        "stocks": "PG −0.70% · KO −0.64% · XLP −2.11%",
+        "reason": "PG·KO는 개별 종목, XLP는 업종 대용 ETF입니다. 모두 하락했고 XLP는 S&P 500 대비 2.76%p 낮았습니다. 12/21 정규장 전일비. https://query2.finance.yahoo.com/v8/finance/chart/PG?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KO?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "반도체 장비·메모리",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체 · 원익IPS",
+        "reason": "해석. 미국 장비주 약세와 수출통제 입법을 구분해 보고 공식 규정의 적용 범위와 고객사 설비투자를 확인합니다. https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/"
+      },
+      {
+        "theme": "완성차·부품",
+        "stocks": "현대차 · 기아 · 현대모비스",
+        "reason": "해석. 미국 완성차 강세와 GM의 지수 변경 수급을 구분하고 북미 판매 및 금융 조건을 확인합니다. https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12 https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom"
+      },
+      {
+        "theme": "데이터센터 전력·인프라",
+        "stocks": "HD현대일렉트릭 · LS ELECTRIC · 효성중공업",
+        "reason": "해석. 미국 대형 플랫폼 주가 상승이 국내 업체의 북미 수주로 이어지는지는 발주 공시와 납기로 점검합니다. https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+      },
+      {
+        "theme": "정유·항공",
+        "stocks": "S-Oil · SK이노베이션 · 대한항공",
+        "reason": "해석. 원유 결제 상승이 정제마진과 항공유 비용에 미치는 영향은 재고·환율과 함께 확인합니다. https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
+      }
+    ],
+    "watch": [
+      "12/22 23:30~12/23 06:00 KST 미국 다음 정규장. https://www.nyse.com/trade/hours-calendars",
+      "12/23 00:00 KST 미국 12월 소비자신뢰지수(미국 12/22 10:00 ET). https://www.conference-board.org/topics/consumer-confidence/",
+      "12/23 22:30 KST 미국 11월 개인소득·지출 및 PCE 물가, 3분기 GDP 3차 추계. https://www.bea.gov/news/schedule",
+      "미국 현지 12/24 NYSE 13:00 ET 조기 종료(12/25 03:00 KST), 현지 12/25 성탄절 휴장. https://www.nyse.com/trade/hours-calendars",
+      "수출통제 법안 S.6088의 대통령 서명 및 행정 규정 진행 여부. https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "3대 지수 나흘째 상승 · 반도체는 하락",
+        "highlight": {
+          "title": "미국 정규장 마감",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+0.66%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+0.52%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+0.45%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−0.67%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/21 AP·Reuters 및 Nasdaq 계열 지수 종가 · 직전 거래일 대비."
+        },
+        "summary": "12/21 S&P 500은 7,349.16, 나스닥은 25,017.28, 다우는 49,799.83에 마쳤습니다. Reuters는 알파벳과 메타의 상승이 통신서비스 업종에 힘을 보탰다고 전했습니다.",
+        "changed": "SOX는 전일 +0.14%에서 −0.67%로 하락 전환했습니다. VIX는 17.39에서 17.00으로 낮아졌습니다.",
+        "impact": "해석. 지수 상승이 반도체로 이어지지 않았습니다. 통신서비스·완성차 강세가 얼마나 넓게 이어지는지 후속 거래에서 확인합니다.",
+        "follow": "12/22 정규장의 SOX와 S&P 500 상대수익률을 확인합니다.",
+        "analysis": "최종 지수 및 변동성 자료. https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18 https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d",
+        "source": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+        "sourceName": "Reuters · 12/21 뉴욕장 마감"
+      },
+      {
+        "category": "거시·연준",
+        "title": "미국채 10년물 5.02% · 단기금리도 상승",
+        "highlight": {
+          "title": "미 재무부 고정만기 수익률",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "2년물",
+              "value": "4.86% · +5bp",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물",
+              "value": "5.02% · +4bp",
+              "status": "neutral"
+            },
+            {
+              "label": "연준 목표금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/21 재무부 고정만기 및 12/9 연준 결정 · 다음 정책 결정 미확정."
+        },
+        "summary": "재무부 고정만기 기준 2년물은 4.86%, 10년물은 5.02%였습니다. 연준은 12/9 연방기금금리 목표 범위를 25bp 올려 4.00~4.25%로 정했습니다.",
+        "changed": "12/18 대비 2년물은 5bp, 10년물은 4bp 상승했습니다.",
+        "impact": "해석. 미국 주가와 장기금리가 함께 올랐습니다. PCE 발표 후 금리 상승이 이어지는지와 주택·장비주 반응을 확인할 필요가 있습니다.",
+        "follow": "12/23 22:30 KST PCE와 GDP 발표 직후 금리 반응을 확인합니다.",
+        "analysis": "연준 12/9 공식 성명 및 BEA 발표 일정. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://www.bea.gov/news/schedule",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "sourceName": "미 재무부 · 공식 고정만기 수익률"
+      },
+      {
+        "category": "정책·수출통제",
+        "title": "반도체 수출통제 법안 하원 통과",
+        "highlight": {
+          "title": "S.6088 입법 진행",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "상원 통과",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "하원 통과",
+              "value": "331 대 0",
+              "status": "done"
+            },
+            {
+              "label": "대통령 서명",
+              "value": "확인 전",
+              "status": "pending"
+            },
+            {
+              "label": "시행 세부 사항",
+              "value": "미정",
+              "status": "pending"
+            }
+          ],
+          "note": "12/21 미국 현지 AP·Reuters 및 상원 통과본 · 서명과 시행 확인 전."
+        },
+        "summary": "미 하원은 S.6088 수출통제 현대화 법안을 331 대 0으로 통과시켰습니다. 상원 통과본에는 일부 첨단 집적회로에 대한 수출 허가 요건이 담겼습니다.",
+        "changed": "상원에 이어 하원도 통과시켰습니다. AP·Reuters에 따르면 법안은 대통령에게 보내졌습니다. 작성 시점에 서명은 확인되지 않았습니다.",
+        "impact": "해석. 대중국 판매 및 장비 공급의 영향은 최종 법률과 허가 요건, 적용 시점에 따라 달라집니다.",
+        "follow": "서명과 미 상무부 산업안보국의 공식 규정·안내를 확인합니다.",
+        "analysis": "상원 통과본 및 Reuters 보도. https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+        "source": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
+        "sourceName": "AP · 하원 수출통제 법안 표결"
+      },
+      {
+        "category": "시장구조·지수",
+        "title": "나스닥100 정기 변경 첫날 · 앤트로픽 하락",
+        "highlight": {
+          "title": "편입 종목 첫날 수익률",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "앤트로픽",
+              "value": "−4.24%",
+              "status": "neutral"
+            },
+            {
+              "label": "GM",
+              "value": "+7.44%",
+              "status": "neutral"
+            },
+            {
+              "label": "힐튼",
+              "value": "+0.34%",
+              "status": "neutral"
+            },
+            {
+              "label": "메드라인",
+              "value": "−1.56%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/21 Nasdaq 정기 변경 공지와 Yahoo Finance 정규장 종가 · 개별 종목."
+        },
+        "summary": "나스닥100 정기 변경은 12/21 개장 전 적용됐습니다. 편입된 앤트로픽, GM, 힐튼, 킴벌리클라크, 메드라인의 첫날 성과는 엇갈렸습니다.",
+        "changed": "앤트로픽은 155.07달러에서 148.50달러로 내렸지만 GM은 85.10달러에서 91.43달러로 올랐습니다.",
+        "impact": "해석. 같은 지수 편입만으로 개별 종목 수익률을 설명하기 어렵습니다. 수급과 종목 고유 재료를 함께 확인합니다.",
+        "follow": "다음 정규장의 거래량과 나스닥100 대비 개별 종목 성과를 확인합니다.",
+        "analysis": "편입 첫날 정규장 자료. https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2 https://query2.finance.yahoo.com/v8/finance/chart/ANT?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GM?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/HLT?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MDLN?range=5d&interval=1d",
+        "source": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+        "sourceName": "Nasdaq · 연례 구성 변경"
+      },
+      {
+        "category": "기업·인수합병",
+        "title": "캐피털원, Cars.com 현금 인수 계약",
+        "highlight": {
+          "title": "Cars.com 인수 조건",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "제안 가격",
+              "value": "$17.00 / 주",
+              "status": "neutral"
+            },
+            {
+              "label": "지분 가치",
+              "value": "약 9.93억 달러",
+              "status": "neutral"
+            },
+            {
+              "label": "Cars.com 정규장",
+              "value": "+31.96%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/21 양사 공동 발표 및 정규장 종가 · 인수 종결 전."
+        },
+        "summary": "캐피털원은 Cars.com을 주당 17달러, 지분 가치 약 9.93억 달러에 현금 인수하기로 계약했다고 발표했습니다.",
+        "changed": "Cars.com은 전일 12.83달러에서 16.93달러로 상승했습니다.",
+        "impact": "해석. 주가는 현금 제안가에 근접했습니다. 향후 가격은 인수 종결 조건의 이행에도 영향을 받을 수 있습니다.",
+        "follow": "주주·당국 승인 등 인수 종결 조건을 확인합니다.",
+        "analysis": "개별주 정규장 종가. https://query2.finance.yahoo.com/v8/finance/chart/CARS?range=5d&interval=1d",
+        "source": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom",
+        "sourceName": "Capital One IR · 인수 계약 발표"
+      },
+      {
+        "category": "원자재",
+        "title": "COMEX 금 12월물 −1.14%",
+        "highlight": {
+          "title": "금 선물 동일 월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/21 결제",
+              "value": "$3,617.30",
+              "status": "neutral"
+            },
+            {
+              "label": "12/18 결제",
+              "value": "$3,659.10",
+              "status": "neutral"
+            },
+            {
+              "label": "전 거래일 대비",
+              "value": "−1.14%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/21 Dow Jones 결제 보도 · 최근월물 GCZ26 · USD/트로이온스."
+        },
+        "summary": "COMEX 2026년 12월물(GCZ26)은 3,617.30 USD/트로이온스에 결제됐습니다.",
+        "changed": "같은 월물의 직전 결제보다 트로이온스당 41.80달러 하락했습니다.",
+        "impact": "해석. 미 국채 금리가 오른 날 금은 하락했습니다. 다음 결제에서는 달러 흐름과 금리 반응을 함께 봅니다.",
+        "follow": "다음 해당 월물 결제와 계약월 변경 여부를 확인합니다.",
+        "analysis": "동일 월물 결제 대조. https://7fx.net/news/comex-gold-silver-settlements-december-21-2026/",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930",
+        "sourceName": "WSJ·Dow Jones · COMEX 금 결제"
+      },
+      {
+        "category": "거시·일정",
+        "title": "미국 소비자신뢰·PCE 발표 대기",
+        "highlight": {
+          "title": "미국 발표 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "소비자신뢰지수",
+              "value": "12/23 00:00 KST",
+              "status": "pending"
+            },
+            {
+              "label": "PCE·GDP",
+              "value": "12/23 22:30 KST",
+              "status": "pending"
+            },
+            {
+              "label": "NYSE 성탄절",
+              "value": "미국 12/25 휴장",
+              "status": "pending"
+            }
+          ],
+          "note": "12/22 KST 기준 · 콘퍼런스보드·BEA·NYSE 공식 일정 · 결과 미발표."
+        },
+        "summary": "미국 12월 소비자신뢰지수는 12/23 00:00 KST, 11월 개인소득·소비지출과 PCE 물가 및 3분기 GDP 3차 추계는 12/23 22:30 KST 발표 예정입니다.",
+        "changed": "미국 12/24 NYSE는 13:00 ET(12/25 03:00 KST) 조기 종료하며, 12/25는 휴장입니다.",
+        "impact": "해석. 소비심리 지표와 실제 지출·물가를 각각 확인하면 금리와 경기민감주의 반응을 해석하는 데 도움이 됩니다.",
+        "follow": "발표 뒤 미 국채와 경기민감 업종의 움직임을 확인합니다.",
+        "analysis": "소비자신뢰 및 거래시간 공식 자료. https://www.conference-board.org/topics/consumer-confidence/ https://www.nyse.com/trade/hours-calendars",
+        "source": "https://www.bea.gov/news/schedule",
+        "sourceName": "미 경제분석국 · 12월 발표 일정"
+      }
+    ],
+    "updatedAt": "2026-12-21T22:32:53.665Z"
   }
 ]
