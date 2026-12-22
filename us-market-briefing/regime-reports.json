@@ -1426,5 +1426,62 @@
     ],
     "createdAt": "2026-12-21T20:31:53.950Z",
     "updatedAt": "2026-12-21T20:31:53.950Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261223-0529-kst-chip-credit-oil",
+    "date": "2026-12-23",
+    "title": "워시 이후 시장 추적 — 2026년 12월 23일 반도체 규제 의회 통과·신용 위험·한국 수급 악화",
+    "summary": "고변동성·하방 위험 우세 유지, 하방 위험 강화. 반도체 수출통제 법안 양원 통과 및 엔비디아 신용등급 하향, 유가 상승과 소비심리 약화가 병존. 한국 외국인 현물 매도 재확대와 원화 약세로 직전 단기 완충 약화.",
+    "asOf": "2026-12-23 05:29 KST 점검·작성 기준. 미국 12/22 정규장 장중 및 오후 시장 호가(종가 아님), 12/21 지수는 확정 종가로 보정. 한국 12/22 정규장 종가, 15:30 환율, 언론 현선물 집계.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 23일\n\n**판정: 고변동성·하방 위험 우세 유지, 하방 위험 강화.** 직전 12/22 보고서의 미국 장기 할인율 부담 및 한국 수출·환율 완충 판단 중 한국 단기 완충을 하향 평가한다. 새 발행 근거는 하원 가결에 따른 입법 진전, 엔비디아 신용등급 실제 하향, 유가 급등과 소비심리 약화, 국내 외국인 현물 매도 재확대 및 한미 반도체 상대약세의 동반 발생이다. 단순 일일 등락은 발행 근거가 아니다.\n\n## 이전 대비 관측\n\n| 지표 | 12/21 관측(미국 지수 종가 보정) | 12/22 최신 |\n|---|---:|---:|\n| 미국 2년물 | 4.824% (직전 오전 호가) | 4.839% |\n| 미국 10년물 | 5.02% (직전 장중) | 5.009% |\n| Fed 2027년 1월 인상 확률 | 약 85% (직전 보고) | 82.7% (CME, 동일 출처 전일도 82.7%) |\n| 2027년 추가 긴축 기대 | 약 58bp (12/19 관측) | 약 54bp (LSEG) |\n| S&P 500 | +0.66% | 약 -0.8% |\n| Nasdaq | +0.52% | 약 -1.6% |\n| Dow | +0.45% | 약 -0.3% |\n| SOX | 약 -0.7% | -5.5% |\n| KOSPI | 5,290.34 (+2.72%) | 5,173.41 (-2.21%) |\n| KOSDAQ | 759.19 (+1.64%) | 744.27 (-1.97%) |\n| 외국인 KOSPI 현물 | -4,137억원 | -11,357억원 |\n| 외국인 KOSPI200 선물 | +1,379억원 | -1,927억원 |\n| 기관 KOSPI 현물 | +12,962억원 | +61억원 |\n| 삼성전자 | 185,600원 (+4.21%) | 178,900원 (-3.61%) |\n| SK하이닉스 | 1,247,000원 (+1.80%) | 1,182,000원 (-5.21%) |\n| 달러/원 15:30 | 1,332.4원 | 1,339.3원 (+6.9원) |\n\n미국 [12/21 확정 종가](https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/), [12/22 Reuters 장중](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/), [국채 오후 호가 및 Fed 선물](https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html) 기준. 금리는 공식 CMT가 아니며 직전 호가와 시각이 다르다. 12/22 장중 스프레드는 해당 Reuters 보도 약 +16.8bp(호가 반올림·시점 차이). 미국 정규장 종료 전이다. 국내는 [연합뉴스 마감](https://www.yna.co.kr/view/AKR20261222137751008)과 [연합인포맥스 환율](https://kbthink.com/news-list/view.html?newsId=20261222163454708) 기준. [보조 수급 집계](https://www.infostockdaily.co.kr/news/articleView.html?idxno=219592)는 현물 -11,447억원, 외국인 선물 +128계약으로 보도했다. 선물 금액과 계약수의 방향 차이는 계약별 구성·집계 시점/범위 확인이 필요하므로 금액 기준으로만 비교하고 KRX 확정 원본·OI 미확인 상태에서 신규 숏 구축으로 단정하지 않는다.\n\n## 검증된 새 사실과 해석\n\n1. **수출통제 입법과 신용 위험의 결합:** [Reuters 하원 표결](https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/)에 따르면 미국 현지 12/21 하원이 331대 0으로 가결해 법안을 대통령에게 보냈다. 서명과 시행 규정은 아직 확인되지 않았다. [S&P Global Ratings 공식 결정](https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945)은 12/22 엔비디아 장기 발행자 신용등급을 AA에서 AA-로 낮추고 부정적 전망을 유지했다. 내부통제·경영감독·수출규제 관련 조사 위험이 근거이며, 재무 펀더멘털은 여전히 강하다는 평가다. 투자적격 등급 유지와 실제 위반 확정 여부를 구분한다. 이는 정책 우려가 기업 신용 위험으로 확장된 관측이며 AI 업계 전체의 신용 위기 또는 자금조달 중단은 확인되지 않았다.\n2. **반도체 상대약세의 심화:** 미국 SOX의 Nasdaq 대비 상대수익률은 약 -3.9%p(동일 장중 보도), 직전 확정 종가 비교 약 -1.2%p보다 악화됐다. 한국 삼성전자·SK하이닉스의 KOSPI 대비 상대수익률은 각각 -1.40%p, -3.00%p다. 국내 상승 종목 수가 하락 종목 수보다 많았다는 연합뉴스 집계는 지수 하락이 대형 반도체에 집중된 성격임을 시사한다. 기존 중국 내 생산시설 예외 조항이 있다는 보도도 있으므로 직접 규제 범위·개별 허가 취소는 확정하지 않는다.\n3. **금리·물가와 성장의 상충:** 미국 10년물은 5% 부근을 유지하고 1월 추가 인상 확률도 높은 수준에서 정체됐다. [Reuters 글로벌 시장](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/) 장중 WTI 83.88달러(+2.71%), Brent 92.87달러(+2.49%)로 중동 공급 위험이 물가의 상방 변수다. 동시에 [Conference Board 발표](https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html)에서 12월 소비자신뢰 92.2(11월 수정 102.4), 기대지수 73.8을 확인했다. 설문 악화가 실제 소비 감소나 경기침체를 확정하는 것은 아니다. 추가 긴축 가속보다는 높은 금리 상태에서 성장과 물가 위험이 동시에 커질 가능성을 경계한다.\n4. **한국 완충 약화:** 외국인 현물 매도는 13거래일 연속, 직전 연합뉴스 집계 대비 약 2.7배로 확대됐다. 기관 현물 매수 급감, 선물 금액 순매도 전환, 15:30 원화 강세 중단이 함께 관측됐다. 직전 수출 잠정 호조 자체를 부정하지 않지만 단기 외국인 수급과 환율 완충은 약해졌다. 연말 유동성 감소도 변동성을 확대할 수 있다.\n\n## 미국·한국 영향과 후속 점검\n\n미국: 정책·신용 위험과 높은 할인율이 겹쳐 반도체 주도 반등의 지속성이 낮아졌다. 유가 상승 및 소비심리 약화가 동시에 이어지면 성장/물가 상충 부담이 확대될 수 있다. 한국: 삼성전자·SK하이닉스 및 소부장 상대약세와 외국인 매도 재확대로 KOSPI200 하방 위험이 커졌다. 수출 호조와 생산시설 예외 가능성은 중기 완충이나 실제 적용 범위가 불확실하다. **중기 레짐 분류는 유지하되 단기 위험도를 상향한다.**\n\n후속 확인: 12/23 미국 PCE, 국채 공식 CMT 5% 지속 여부와 동일 시점 Fed 선물, 대통령 서명·최종 법문·BIS 시행 규정, 엔비디아 추가 신용 조치 및 회사채 스프레드, 유가와 달러/원, KRX 확정 현선물/OI 및 두 메모리주의 상대강도. get_site 기능과 instructions revision 직접 조회는 이번에도 불가했으며 소유자 전용 Site 연결을 이용한다.",
+    "sources": [
+      {
+        "label": "Reuters 하원 가결 및 대통령 이송",
+        "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      },
+      {
+        "label": "S&P Global Ratings 엔비디아 신용등급 결정 원문",
+        "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
+      },
+      {
+        "label": "Reuters 미국 주식 장중",
+        "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+      },
+      {
+        "label": "Reuters 글로벌 시장 및 SOX·유가",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+      },
+      {
+        "label": "Reuters 국채·CME FedWatch (LiveMint 게재)",
+        "url": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html"
+      },
+      {
+        "label": "Reuters 12/21 미국 확정 종가",
+        "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+      },
+      {
+        "label": "Conference Board 12월 소비자신뢰 발표 원문",
+        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+      },
+      {
+        "label": "연합뉴스 한국 정규장 및 현선물 수급",
+        "url": "https://www.yna.co.kr/view/AKR20261222137751008"
+      },
+      {
+        "label": "연합인포맥스 15:30 외환 마감",
+        "url": "https://kbthink.com/news-list/view.html?newsId=20261222163454708"
+      },
+      {
+        "label": "인포스탁데일리 수급 보조 집계",
+        "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219592"
+      },
+      {
+        "label": "미 재무부 CMT 공식 조회(수치 미확인)",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      }
+    ],
+    "createdAt": "2026-12-22T20:31:36.434Z",
+    "updatedAt": "2026-12-22T20:31:36.434Z"
   }
 ]
