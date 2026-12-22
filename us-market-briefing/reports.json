@@ -17047,5 +17047,421 @@
       }
     ],
     "updatedAt": "2026-12-21T22:32:53.665Z"
+  },
+  {
+    "date": "2026-12-23",
+    "session": "미국장 2026-12-22 정규장 종가(16:00 ET) · 작성 2026-12-23 07:35 KST",
+    "summary": "사실. 반도체 급락으로 S&P 500의 나흘 연속 상승이 끝났습니다. S&P 500 −0.42%, 나스닥 −1.08%, 다우 −0.04%, SOX −4.57%였습니다. S&P 글로벌은 엔비디아 신용등급을 AA−로 낮췄고, 12월 소비자신뢰지수는 102.4에서 92.2로 하락했습니다. 미 재무부 10년물은 5.02%로 보합이었고, COMEX 금 12월물은 3,589.10 USD/트로이온스에 결제됐습니다. 해석. 반도체와 장비주에 매도 압력이 집중됐고, 원유 상승과 함께 에너지주는 강세를 보였습니다. 12/23 22:30 KST PCE·GDP 발표 뒤 금리와 기술주의 반응을 확인합니다.",
+    "archiveHighlights": [
+      "반도체 급락에 나흘 랠리 종료 · SOX −4.57% · 나스닥 −1.08%",
+      "엔비디아 신용등급 AA → AA− · 주가 −4.60%",
+      "미 소비자신뢰 102.4 → 92.2"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,318.07",
+        "change": "−0.42%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,745.98",
+        "change": "−1.08%"
+      },
+      {
+        "name": "DOW",
+        "value": "49,781.23",
+        "change": "−0.04%"
+      },
+      {
+        "name": "VIX",
+        "value": "17.35",
+        "change": "+2.06% · (12/22)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "5.02%",
+        "change": "0bp · (12/22)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "9,662.63",
+        "change": "−4.57% · (12/22)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월물)",
+        "value": "$3,589.10",
+        "change": "−0.78% · (12/22 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "반도체 급락 · 3대 지수 동반 하락",
+        "highlight": {
+          "title": "반도체 급락 · 3대 지수 동반 하락",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−0.42%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−1.08%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−4.57%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "17.35 · +2.06%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 AP 정규장 및 Nasdaq GIDS·Cboe 계열 종가 자료."
+        },
+        "summary": "S&P 500은 7,318.07, 나스닥은 24,745.98, 다우는 49,781.23에 마감했습니다. AP 집계로 S&P 500 구성 종목 과반은 상승했습니다.",
+        "changed": "S&P 500은 5거래일 만에 하락했습니다. SOX는 10,125.62에서 9,662.63로 내렸습니다.",
+        "impact": "해석. 지수와 구성 종목 과반의 방향이 엇갈렸습니다. 대형 반도체주 하락의 영향이 컸습니다.",
+        "follow": "기술주 약세가 다른 업종으로 확산되는지 다음 정규장에 확인합니다.",
+        "analysis": "마감 보도 및 일별 종가. https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384 https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "source": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+        "sourceName": "AP · 12/22 미국 지수 마감"
+      },
+      {
+        "category": "정책·수출통제",
+        "title": "반도체 수출통제 법안 최종 의결본 공개",
+        "highlight": {
+          "title": "반도체 수출통제 법안 최종 의결본 공개",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "상원 통과",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "하원 표결",
+              "value": "331 대 0",
+              "status": "done"
+            },
+            {
+              "label": "최종 의결본",
+              "value": "12/22 공개",
+              "status": "done"
+            },
+            {
+              "label": "대통령 서명",
+              "value": "공식 확인 전",
+              "status": "pending"
+            }
+          ],
+          "note": "12/21 하원 표결 기록 및 12/22 미 정부출판국 최종 의결본 · 서명 미확인."
+        },
+        "summary": "S.6088은 양원을 통과했습니다. 미 정부출판국이 공개한 최종 의결본에는 특정 집적회로 수출·재수출 및 국가 내 이전에 대한 허가 요건이 담겼습니다.",
+        "changed": "12/21 하원 의결에 이어 12/22 최종 의결본을 확인했습니다.",
+        "impact": "해석. 국내 장비·메모리 기업의 영향은 최종 시행 요건과 공급망별 적용 범위에 달려 있습니다.",
+        "follow": "대통령 서명 여부와 상무부 산업안보국 안내를 확인합니다.",
+        "analysis": "하원 표결 및 Reuters 입법 보도. https://clerk.house.gov/Votes/2026382 https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+        "source": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+        "sourceName": "미 정부출판국 · S.6088 최종 의결본"
+      },
+      {
+        "category": "기업·신용",
+        "title": "엔비디아 신용등급 AA−로 하향",
+        "highlight": {
+          "title": "엔비디아 신용등급 AA−로 하향",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "장기 신용등급",
+              "value": "AA → AA−",
+              "status": "neutral"
+            },
+            {
+              "label": "등급 전망",
+              "value": "부정적",
+              "status": "neutral"
+            },
+            {
+              "label": "엔비디아 종가",
+              "value": "134.93 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "정규장 등락",
+              "value": "−4.60%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 S&P Global Ratings 결정 및 정규장 종가 · 조사 결과 미확정."
+        },
+        "summary": "S&P 글로벌은 엔비디아의 장기 발행자 신용등급을 낮추고 전망을 부정적으로 제시했습니다. 내부통제와 경영 감독, 진행 중인 조사 관련 위험을 근거로 제시했습니다.",
+        "changed": "엔비디아는 141.44달러에서 134.93달러로 하락했습니다.",
+        "impact": "해석. 투자자는 수요 전망과 별도로 수출 준수 및 내부통제 개선 경과를 주시할 가능성이 있습니다.",
+        "follow": "회사 공시 및 규제기관 조사 결과를 확인합니다.",
+        "analysis": "평가기관은 조사로 위반이 확정되지 않았다고 밝혔습니다. https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384 https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d",
+        "source": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
+        "sourceName": "S&P Global Ratings · 등급 조정 원문"
+      },
+      {
+        "category": "거시·소비",
+        "title": "미국 12월 소비자신뢰 92.2",
+        "highlight": {
+          "title": "미국 12월 소비자신뢰 92.2",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "11월 수정치",
+              "value": "102.4",
+              "status": "neutral"
+            },
+            {
+              "label": "12월 종합",
+              "value": "92.2",
+              "status": "neutral"
+            },
+            {
+              "label": "현재상황",
+              "value": "119.9",
+              "status": "neutral"
+            },
+            {
+              "label": "기대지수",
+              "value": "73.8",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 콘퍼런스보드 공식 발표 · 12월 예비 조사(12/1~16) · 1985=100."
+        },
+        "summary": "소비자신뢰지수는 11월 수정치보다 10.2포인트 하락했습니다. 현재상황과 기대지수도 함께 하락했습니다.",
+        "changed": "11월 수치는 종전 103.3에서 102.4로 수정됐습니다. 기대지수는 전월보다 9.2포인트 하락했습니다.",
+        "impact": "해석. 심리 약화가 지출에도 나타나는지는 실측 소비 데이터로 확인할 필요가 있습니다.",
+        "follow": "12/23 22:30 KST 미국 11월 개인소득·소비지출 발표를 확인합니다.",
+        "analysis": "Reuters 교차 확인. https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579 https://www.bea.gov/news/schedule",
+        "source": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+        "sourceName": "콘퍼런스보드 · 12월 소비자신뢰 공식 발표"
+      },
+      {
+        "category": "거시·연준",
+        "title": "미국채 10년 5.02% 보합 · PCE 대기",
+        "highlight": {
+          "title": "미국채 10년 5.02% 보합 · PCE 대기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "2년물",
+              "value": "4.85% · −1bp",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물",
+              "value": "5.02% · 0bp",
+              "status": "neutral"
+            },
+            {
+              "label": "연준 목표금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 미 재무부 고정만기 수익률 및 12/9 FOMC 결정 · 다음 결정 미정."
+        },
+        "summary": "미 재무부 고정만기 수익률은 2년물 4.85%, 10년물 5.02%였습니다. 연준의 현행 금리 목표 범위는 4.00~4.25%입니다.",
+        "changed": "12/21 대비 2년물은 1bp 하락했고 10년물은 같았습니다.",
+        "impact": "해석. 장기금리는 보합이었습니다. 다음 움직임은 PCE·GDP 발표와 유가 변화에 함께 유의합니다.",
+        "follow": "12/23 22:30 KST PCE·GDP 발표 직후 2년·10년 수익률과 주가 반응을 확인합니다.",
+        "analysis": "공식 통화정책과 발표 일정. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://www.bea.gov/news/schedule",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "sourceName": "미 재무부 · 12월 고정만기 수익률"
+      },
+      {
+        "category": "기업·실적",
+        "title": "페이첵스 매출 +4% · 조정 EPS +3%",
+        "highlight": {
+          "title": "페이첵스 매출 +4% · 조정 EPS +3%",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "분기 매출",
+              "value": "16.26억 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "전년 대비 매출",
+              "value": "+4%",
+              "status": "neutral"
+            },
+            {
+              "label": "GAAP EPS",
+              "value": "$1.13",
+              "status": "neutral"
+            },
+            {
+              "label": "조정 EPS",
+              "value": "$1.30",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 페이첵스 8-K 첨부 실적 발표 · 2027회계연도 2분기."
+        },
+        "summary": "페이첵스는 11/30 종료 분기 매출 16.26억 달러, GAAP 희석 EPS 1.13달러를 발표했습니다. 조정 희석 EPS는 1.30달러였습니다.",
+        "changed": "전년 동기 대비 매출 4%, GAAP와 조정 EPS 모두 3% 증가했습니다.",
+        "impact": "해석. 급여·인사 서비스 기업의 실적은 사업 믹스도 반영합니다. 노동시장 전반은 고용 통계에서 추가 확인할 필요가 있습니다.",
+        "follow": "향후 공시에서 인력관리·보험 부문의 성장 지속 여부를 확인합니다.",
+        "analysis": "실적은 실제 발표값이며 전년 같은 분기와 비교했습니다.",
+        "source": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000011/payx-ex99_1.htm",
+        "sourceName": "Paychex · 8-K 첨부 실적 자료"
+      },
+      {
+        "category": "기업·바이오",
+        "title": "길리어드 세포치료제 미국 가속 승인",
+        "highlight": {
+          "title": "길리어드 세포치료제 미국 가속 승인",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "길리어드 주가",
+              "value": "+3.76%",
+              "status": "neutral"
+            },
+            {
+              "label": "대상 환자",
+              "value": "이전 치료 3차 이상",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 길리어드 공식 발표와 정규장 종가 · 확증시험 결과는 미확정."
+        },
+        "summary": "길리어드는 FDA가 기존 치료를 세 차례 이상 받은 성인 재발·불응성 다발골수종 환자를 대상으로 젠디미야를 가속 승인했다고 발표했습니다.",
+        "changed": "길리어드가 +3.76% 상승했습니다. 바이오 업종 대용 ETF XBI는 −1.66%였습니다.",
+        "impact": "해석. 개별 승인 관련 강세가 바이오 전반으로 확산되지는 않았습니다.",
+        "follow": "확증시험과 출시·공급 관련 공시를 확인합니다.",
+        "analysis": "기업 주가와 업종 대용 ETF. https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b https://query2.finance.yahoo.com/v8/finance/chart/GILD?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XBI?range=5d&interval=1d",
+        "source": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+        "sourceName": "Gilead · 가속 승인 공식 발표"
+      },
+      {
+        "category": "원자재",
+        "title": "원유 강세 · COMEX 금 12월물 하락",
+        "highlight": {
+          "title": "원유 강세 · COMEX 금 12월물 하락",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "WTI 1월물",
+              "value": "$84.34 · +3.3%",
+              "status": "neutral"
+            },
+            {
+              "label": "금 12월물",
+              "value": "$3,589.10",
+              "status": "neutral"
+            },
+            {
+              "label": "금 일간",
+              "value": "−0.78%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 Dow Jones 결제 보도 · WTI USD/배럴 · 금 GCZ26 USD/트로이온스."
+        },
+        "summary": "WTI 2027년 1월물이 84.34 USD/배럴로 결제됐고, COMEX 금 최근월물인 2026년 12월물(GCZ26)은 3,589.10 USD/트로이온스에 결제됐습니다.",
+        "changed": "금은 동일 월물의 직전 결제 3,617.30달러보다 28.20달러 낮았습니다. WTI는 보도 기준 3.3% 상승했습니다.",
+        "impact": "해석. 유가 상승은 국내 정유와 항공의 비용 구조에 다르게 작용합니다. 정제마진과 환율을 함께 확인합니다.",
+        "follow": "호르무즈 해상 운송과 다음 원유·금 결제, 금 계약월 변경을 확인합니다.",
+        "analysis": "전일 금 결제, CME 계약 달력, WTI 결제 보도. https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930 https://www.cmegroup.com/markets/metals/precious/gold/calendar https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409",
+        "sourceName": "WSJ·Dow Jones · COMEX 최근월물 결제"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "원유 생산·통합 에너지",
+        "stocks": "COP +2.17% · OXY +2.73% · CVX +1.96% · XLE +1.49%",
+        "reason": "COP·OXY·CVX는 개별주, XLE는 에너지 업종 대용 ETF입니다. 원유 상승과 함께 동반 강세였습니다. 12/22 정규장, 전 거래일 대비. https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384 https://query2.finance.yahoo.com/v8/finance/chart/COP?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/OXY?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CVX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=1d"
+      },
+      {
+        "theme": "디지털 광고·소셜 플랫폼",
+        "stocks": "META +1.32% · RDDT +0.70% · TTD +0.92% · XLC +0.87%",
+        "reason": "세 개별 종목이 상승했습니다. XLC는 통신서비스 업종 대용 ETF입니다. 12/22 정규장, 전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/META?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/RDDT?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/TTD?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=1d"
+      },
+      {
+        "theme": "생활필수품·대형 유통",
+        "stocks": "WMT +1.05% · PG +0.51% · KO +0.54% · XLP +0.80%",
+        "reason": "세 개별 종목과 필수소비재 업종 대용 ETF XLP가 상승했습니다. 12/22 정규장, 전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/WMT?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/PG?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KO?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=1d"
+      },
+      {
+        "theme": "임의소비재·소매 일부",
+        "stocks": "AMZN +1.19% · LULU +1.97% · NKE +0.71% · XLY +0.46%",
+        "reason": "세 개별 종목이 올랐고 임의소비재 대용 ETF XLY도 상승했습니다. 12/22 정규장, 전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/AMZN?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LULU?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NKE?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLY?range=5d&interval=1d"
+      },
+      {
+        "theme": "대형 제약·바이오 일부",
+        "stocks": "GILD +3.76% · LLY +0.55% · PFE +0.61% · XLV +0.27%",
+        "reason": "대표 제약주가 상승했고 헬스케어 업종 대용 ETF XLV도 상승했습니다. 바이오 대용 ETF XBI는 −1.66%로 약세였습니다. 12/22 정규장, 전 거래일 대비. https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma https://query2.finance.yahoo.com/v8/finance/chart/XBI?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GILD?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LLY?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/PFE?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "AI 가속기·팹리스",
+        "stocks": "NVDA −4.60% · AMD −5.80% · AVGO −2.71%",
+        "reason": "세 개별주가 하락했습니다. 반도체 전체 지수 SOX 수익률은 −4.57%입니다. 12/22 정규장, 전 거래일 대비. https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945 https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AMD?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=5d&interval=1d"
+      },
+      {
+        "theme": "반도체 제조장비",
+        "stocks": "AMAT −5.60% · LRCX −5.78% · KLAC −5.88% · ASML −4.16%",
+        "reason": "네 개별주가 동반 하락했습니다. ASML은 미국 상장분 기준입니다. 12/22 정규장, 전 거래일 대비. https://www.govinfo.gov/app/details/BILLS-119s6088enr https://query2.finance.yahoo.com/v8/finance/chart/AMAT?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LRCX?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KLAC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ASML?range=5d&interval=1d"
+      },
+      {
+        "theme": "메모리·저장장치",
+        "stocks": "MU −3.26% · WDC −4.08% · STX −3.72%",
+        "reason": "메모리와 저장장치 대표 종목이 모두 하락했습니다. 개별주 수익률입니다. 12/22 정규장, 전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/WDC?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/STX?range=5d&interval=1d"
+      },
+      {
+        "theme": "AI 데이터센터 네트워크·클라우드 일부",
+        "stocks": "LITE −8.12% · NET −2.36% · ORCL −2.41%",
+        "reason": "광통신 부품과 네트워크·클라우드 대표 종목이 동반 하락했습니다. 개별주 수익률이며 업종 지수 등락과 구분합니다. 12/22 정규장, 전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/LITE?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NET?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=1d"
+      },
+      {
+        "theme": "항공·크루즈 일부",
+        "stocks": "UAL −1.41% · AAL −0.99% · CCL −1.77%",
+        "reason": "세 개별주가 하락했습니다. 같은 날 DAL은 +0.10%였고, 유가 상승에 따른 비용 영향은 유류 헤지 등 회사별로 다릅니다. 12/22 정규장, 전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/DAL?range=5d&interval=1d https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384 https://query2.finance.yahoo.com/v8/finance/chart/UAL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AAL?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CCL?range=5d&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체 · 원익IPS",
+        "reason": "해석. 미국 반도체 약세는 국내 동종주 심리에 영향을 줄 수 있습니다. 실물 영향은 중국향 허가 규정과 장비 발주 변경 여부로 확인합니다. https://www.govinfo.gov/app/details/BILLS-119s6088enr https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=5d&interval=1d"
+      },
+      {
+        "theme": "데이터센터 광통신·전력",
+        "stocks": "오이솔루션 · 대한광통신 · HD현대일렉트릭 · LS ELECTRIC",
+        "reason": "해석. 미국 광통신주 약세와 국내 광부품·전력기기의 실제 수주는 별도로 확인합니다. 북미 발주와 납기 공시가 점검 항목입니다. https://query2.finance.yahoo.com/v8/finance/chart/LITE?range=5d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=1d"
+      },
+      {
+        "theme": "정유·항공",
+        "stocks": "S-Oil · SK이노베이션 · 대한항공 · 제주항공",
+        "reason": "해석. 국제유가 상승이 정유에는 재고 평가와 정제마진, 항공에는 연료비와 환율을 통해 전달됩니다. https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384"
+      },
+      {
+        "theme": "항암·세포치료제",
+        "stocks": "앱클론 · 큐로셀",
+        "reason": "해석. 미국 가속 승인 사례는 세포치료제 개발 환경의 참고 자료입니다. 국내 기업은 각 후보물질의 허가·임상·공급 이정표를 별도로 확인합니다. https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+      }
+    ],
+    "watch": [
+      "12/23 22:30 KST 미국 11월 개인소득·소비지출(PCE 물가 포함)과 3분기 GDP 3차 추계 발표 예정. https://www.bea.gov/news/schedule",
+      "12/23 23:30~12/24 06:00 KST 다음 미국 정규장. 미국 현지 12/24 13:00 ET 조기 종료(12/25 03:00 KST), 현지 12/25 성탄절 휴장. https://www.nyse.com/trade/hours-calendars",
+      "KB Home의 12/22 미국 정규장 종료 후 실적에 대한 다음 정규장 반응을 확인합니다. https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx",
+      "S.6088 대통령 서명 및 산업안보국 허가 요건 공개 여부를 확인합니다. https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+    ],
+    "updatedAt": "2026-12-22T22:35:50.026Z"
   }
 ]
