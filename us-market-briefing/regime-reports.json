@@ -1483,5 +1483,66 @@
     ],
     "createdAt": "2026-12-22T20:31:36.434Z",
     "updatedAt": "2026-12-22T20:31:36.434Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261224-0529-kst-fund-pce-rareearth",
+    "date": "2026-12-24",
+    "title": "워시 이후 시장 추적 — 2026년 12월 24일 한국 정책자금 완충·미국 물가 및 희토류 위험",
+    "summary": "고변동성·하방 위험 우세 유지. 한국 미래기금 위탁운용 개시와 외국인 현물 매도 압력 급감으로 국내 단기 완충 회복, 다만 선물 매도 확대와 반도체 상대약세 지속. 미국 근원 PCE 상승 및 중국의 희토류 보복 검토로 글로벌 위험은 유지·확대 가능.",
+    "asOf": "2026-12-24 05:29 KST 점검·작성 기준. 미국 12/23 14:00 ET 주가지수 및 오후 국채 호가(정규장 종가 아님), 한국 12/23 정규장 종가와 15:30 환율·15:35 수급 언론 집계, BEA 12/23 공식 발표.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 24일\n\n**판정: 고변동성·하방 위험 우세 유지. 한국 정책자금 수급 완충 회복과 글로벌 공급망 위험의 확장.** 직전 12/23 보고서에서 악화된 국내 수급을 부분 상향 평가하되 추세 반전은 유보한다. 새 발행 근거는 미래대응기금 위탁 운용의 실제 개시, 중국 희토류 보복 검토 보도 및 PCE 발표로 확인된 긴축 지속 여건이다.\n\n## 이전 대비 관측\n\n| 지표 | 12/22 직전 관측 | 12/23 최신 |\n|---|---:|---:|\n| 미국 2년물 | 4.839% | 4.859% |\n| 미국 10년물 | 5.009% | 5.024% |\n| Fed 2027년 1월 25bp 이상 인상 확률 | 82.7% | 85.0% |\n| S&P 500 | -0.80% | +0.59% |\n| Nasdaq | -1.60% | +0.83% |\n| Dow | -0.30% | +0.52% |\n| SOX | -5.50% | +0.60% |\n| KOSPI | 5,173.41 (-2.21%) | 5,223.44 (+0.97%) |\n| KOSDAQ | 744.27 (-1.97%) | 740.53 (-0.50%) |\n| 외국인 KOSPI 현물 | -11,357억원 | +59억원(후속 보도) |\n| 외국인 KOSPI200 선물 | -1,927억원 | -3,911억원 |\n| 기관 KOSPI 현물 | +61억원 | +9,596억원 |\n| 삼성전자 | -3.61% | +1.06% |\n| SK하이닉스 | -5.21% | -0.42% |\n| 달러/원 15:30 | 1,339.3원 | 1,338.9원 |\n\n미국 주가지수는 [Reuters 14:00 ET 장중](https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/), 국채와 Fed 확률은 [Reuters 오후 채권시장](https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html) 기준이다. 직전과 최신 모두 시장 관측치이며 공식 CMT·미국 확정 종가는 미확인이다. 국내는 [연합뉴스 16:16 마감](https://www.yna.co.kr/view/AKR20261223132551008), [연합인포맥스 환율](https://news.einfomax.co.kr/news/articleView.html?idxno=4451092) 기준. 외국인 현물은 [15:58 환율 보도](https://www.yna.co.kr/amp/view/AKR20261223136000002)에서 -27억원으로 집계되어 방향이 다르다. KRX 확정치 확인 전에는 14거래일 만의 순매수 전환을 확정하지 않고 매도 압력 급감·수급 중립화로 해석한다. 선물은 언론 금액 집계이며 OI·계약별 구성을 확인하지 못했다.\n\n## 새 사실과 해석\n\n1. **한국의 정책자금 완충:** [미래기금 운용 개시 보도](https://www.yna.co.kr/amp/view/AKR20261223088000002)에 따르면 12/23부터 여유자금 위탁 운용이 시작됐다. 연말 전입 예정 39.4조원, 자산군별 주식 배분 계획 15.2%, 채권 61.9%다. 전입 예정액 전체가 즉시 주식시장에 투입되는 것은 아니며 [기획예산처 설명 보도](https://www.etoday.co.kr/news/view/2664115?trc=right_hot_news)도 실제 매수 시점과 규모가 공개되지 않았음을 명시한다. 기관 매수 회복과 외국인 현물 매도 급감은 단기 방어력을 높이지만 외국인 선물 매도는 확대됐다. 삼성전자 상대수익률 +0.09%p, SK하이닉스 -1.39%p(각각 KOSPI 대비)로 반도체 주도 추세 반전은 확인되지 않았다.\n2. **미국 물가 및 성장:** [BEA 11월 PCE 원문](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026)에 따르면 헤드라인 PCE +3.8% YoY/+0.1% MoM, 근원 +3.4% YoY/+0.2% MoM, 실질 소비 +0.3% MoM이다. [BEA 최신 물가지수](https://www.bea.gov/data/personal-consumption-expenditures-price-index) 기준 전월 헤드라인 3.9%, Reuters 기준 근원 3.3%였다. 3분기 GDP 확정 추정치 연율 4.3%라는 보도까지 고려하면 직전 소비심리 악화만으로 경기침체를 단정하기 어렵다. [Reuters Fed 경로](https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/)에 따르면 1월 인상 기대는 85%, 3월 추가 인상도 과반 확률이다. 긴축의 급격한 재가격화보다는 기존 높은 할인율의 지속을 확인한 것으로 평가한다.\n3. **반도체 정책 위험이 공급망 전반으로 확장될 가능성:** [Reuters 희토류 보도](https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/)에 따르면 중국은 미국의 반도체 법안에 대응해 희토류 수출 제한 확대와 중국산 희토류가 포함된 해외 제조장비의 규제 가능성을 검토 중이다. 결정이나 시행이 확정된 것은 아니다. 기존 확대 규제 유예 만료 예정일은 2027년 1월 10일이다. [Reuters 아시아 시장](https://live.euronext.com/en/financial-news/stocks-stumble-sweeping-us-chip-curbs-revive-ai-doubts) 보도상 미국 대통령도 법안 서명 여부를 확답하지 않았다. 미국 반도체 장중 반등에도 SOX가 Nasdaq을 0.23%p 하회하고 Nasdaq 하락 종목 수가 상승 종목 수보다 많아 광범위한 위험선호 회복으로 보기는 어렵다.\n\n## 미국·한국 영향 및 후속 관찰\n\n미국: 실질 소비 회복은 경기 방어 요인이나 근원물가와 5%대 장기금리는 성장주 할인율 부담을 유지한다. 중국의 보복 가능성은 반도체뿐 아니라 제조업 공급망까지 위험 범위를 넓힌다. 한국: 정책자금 운용 개시 및 기관 매수 회복으로 단기 하방 완충이 강화됐으나 외국인 선물 매도와 SK하이닉스 상대약세는 남아 있다. 원화 0.4원 강세는 단독 추세 신호가 아니다.\n\n후속 확인: KRX 확정 현선물·OI 및 외국인 순매수 지속 여부, 기금 실제 집행과 주식 배분, 미국 공식 CMT 5% 유지 및 Fed 선물, 대통령 서명과 중국 공식 희토류 조치, 1/10 유예 만료 및 반도체 상대강도. 성탄절 전후 유동성 감소로 일일 수익률 해석에 주의한다. get_site 기능은 현재 제공되지 않으며 instructions 직접 조회 실패로 revision 미확인; 연결된 소유자 전용 보고서 API 사용.",
+    "sources": [
+      {
+        "label": "BEA 11월 PCE 공식 발표",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "label": "BEA 최신 PCE 물가지수",
+        "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+      },
+      {
+        "label": "Reuters 미국 주식 장중",
+        "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      },
+      {
+        "label": "Reuters 미국 국채 오후 및 CME 확률",
+        "url": "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html"
+      },
+      {
+        "label": "Reuters Fed 경로",
+        "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/"
+      },
+      {
+        "label": "Reuters 중국 희토류 보복 검토",
+        "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+      },
+      {
+        "label": "Reuters 아시아 시장 및 대통령 서명 여부",
+        "url": "https://live.euronext.com/en/financial-news/stocks-stumble-sweeping-us-chip-curbs-revive-ai-doubts"
+      },
+      {
+        "label": "연합뉴스 국내 주식 마감 및 수급",
+        "url": "https://www.yna.co.kr/view/AKR20261223132551008"
+      },
+      {
+        "label": "연합뉴스 환율 및 수급 초기 집계",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261223136000002"
+      },
+      {
+        "label": "연합인포맥스 환율",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451092"
+      },
+      {
+        "label": "연합뉴스 미래기금 운용 개시",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261223088000002"
+      },
+      {
+        "label": "이투데이 미래기금 위탁과 매수시점 구분",
+        "url": "https://www.etoday.co.kr/news/view/2664115?trc=right_hot_news"
+      }
+    ],
+    "createdAt": "2026-12-23T20:31:18.055Z",
+    "updatedAt": "2026-12-23T20:31:18.055Z"
   }
 ]
