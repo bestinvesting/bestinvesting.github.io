@@ -17463,5 +17463,383 @@
       "S.6088 대통령 서명 및 산업안보국 허가 요건 공개 여부를 확인합니다. https://www.govinfo.gov/app/details/BILLS-119s6088enr"
     ],
     "updatedAt": "2026-12-22T22:35:50.026Z"
+  },
+  {
+    "date": "2026-12-24",
+    "session": "미국장 2026-12-23 정규장 종가(16:00 ET) · 작성 2026-12-24 07:38 KST",
+    "summary": "사실. 반도체가 반등하며 미국 3대 지수가 올랐습니다. S&P 500 +0.82%, 나스닥 +1.14%, 다우 +0.65%, SOX +1.75%였습니다. 미국 11월 PCE 물가는 전년 대비 3.8%, 근원은 3.4%였습니다. 3분기 GDP 3차 추계는 연율 4.3%를 유지했습니다. 미 정부는 중국과의 무역 휴전이 6개월 연장된다고 발표했습니다. 해석. 반도체 반등과 유가 하락에 따른 항공주 강세가 지수를 뒷받침했지만, 물가와 5%대 장기금리는 계속 확인할 변수입니다. 다음 미국 정규장은 크리스마스이브 단축장입니다.",
+    "archiveHighlights": [
+      "반도체 반등에 3대 지수 상승 · SOX +1.75% · 나스닥 +1.14%",
+      "미 PCE +3.8% · 근원 +3.4%(전년비)",
+      "미·중 무역 휴전 6개월 연장 · 2027년 7월 10일까지"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,378.44",
+        "change": "+0.82%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "25,028.96",
+        "change": "+1.14%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,106.46",
+        "change": "+0.65%"
+      },
+      {
+        "name": "VIX",
+        "value": "15.68",
+        "change": "−9.63% · (12/23)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "5.03%",
+        "change": "+1bp · (12/23)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "9,831.27",
+        "change": "+1.75% · (12/23)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월물)",
+        "value": "$3,602.60",
+        "change": "+0.38% · (12/23 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "반도체 주도로 미국 3대 지수 반등",
+        "highlight": {
+          "title": "12/23 증시 마감",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+0.82%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+1.14%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "+1.75%",
+              "status": "neutral"
+            },
+            {
+              "label": "엔비디아",
+              "value": "+4.36%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/23 AP·Reuters 보도와 Nasdaq GIDS·Yahoo Finance 종가."
+        },
+        "summary": "S&P 500 7,378.44, 나스닥 25,028.96, 다우 50,106.46에 마감했습니다. 엔비디아와 브로드컴이 반등했습니다.",
+        "changed": "반도체 지수는 직전 정규장 −4.57%에서 +1.75%로 전환했고 VIX는 17.35에서 15.68로 하락했습니다.",
+        "impact": "해석. 전일 매도가 집중된 반도체가 반등했습니다. 개별주의 회복 폭과 거래량을 함께 볼 필요가 있습니다.",
+        "follow": "단축장에서 SOX와 S&P 500 간 수익률 격차와 거래량을 확인합니다.",
+        "analysis": "종가와 장세 자료. https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2 https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/ https://finance.yahoo.com/quote/%5ESOX/history/ https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1d&interval=1d https://www.insiderfinance.io/vix https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "source": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+        "sourceName": "AP · 12/23 미국 지수 마감"
+      },
+      {
+        "category": "거시·물가",
+        "title": "11월 PCE 물가 전년비 3.8%",
+        "highlight": {
+          "title": "PCE 물가 상승률",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "전체 전년비",
+              "value": "+3.8%",
+              "status": "neutral"
+            },
+            {
+              "label": "근원 전년비",
+              "value": "+3.4%",
+              "status": "neutral"
+            },
+            {
+              "label": "전체 전월비",
+              "value": "+0.1%",
+              "status": "neutral"
+            },
+            {
+              "label": "근원 전월비",
+              "value": "+0.2%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/23 미 경제분석국 11월 발표 · 월간 수치는 계절조정."
+        },
+        "summary": "11월 PCE 물가는 전월 대비 0.1%, 식품·에너지를 뺀 근원은 0.2% 상승했습니다. 명목 소비지출은 전월 대비 0.4% 증가했습니다.",
+        "changed": "전체 물가 전년 대비 상승률은 Reuters 집계 예상치 3.7%를 웃돌았습니다. 근원 전년 대비 3.4%는 예상과 같았습니다.",
+        "impact": "해석. 월간 전체 물가 상승 속도가 낮아졌어도 근원과 전년 대비 수치는 여전히 연준의 장기 물가 목표를 웃돕니다.",
+        "follow": "12월 PCE 발표는 1/28 22:30 KST로 예정돼 있습니다. 그 전까지 금리와 유가의 움직임을 봅니다.",
+        "analysis": "예상치는 Reuters 설문 기준. https://www.marketscreener.com/news/us-stock-futures-pare-gains-after-economic-data-ce7959dadf8dfe22",
+        "source": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "sourceName": "미 경제분석국 · 11월 개인소득·소비지출"
+      },
+      {
+        "category": "거시·성장·고용",
+        "title": "3분기 GDP 4.3% 유지 · 실업청구 18.1만",
+        "highlight": {
+          "title": "미국 성장·고용",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "실질 GDP 3차",
+              "value": "전기비 연율 +4.3%",
+              "status": "neutral"
+            },
+            {
+              "label": "신규 실업청구",
+              "value": "18.1만 건",
+              "status": "neutral"
+            },
+            {
+              "label": "4주 평균",
+              "value": "18.45만 건",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/23 BEA 3차 추계 및 미 노동부 계절조정 주간 잠정치."
+        },
+        "summary": "미국 3분기 실질 GDP 3차 추계는 전기 대비 연율 4.3%였습니다. 12/19 종료 주간 신규 실업수당 청구는 18만1천 건으로 전주와 같았습니다.",
+        "changed": "GDP는 2차 추계와 같았고, 신규 청구의 4주 이동평균은 2,500건 줄었습니다.",
+        "impact": "해석. 3분기 성장률과 주간 해고 대용 지표가 견조한 편이지만, 이를 4분기 소비·채용 추세로 바로 이어 보기는 어렵습니다.",
+        "follow": "다음 고용·소비 발표에서 흐름이 이어지는지 확인합니다.",
+        "analysis": "주간 실업수당 청구는 노동부 자료. https://www.dol.gov/index.php/newsroom/releases/ETA?lang=zh-hans",
+        "source": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+        "sourceName": "미 경제분석국 · 3분기 GDP 3차 추계"
+      },
+      {
+        "category": "거시·연준",
+        "title": "미국채 10년물 5.03% · 2년물도 +1bp",
+        "highlight": {
+          "title": "미 재무부 수익률",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "2년물",
+              "value": "4.86% · +1bp",
+              "status": "neutral"
+            },
+            {
+              "label": "10년물",
+              "value": "5.03% · +1bp",
+              "status": "neutral"
+            },
+            {
+              "label": "연준 목표금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/23 재무부 고정만기 수익률 및 12/9 FOMC 공식 결정 · 다음 결정 미확정."
+        },
+        "summary": "미 재무부 고정만기 기준 2년물은 4.86%, 10년물은 5.03%였습니다. 연준 정책금리 목표는 4.00~4.25%입니다.",
+        "changed": "두 만기 수익률은 12/22보다 각각 1bp 높았습니다.",
+        "impact": "해석. 지수 반등과 장기금리 상승이 함께 나타났습니다. 금리에 민감한 주택·성장주를 볼 때 구분할 변수입니다.",
+        "follow": "다음 FOMC는 미국 현지 1/26~27로 예정돼 있습니다.",
+        "analysis": "연준 성명 및 회의 달력. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "sourceName": "미 재무부 · 12월 국채 고정만기 수익률"
+      },
+      {
+        "category": "정책·통상",
+        "title": "미·중 무역 휴전 6개월 연장 발표",
+        "highlight": {
+          "title": "무역 휴전과 반도체 법안",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "휴전 연장 발표",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "새 종료일",
+              "value": "2027/07/10",
+              "status": "current"
+            },
+            {
+              "label": "S.6088 서명",
+              "value": "공식 확인 전",
+              "status": "pending"
+            }
+          ],
+          "note": "12/23 Reuters·AP의 미 재무장관 발표 인용 및 미 정부출판국 법안 문서 · 별도 법안 서명 미확인."
+        },
+        "summary": "미 재무장관과 무역대표부 대표는 부산에서 합의한 미·중 무역 휴전을 6개월 연장해 2027년 7월 10일까지 적용한다고 밝혔습니다.",
+        "changed": "AP는 발표 무렵 반도체주 상승이 확대됐다고 보도했습니다. 별도 수출통제 법안 S.6088은 최종 의결본이 공개됐고 대통령 서명은 작성 시점에 확인되지 않았습니다.",
+        "impact": "해석. 협상 단절 우려가 완화될 여지는 있지만 반도체 장비·첨단 칩의 실제 허가 요건은 제도별로 확인해야 합니다.",
+        "follow": "양국 세부 공지와 S.6088 대통령 서명 여부를 확인합니다.",
+        "analysis": "AP와 미 정부출판국 자료. https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061 https://www.govinfo.gov/app/details/BILLS-119s6088enr https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+        "source": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+        "sourceName": "Reuters · 미 재무장관·무역대표 공동 발표 보도"
+      },
+      {
+        "category": "기업·실적",
+        "title": "KB Home 매출 −9% · 순주문 −24%",
+        "highlight": {
+          "title": "KB Home FY2026 4분기",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "매출",
+              "value": "15.4억 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "희석 EPS",
+              "value": "$1.07",
+              "status": "neutral"
+            },
+            {
+              "label": "순주문",
+              "value": "1,827채 · −24%",
+              "status": "neutral"
+            },
+            {
+              "label": "인도",
+              "value": "3,240채 · −10%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/22 장 마감 후 KB Home 발표 · 11/30 종료 분기, 전년 동기 대비."
+        },
+        "summary": "KB Home의 분기 매출은 15.4억 달러, 희석 EPS는 1.07달러였습니다. 순주문은 1,827채였습니다.",
+        "changed": "매출은 전년 동기 대비 9% 감소했고 희석 EPS는 1.55달러에서 1.07달러로 낮아졌습니다. 발표 다음 정규장 KBH 주가는 +2.30%였습니다.",
+        "impact": "해석. 주문 감소는 해당 업체의 수요 둔화를 보여줍니다. 실적과 발표 다음 날 주가를 함께 보고 업종 전체에는 별도 지표를 적용합니다.",
+        "follow": "2027회계연도 1분기 실제 인도와 취소율, 주택금융 비용을 확인합니다.",
+        "analysis": "SEC 공시 및 다음 정규장 종가. https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm https://query2.finance.yahoo.com/v8/finance/chart/KBH?range=1d&interval=1d",
+        "source": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx",
+        "sourceName": "KB Home · 2026회계연도 4분기 공식 발표"
+      },
+      {
+        "category": "원자재",
+        "title": "COMEX 금 12월물 반등 · WTI 하락",
+        "highlight": {
+          "title": "원자재 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "금 12월물",
+              "value": "$3,602.60",
+              "status": "neutral"
+            },
+            {
+              "label": "금 일간",
+              "value": "+0.38%",
+              "status": "neutral"
+            },
+            {
+              "label": "WTI",
+              "value": "$81.29 · −3.62%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/23 Dow Jones·Reuters 결제 보도 · 금 USD/트로이온스, WTI USD/배럴."
+        },
+        "summary": "COMEX 금 최근월물인 2026년 12월물(GCZ26)은 3,602.60 USD/트로이온스에 결제됐습니다. WTI 선물은 81.29 USD/배럴에 결제됐습니다.",
+        "changed": "금은 동일 월물의 12/22 결제 3,589.10 USD/트로이온스보다 13.50달러 올랐습니다. WTI는 Reuters 기준 3.62% 하락했습니다.",
+        "impact": "해석. 항공주와 원유주의 상대 움직임은 유가 하락과 맞물렸습니다. 정유는 정제마진, 항공은 환율·헤지 여부를 같이 확인해야 합니다.",
+        "follow": "원유 재고·운송 여건과 금 12월물 만기 전 계약월 변경을 확인합니다.",
+        "analysis": "원유 결제 및 금 계약 달력. https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/ https://www.cmegroup.com/markets/metals/precious/gold/calendar",
+        "source": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae",
+        "sourceName": "WSJ·Dow Jones · COMEX 금 12월물 결제"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "HBM·파운드리·장비",
+        "stocks": "삼성전자 · SK하이닉스 · 한미반도체 · 원익IPS",
+        "reason": "해석. 미국 반도체 반등은 국내 동종주 심리에 영향을 줄 수 있습니다. 고객사의 주문과 중국향 수출 허가를 확인합니다. https://finance.yahoo.com/quote/%5ESOX/history/ https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/ https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+      },
+      {
+        "theme": "항공·정유",
+        "stocks": "대한항공 · 제주항공 · S-Oil · SK이노베이션",
+        "reason": "해석. 유가 하락은 항공유 비용과 정유사의 재고 평가에 다른 경로로 영향을 줍니다. 환율·헤지·정제마진을 함께 확인합니다. https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+      },
+      {
+        "theme": "희토류·영구자석 공급망",
+        "stocks": "포스코인터내셔널 · 성림첨단산업(비상장)",
+        "reason": "해석. 무역 휴전 연장 발표 이후 실제 중국산 희토류 출하와 수출 허가 일정을 확인합니다. 국내 공급망 관련 예시입니다. https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+      },
+      {
+        "theme": "건자재·인테리어",
+        "stocks": "KCC · LX하우시스",
+        "reason": "해석. 높은 미 모기지 금리와 미국 한 건설사의 주문 감소는 북미 주택 관련 수요의 점검 지표입니다. 국내 종목은 북미 노출과 실제 주문을 따로 확인합니다. https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx"
+      }
+    ],
+    "watch": [
+      "다음 미국 정규장은 12/24 23:30~12/25 03:00 KST입니다. 미국 현지 12/24 13:00 ET에 조기 종료합니다. https://www.nyse.com/trade/hours-calendars",
+      "미국 현지 12/25 성탄절 휴장 후 다음 정규장은 12/28 23:30~12/29 06:00 KST입니다. https://www.nyse.com/trade/hours-calendars",
+      "미·중 무역 휴전 연장 세부 공지 및 반도체 수출통제 법안 S.6088 대통령 서명을 확인합니다. https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/ https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "다음 FOMC는 미국 현지 2027/1/26~27, 12월 PCE 발표는 2027/1/28 22:30 KST 예정입니다. https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    ],
+    "winners": [
+      {
+        "theme": "AI 반도체 설계",
+        "stocks": "NVDA +4.36% · AVGO +2.75% · AMD +2.52%",
+        "reason": "세 개별 종목이 반등했습니다. 반도체 지수 SOX 등락률은 별도로 +1.75%였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/ https://finance.yahoo.com/quote/%5ESOX/history/ https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d"
+      },
+      {
+        "theme": "미국 항공",
+        "stocks": "UAL +2.18% · AAL +2.08% · DAL +1.59% · JETS +1.41%",
+        "reason": "세 개별 종목과 항공 대용 ETF JETS가 상승했습니다. AP는 유가 하락을 배경으로 꼽았습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2 https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/ https://query2.finance.yahoo.com/v8/finance/chart/UAL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AAL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DAL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/JETS?range=1d&interval=1d"
+      },
+      {
+        "theme": "금광주",
+        "stocks": "AEM +1.71% · NEM +1.21% · GDX +1.49%",
+        "reason": "두 금광주와 금광주 대용 ETF GDX가 올랐습니다. COMEX 금 12월물 결제 상승률은 별도로 +0.38%였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae https://query2.finance.yahoo.com/v8/finance/chart/AEM?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NEM?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GDX?range=1d&interval=1d"
+      },
+      {
+        "theme": "스포츠·애슬레저 의류",
+        "stocks": "LULU +4.10% · NKE +1.20%",
+        "reason": "대표 두 종목이 동반 상승했습니다. 비교용 임의소비재 ETF XLY는 +0.26%로 상승 폭이 더 작았습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://query2.finance.yahoo.com/v8/finance/chart/XLY?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LULU?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NKE?range=1d&interval=1d"
+      },
+      {
+        "theme": "네트워크·엔드포인트 보안",
+        "stocks": "CRWD +1.42% · FTNT +1.36% · PANW +0.75%",
+        "reason": "확인한 세 개별 종목이 상승했습니다. PANW는 상승했으나 S&P 500 대비 −0.07%p였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://query2.finance.yahoo.com/v8/finance/chart/CRWD?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/FTNT?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/PANW?range=1d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "원유·가스 탐사·생산",
+        "stocks": "OXY −0.84% · COP +0.10% · XOP −0.17%",
+        "reason": "WTI 결제 하락일에 탐사·생산 대용 ETF XOP는 하락했고 S&P 500 대비 −1.00%p였습니다. OXY는 하락했고 COP는 소폭 상승했습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/ https://query2.finance.yahoo.com/v8/finance/chart/OXY?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/COP?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XOP?range=1d&interval=1d"
+      },
+      {
+        "theme": "디지털 광고·일부 플랫폼",
+        "stocks": "TTD −2.66% · META −0.25% · GOOGL −0.17% · XLC +0.34%",
+        "reason": "세 개별 종목은 하락했습니다. XLC는 통신서비스 업종의 비교 지표입니다. 업종 대용 ETF XLC는 상승했으며 S&P 500(+0.82%) 대비 −0.49%p였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://query2.finance.yahoo.com/v8/finance/chart/TTD?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=1d&interval=1d"
+      },
+      {
+        "theme": "기업용 클라우드·업무 소프트웨어 일부",
+        "stocks": "ORCL −0.20% · NOW −1.04%",
+        "reason": "둘 다 실제 하락했습니다. ORCL과 NOW의 S&P 500 대비 격차는 각각 −1.03%p, −1.86%p였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NOW?range=1d&interval=1d"
+      },
+      {
+        "theme": "생활필수품 · 상대약세",
+        "stocks": "WMT +0.33% · PG +0.68% · KO +0.33% · XLP +0.47%",
+        "reason": "세 개별 종목과 필수소비재 대용 ETF XLP가 올랐지만 지수 상승 폭에 못 미쳤습니다. 업종 대용 ETF XLP는 상승했으며 S&P 500(+0.82%) 대비 −0.36%p였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://www.insiderfinance.io/sector-performance https://query2.finance.yahoo.com/v8/finance/chart/WMT?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/PG?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KO?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=1d&interval=1d"
+      },
+      {
+        "theme": "금융 · 상대약세",
+        "stocks": "JPM +0.48% · GS +0.51% · COF +0.56% · XLF +0.49%",
+        "reason": "세 개별 종목과 금융 대용 ETF XLF가 올랐지만 지수 상승 폭에 못 미쳤습니다. 업종 대용 ETF XLF는 상승했으며 S&P 500(+0.82%) 대비 −0.34%p였습니다. 12/23 미국 정규장 종가의 전 거래일 대비 변동입니다. https://www.insiderfinance.io/sector-performance https://query2.finance.yahoo.com/v8/finance/chart/JPM?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GS?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/COF?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLF?range=1d&interval=1d"
+      }
+    ],
+    "updatedAt": "2026-12-23T22:38:26.667Z"
   }
 ]
