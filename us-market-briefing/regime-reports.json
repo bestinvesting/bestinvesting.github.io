@@ -1544,5 +1544,58 @@
     ],
     "createdAt": "2026-12-23T20:31:18.055Z",
     "updatedAt": "2026-12-23T20:31:18.055Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261225-0529-kst-truce-chip",
+    "date": "2026-12-25",
+    "title": "워시 이후 시장 추적 — 2026년 12월 25일 무역휴전 연장·반도체 규제 분리",
+    "summary": "고금리·하방 위험 경계 유지. 미중 관세 휴전 연장으로 광범위한 무역충돌 위험은 완화됐으나 반도체 수출통제 법안 서명 의향으로 기술 공급망 위험은 남았다. 한국 기관 매수 확대에도 외국인 현선물 매도 지속.",
+    "asOf": "2026-12-25 05:29 KST 점검·작성 기준. 미국 12/24 13:00 ET 조기장 종가, 미 재무부 12/24 CMT, 한국 12/24 정규장 종가·15:30 환율 및 16:14 언론 수급 집계.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 25일\n\n**판정: 고금리·하방 위험 경계 유지, 광범위한 무역충돌 위험 완화와 반도체 고유 위험의 분리.** 기존 고변동성·하방 위험 우세 분류를 유지하되, 미국 지수의 단기 변동성은 낮아지는 신호가 있어 실제 변동성 상승을 단정하지 않는다. 새 기록의 근거는 미중 무역휴전의 6개월 연장과 미국 대통령의 반도체 수출규제 법안 서명 의향 발표라는 상반된 정책 변화다. 단순 연말 상승률 때문은 아니다.\n\n## 직전 대비 관측\n\n| 지표 | 12/23 (종가·CMT 갱신) | 12/24 |\n|---|---:|---:|\n| 미국 2년물 CMT | 4.86% | 4.85% |\n| 미국 10년물 CMT | 5.03% | 5.04% |\n| 10년-2년 | +17bp | +19bp |\n| Fed 2027년 1월 인상 확률 | 85% | 인상 우세 유지, 새 정확 확률 미확인 |\n| S&P 500 | +0.82% | +0.71% (7,430.92) |\n| Nasdaq | +1.14% | +0.63% (25,187.15) |\n| Dow | +0.65% | +0.86% (50,539.15) |\n| SOX | +1.75% | -0.90% (보조 종가) |\n| KOSPI | 5,223.44 (+0.97%) | 5,246.43 (+0.44%) |\n| KOSDAQ | 740.53 (-0.50%) | 737.23 (-0.45%) |\n| 외국인 KOSPI 현물 | +59억원(후속 보도) | -3,930억원 |\n| 외국인 KOSPI200 선물 | -3,911억원 | -2,470억원 |\n| 기관 KOSPI 현물 | +9,596억원 | +15,442억원 |\n| 삼성전자 | +1.06% | +1.60% |\n| SK하이닉스 | -0.42% | +0.08% |\n| 달러/원 15:30 | 1,338.9원 | 1,335.4원 |\n\n미국 12/23 장중 관측은 [Reuters 확정 마감](https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/)으로 갱신했다. 12/24는 [Reuters 성탄 전야 조기장 마감](https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/), 금리는 [미 재무부 공식 CMT](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=28&type=daily_treasury_yield_curve)의 일별 수치로 통일했다. [SOX 보조 종가](https://www.investing.com/indices/phlx-semiconductor-historical-data)는 9,743.3으로, Nasdaq 공식 이력의 최신 일자 종가가 아직 비어 있어 잠정 비교로 사용했다. [Reuters 주간 SOX](https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/)는 -4.4%다. 한국은 [연합뉴스 16:14 마감 집계](https://www.yna.co.kr/view/AKR20261224123251008)이며 KRX 원본 확정 수급 및 선물 OI는 미확인이다.\n\n## 새 사실과 해석\n\n1. **관세 위험 완화:** [Reuters 무역휴전 보도](https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/)에 따르면 미중 양국은 기존 휴전 만료일인 2027년 1월 10일을 7월 10일까지 연장하기로 합의했다. 관세 재상승 위험의 시점을 늦췄다는 점에서 직전 공급망 위험 평가의 일부를 완화한다.\n2. **반도체 통제 위험은 별개:** [Reuters 대통령 발언](https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/)에 따르면 12/24 트럼프 대통령은 반도체 수출통제 법안에 서명하겠다고 밝혔다. 미 행정부 관계자는 휴전 연장이 수출통제에 적용되지 않는다고 설명했다. 이는 한국 장중에 반영된 거부권 기대와 반대되는 후속 변화다. 서명 완료나 중국 희토류 보복 시행은 확인되지 않았다. 최신 합의 공식 전문도 확보하지 못했다.\n3. **높은 할인율과 반도체 상대약세:** 공식 CMT 10년물은 5%대 지속, 2년물은 전일보다 1bp 낮아졌다. 단기 통화정책 경로 재가격화는 제한적이다. [Reuters 12/23 Fed 기대](https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/)의 85% 및 3월 추가 인상 과반 전망이 마지막 정량 확인값이다. [12/24 Reuters 외환](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/)은 2027년 2~3차례 인상 기대를 보도했다. 미국 주간 S&P 500 +1.78%, Nasdaq +1.2%, SOX -4.4%로 반도체 상대약세가 뚜렷하다. VIX는 장중 두 달여 저점까지 낮아졌지만 연휴 저유동성을 감안한다.\n4. **한국 수급:** 기관 이틀간 순매수 합계 약 2.50조원, 외국인은 현물 순매도로 복귀했고 선물도 순매도다. 미래기금 실제 매수 금액은 별도 확인되지 않아 기관 매수 전체를 기금 효과로 귀속하지 않는다. 삼성전자와 SK하이닉스의 KOSPI 대비 상대수익률은 각각 +1.16%p, -0.36%p다. 원화는 3.5원 강세이나 외국인 자금의 추세적 복귀는 확인되지 않는다.\n\n## 미국·한국 영향 및 후속 확인\n\n- 미국: 관세 휴전은 지수의 단기 위험 프리미엄 완화 요인이나 반도체 수출통제·높은 할인율은 성장주에 별도 부담이다. 저변동성 연말 반등을 중기 위험선호 전환으로 단정하지 않는다.\n- 한국: 기관 매수와 원화 강세는 완충 요인이다. 그러나 외국인 현선물 매도와 미국 대통령의 서명 의향 때문에 반도체 중심 추세 반전 판단은 유보한다.\n- 후속: 실제 법안 서명·시행 범위, 중국 희토류 대응과 예외 허가, 12/28 재개장 후 SOX 및 삼성전자·SK하이닉스 상대강도, 외국인 현선물 순매수 지속 여부, 10년물 5%대 및 Fed 선물 경로를 확인한다. 12/25 한미 주식시장은 성탄절 휴장이다.\n\n기존 보고서를 수정하지 않는다. 본 보고서의 정책 사실은 발표·보도와 시행을 구분했다.",
+    "sources": [
+      {
+        "label": "Reuters 미중 무역휴전 연장",
+        "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+      },
+      {
+        "label": "Reuters 대통령 반도체 법안 서명 의향",
+        "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+      },
+      {
+        "label": "미 재무부 일별 CMT",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=28&type=daily_treasury_yield_curve"
+      },
+      {
+        "label": "Reuters 12/24 미국 조기장 마감",
+        "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+      },
+      {
+        "label": "Reuters 12/23 미국 마감",
+        "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      },
+      {
+        "label": "Reuters Fed 경로 12/23",
+        "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/"
+      },
+      {
+        "label": "Reuters 12/24 외환 및 Fed 경로",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
+      },
+      {
+        "label": "연합뉴스 한국 증시·수급·환율",
+        "url": "https://www.yna.co.kr/view/AKR20261224123251008"
+      },
+      {
+        "label": "SOX 일별 종가 보조 자료",
+        "url": "https://www.investing.com/indices/phlx-semiconductor-historical-data"
+      },
+      {
+        "label": "Nasdaq SOX 공식 지수 이력",
+        "url": "https://beta.indexes.nasdaq.com/Index/History/SOX"
+      }
+    ],
+    "createdAt": "2026-12-24T20:31:18.099Z",
+    "updatedAt": "2026-12-24T20:31:18.099Z"
   }
 ]
