@@ -18219,5 +18219,388 @@
       "미 연준 다음 FOMC 미국 현지 2027/1/26~27 예정. https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     ],
     "updatedAt": "2026-12-24T22:31:36.486Z"
+  },
+  {
+    "date": "2026-12-26",
+    "session": "미국 현지 12/25 성탄절 휴장 · 주말 브리핑 · 직전 미국장 2026-12-24 단축 정규장(13:00 ET) · 작성 2026-12-26 07:32 KST",
+    "summary": "사실. 미국 증시는 현지 12/25 성탄절에 휴장했습니다. 직전 12/24 단축장 마감은 S&P 500 +0.71%, 나스닥 +0.63%, 다우 +0.86%, SOX −0.90%입니다. 통신서비스가 강했고 반도체는 하락했습니다. 같은 날 VIX 14.82(−5.48%), 미 재무부 10년물 5.04%(+1bp), COMEX 금 12월물은 3,631.10 USD/트로이온스(+0.79%)에 결제됐습니다. 중국 외교부는 12/25 첨단 칩 수출통제 법안에 대응하겠다는 입장을 재확인했습니다. 대통령 서명과 중국의 구체적 대응 조치는 작성 시점에 확인되지 않았습니다. 해석. 재개장 후에는 반도체가 지수와의 수익률 격차를 좁히는지, 칩 규제 후속 발표에 금리와 관련 종목이 어떻게 반응하는지 확인합니다. 다음 미국 정규장은 12/28 23:30 KST에 시작합니다.",
+    "archiveHighlights": [
+      "성탄절·주말 휴장 · 12/24 단축장 상승 · S&P 500 +0.71% · SOX −0.90%",
+      "중국, 미 첨단 칩 규제 대응 경고 재확인 · 미 대통령 서명 미확인"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change": "+0.71%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "25,187.15",
+        "change": "+0.63%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,539.15",
+        "change": "+0.86%"
+      },
+      {
+        "name": "VIX",
+        "value": "14.82",
+        "change": "−5.48% · (12/24)"
+      },
+      {
+        "name": "미국채 10년",
+        "value": "5.04%",
+        "change": "+1bp · (12/24)"
+      },
+      {
+        "name": "반도체 (SOX)",
+        "value": "9,743.25",
+        "change": "−0.90% · (12/24)"
+      },
+      {
+        "name": "금 선물 (COMEX 12월물)",
+        "value": "$3,631.10",
+        "change": "+0.79% · (12/24 결제)"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "3대 지수 상승 · 반도체는 하락",
+        "highlight": {
+          "title": "12/24 단축장 마감",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "+0.71%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "+0.63%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "+0.86%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−0.90%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/24 AP·Reuters 마감 보도 및 Nasdaq GIDS 계열 종가 · 전 거래일 대비."
+        },
+        "summary": "S&P 500 7,430.93, 나스닥 25,187.15, 다우 50,539.15로 마감했습니다. Reuters에 따르면 S&P 500 통신서비스 하위 지수는 약 1.2% 상승했습니다.",
+        "changed": "SOX는 12/23 +1.75%에서 −0.90%로 돌아섰습니다. VIX는 15.68에서 14.82로 내렸습니다.",
+        "impact": "해석. 대형 통신서비스주 강세와 반도체 약세가 공존했습니다. 단축장 거래량은 평소와 비교할 때 거래시간 차이를 함께 고려합니다.",
+        "follow": "연휴 후 정규장에서 SOX와 S&P 500 상대수익률, 거래량을 봅니다.",
+        "analysis": "통신서비스 하위 지수·변동성 자료. https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/ https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927 https://finance.yahoo.com/quote/%5ESOX/history/ https://www.cboe.com/data/quotes/_vix/options",
+        "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+        "sourceName": "AP · 12/24 정규장 지수 마감"
+      },
+      {
+        "category": "정책·통상",
+        "title": "중국, 미국 첨단 칩 규제에 대응 경고 재확인",
+        "highlight": {
+          "title": "S.6088과 중국 대응",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "미 의회 통과",
+              "value": "완료",
+              "status": "done"
+            },
+            {
+              "label": "트럼프 서명 발언",
+              "value": "12/24",
+              "status": "done"
+            },
+            {
+              "label": "중국 외교부 경고",
+              "value": "12/25 재확인",
+              "status": "current"
+            },
+            {
+              "label": "실제 서명·대응 조치",
+              "value": "공식 확인 전",
+              "status": "pending"
+            }
+          ],
+          "note": "12/25 중국 외교부 정례 브리핑·Reuters 보도 및 미 정부출판국 의결본 · 실제 서명과 대응 조치 미확인."
+        },
+        "summary": "중국 외교부는 12/25 미국의 첨단 반도체 수출통제 입법 중단을 요구하며 대응 가능성을 재차 밝혔습니다. 트럼프 대통령은 12/24 인터뷰와 이후 발언에서 서명 의사를 표명했습니다.",
+        "changed": "전일 브리핑 이후 중국의 12/25 공식 입장을 확인했습니다. 대통령 서명과 중국의 구체적 조치는 확인되지 않았습니다.",
+        "impact": "해석. 대응 방식에 따라 첨단 칩·장비와 희토류 공급이 받는 영향이 달라질 수 있습니다. 현재까지 확인된 것은 양측 발언과 미 의회 의결본입니다.",
+        "follow": "백악관의 실제 서명 발표, 미 상무부 세부 절차, 중국의 공식 시행 문서를 확인합니다.",
+        "analysis": "미국 대통령 발언·중국 측 입장 보도와 법안 원문. https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/ https://www.fidelity.com/news/article/top-news/202612242322RTRSNEWSCOMBINED_KBN3XT1CQ-OUSBS_1 https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+        "source": "https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261225_12086533.html",
+        "sourceName": "중국 외교부 · 12/25 정례 브리핑"
+      },
+      {
+        "category": "거시·연준",
+        "title": "미국채 10년 5.04% · 2년은 4.85%",
+        "highlight": {
+          "title": "금리와 물가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "미국채 2년",
+              "value": "4.85% · −1bp",
+              "status": "neutral"
+            },
+            {
+              "label": "미국채 10년",
+              "value": "5.04% · +1bp",
+              "status": "neutral"
+            },
+            {
+              "label": "연준 목표금리",
+              "value": "4.00~4.25%",
+              "status": "neutral"
+            },
+            {
+              "label": "11월 근원 PCE",
+              "value": "전년비 +3.4%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/24 미 재무부 고정만기, 12/9 FOMC 결정, 12/23 BEA 물가 발표 · 다음 금리 결정 미확정."
+        },
+        "summary": "미 재무부 고정만기 2년과 10년 수익률은 각각 4.85%, 5.04%였습니다. 현행 연방기금금리 목표 범위는 4.00~4.25%입니다.",
+        "changed": "직전 거래일보다 2년은 1bp 내리고 10년은 1bp 올랐습니다. 직전 BEA 발표에서 11월 근원 PCE 물가는 전년 대비 3.4% 올랐습니다.",
+        "impact": "해석. 변동성 지수의 하락과 장기금리 움직임은 서로 다른 신호입니다. 연휴 이후 금리와 성장주의 반응을 함께 확인합니다.",
+        "follow": "미국 현지 12/30 14:00 ET(12/31 04:00 KST) 12월 FOMC 의사록 공개가 예정돼 있습니다. 다음 정규장에서는 2년·10년 수익률을 확인합니다.",
+        "analysis": "정책금리와 개인소비지출 물가 원문. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026 https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "sourceName": "미 재무부 · 고정만기 수익률"
+      },
+      {
+        "category": "기업·AI",
+        "title": "앤트로픽·업무 소프트웨어 상승",
+        "highlight": {
+          "title": "대표 종목 등락",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "앤트로픽",
+              "value": "+2.71%",
+              "status": "neutral"
+            },
+            {
+              "label": "서비스나우",
+              "value": "+2.79%",
+              "status": "neutral"
+            },
+            {
+              "label": "오라클",
+              "value": "+1.88%",
+              "status": "neutral"
+            }
+          ],
+          "note": "12/24 Reuters와 미국 단축장 종가 · 개별 종목 수익률."
+        },
+        "summary": "앤트로픽은 157.05달러에 마감했습니다. Reuters는 장 초반 상장 이후 고점을 기록했다고 보도했습니다. 서비스나우와 오라클도 올랐습니다.",
+        "changed": "앤트로픽은 직전 152.91달러에서 157.05달러로 상승했습니다. 회사는 12/21 새 클로드 모델을 공개했습니다.",
+        "impact": "해석. 소프트웨어 대표 종목과 반도체 지수의 수익률이 갈렸습니다. 제품 발표와 주가 상승 사이의 직접 인과는 확인하기 어렵습니다.",
+        "follow": "제품 사용량과 매출에 관한 회사 후속 공시를 확인합니다.",
+        "analysis": "제품 발표와 대표 종목 주가. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?x=1 https://query2.finance.yahoo.com/v8/finance/chart/ANT?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NOW?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=1d&interval=1d",
+        "source": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+        "sourceName": "Reuters · 12/24 기업별 마감"
+      },
+      {
+        "category": "기업·실적",
+        "title": "KB Home 주문 감소 · 주택건설 ETF 상대약세",
+        "highlight": {
+          "title": "주택 경기 점검",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "KB Home 순주문",
+              "value": "1,827채 · −24%",
+              "status": "neutral"
+            },
+            {
+              "label": "KB Home 주가",
+              "value": "+0.78%",
+              "status": "neutral"
+            },
+            {
+              "label": "주택건설 ETF ITB",
+              "value": "+0.40%",
+              "status": "neutral"
+            }
+          ],
+          "note": "KB Home 12/22 장 마감 후 발표와 12/24 단축장 종가 · 순주문은 전년비, 주가는 전 거래일 대비."
+        },
+        "summary": "11/30 종료 분기의 KB Home 순주문은 1,827채로 전년 동기보다 24% 줄었습니다. 발표 이틀 뒤 거래에서 KBH와 업종 대용 ETF ITB는 모두 상승했습니다.",
+        "changed": "ITB는 +0.40%로 S&P 500(+0.71%) 대비 −0.31%p였고, KBH는 +0.78%였습니다.",
+        "impact": "해석. 단기 주가 반등과 기업의 주문 감소를 함께 볼 필요가 있습니다. 업종 수요는 후속 주문·취소율로 확인합니다.",
+        "follow": "1분기 인도·취소율과 모기지 금리를 확인합니다.",
+        "analysis": "시세와 실적 원문. https://query2.finance.yahoo.com/v8/finance/chart/KBH?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ITB?range=1d&interval=1d",
+        "source": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx",
+        "sourceName": "KB Home · 2026회계연도 4분기 실적"
+      },
+      {
+        "category": "원자재",
+        "title": "금 12월물 3,631.10달러 결제",
+        "highlight": {
+          "title": "COMEX 최근월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/24 결제",
+              "value": "$3,631.10",
+              "status": "neutral"
+            },
+            {
+              "label": "12/23 결제",
+              "value": "$3,602.60",
+              "status": "neutral"
+            },
+            {
+              "label": "일간 등락",
+              "value": "+0.79%",
+              "status": "neutral"
+            }
+          ],
+          "note": "CME 12/24 및 Dow Jones 직전 결제 · GCZ26 · USD/트로이온스."
+        },
+        "summary": "COMEX 금 최근월물인 2026년 12월물(GCZ26)은 3,631.10 USD/트로이온스에 결제됐습니다. CME의 12/24 금 단축 결제 기준 시각은 12:30 ET였습니다.",
+        "changed": "동일 계약의 전 거래일 결제값보다 28.50 USD/트로이온스 올랐습니다.",
+        "impact": "해석. 금과 주식이 같은 날 올랐습니다. 금의 다음 방향은 달러·금리와 함께 확인합니다.",
+        "follow": "12월물의 CME 최종 거래일 12/29와 다음 최근월물의 결제 기준을 확인합니다.",
+        "analysis": "직전 결제와 CME 결제 시간·계약 달력. https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf https://www.cmegroup.com/markets/metals/precious/gold/calendar https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
+        "source": "https://www.cmegroup.com/markets/metals/precious/gold/settlements?videoId=6372860283112",
+        "sourceName": "CME · 12/24 금 12월물 공식 결제"
+      },
+      {
+        "category": "거래일정",
+        "title": "성탄절 휴장·주말 · 12/28 정규장 재개",
+        "highlight": {
+          "title": "미국장 거래 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/24 단축장",
+              "value": "13:00 ET 마감",
+              "status": "done"
+            },
+            {
+              "label": "12/25 성탄절",
+              "value": "휴장",
+              "status": "done"
+            },
+            {
+              "label": "12/26~27 주말",
+              "value": "정규장 없음",
+              "status": "current"
+            },
+            {
+              "label": "12/28 재개",
+              "value": "23:30 KST",
+              "status": "pending"
+            }
+          ],
+          "note": "12/26 KST 작성 · NYSE 공식 휴장 및 정규 거래시간."
+        },
+        "summary": "미국 현지 12/25 성탄절에는 NYSE와 Nasdaq이 휴장했습니다. 12/26~27은 주말이며, 지표와 테마는 직전인 12/24 단축장 기준입니다.",
+        "changed": "정규장과 금 결제 비교는 12/24와 앞선 12/23 거래일 사이의 변화입니다. 휴장일 신규 등락은 없습니다.",
+        "impact": "해석. 단축장 방향이 정규 거래시간으로 돌아온 뒤에도 이어지는지 확인할 필요가 있습니다.",
+        "follow": "12/28 정규장 개장과 거래량을 확인합니다.",
+        "analysis": "공식 거래시간과 보도. https://finance.yahoo.com/markets/stocks/articles/stock-market-open-christmas-eve-090903154.html",
+        "source": "https://www.nyse.com/trade/hours-calendars",
+        "sourceName": "NYSE · 연말 거래시간 및 휴장 일정"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "인터넷·통신서비스",
+        "stocks": "META +0.91% · GOOGL +1.21% · NFLX +1.30% · XLC +1.21%",
+        "reason": "세 개별주와 통신서비스 대용 ETF XLC가 상승했습니다. Reuters 집계 S&P 500 통신서비스 하위 지수도 약 1.2% 올랐습니다. 12/24 단축장 종가, 직전 거래일 대비. https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/ https://query2.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=1d&interval=1d"
+      },
+      {
+        "theme": "대형은행·금융",
+        "stocks": "BAC +1.19% · JPM +0.81% · XLF +1.04%",
+        "reason": "BAC·JPM은 개별주, XLF는 금융 대용 ETF입니다. Reuters는 BAC 상승이 은행 하위 지수를 뒷받침했다고 보도했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/ https://query2.finance.yahoo.com/v8/finance/chart/BAC?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/JPM?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLF?range=1d&interval=1d"
+      },
+      {
+        "theme": "생성형 AI·업무 소프트웨어",
+        "stocks": "ANT +2.71% · NOW +2.79% · ORCL +1.88% · CRM +1.87%",
+        "reason": "확인한 네 대표 개별 종목이 동반 상승했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/ https://query2.finance.yahoo.com/v8/finance/chart/ANT?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NOW?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CRM?range=1d&interval=1d"
+      },
+      {
+        "theme": "가상자산 연계주",
+        "stocks": "COIN +3.55% · MSTR +7.31% · HOOD +1.16%",
+        "reason": "세 개별주가 상승했습니다. AP는 같은 날 비트코인의 4만9천 달러 상향 돌파를 보도했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927 https://query2.finance.yahoo.com/v8/finance/chart/COIN?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MSTR?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/HOOD?range=1d&interval=1d"
+      },
+      {
+        "theme": "헬스케어·대형 제약",
+        "stocks": "LLY +1.55% · NVO +0.84% · UNH +1.17% · XLV +0.96%",
+        "reason": "세 개별주와 헬스케어 대용 ETF XLV가 상승했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/LLY?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NVO?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/UNH?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=1d&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "팹리스·AI 칩 일부",
+        "stocks": "MRVL −2.41% · AMD −1.34% · AVGO −0.32%",
+        "reason": "세 대표주는 하락했습니다. 엔비디아는 +0.72%로 상승했고 반도체 지수 SOX는 −0.90%였습니다. 12/24 단축장 종가, 직전 거래일 대비. https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927 https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/ https://finance.yahoo.com/quote/%5ESOX/history/ https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MRVL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d"
+      },
+      {
+        "theme": "반도체 제조장비",
+        "stocks": "ASML −1.50% · AMAT −1.52% · LRCX −1.23% · KLAC −1.40%",
+        "reason": "미국 거래 종가 기준 네 대표주가 모두 하락했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://www.govinfo.gov/app/details/BILLS-119s6088enr https://query2.finance.yahoo.com/v8/finance/chart/ASML?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AMAT?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LRCX?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/KLAC?range=1d&interval=1d"
+      },
+      {
+        "theme": "메모리·저장장치",
+        "stocks": "MU −1.41% · WDC −0.79% · STX −0.84%",
+        "reason": "세 대표 개별주가 하락했습니다. 테마 등락률은 개별주 수익률과 구분합니다. 12/24 단축장 종가, 직전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/MU?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/WDC?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/STX?range=1d&interval=1d"
+      },
+      {
+        "theme": "주택건설 · 상대약세",
+        "stocks": "KBH +0.78% · DHI +0.19% · LEN −0.25% · ITB +0.40%",
+        "reason": "업종 대용 ETF ITB는 +0.40% 상승했으나 S&P 500(+0.71%) 대비 −0.31%p였습니다. LEN은 하락했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx https://query2.finance.yahoo.com/v8/finance/chart/KBH?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DHI?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LEN?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/ITB?range=1d&interval=1d"
+      },
+      {
+        "theme": "임의소비재 · 상대약세",
+        "stocks": "AMZN +0.35% · TSLA −0.13% · CCL +0.36% · XLY +0.52%",
+        "reason": "업종 대용 ETF XLY는 +0.52% 상승했으나 S&P 500(+0.71%) 대비 −0.19%p였습니다. TSLA는 하락했습니다. 12/24 단축장 종가, 직전 거래일 대비. https://query2.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CCL?range=1d&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XLY?range=1d&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 원익IPS · 한미반도체",
+        "reason": "해석. 미국 메모리·장비주 하락과 수출통제 법안 진행을 함께 확인합니다. 중국 현지 생산과 장비 반입은 시행 규정·허가가 공개될 때 점검할 수 있습니다. https://www.govinfo.gov/app/details/BILLS-119s6088enr https://www.marketscreener.com/news/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat-ce7959dbdb8dff23 https://finance.yahoo.com/quote/%5ESOX/history/ https://www.govinfo.gov/app/details/BILLS-119s6088enr https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261225_12086533.html"
+      },
+      {
+        "theme": "클라우드·기업용 AI",
+        "stocks": "NAVER · 삼성SDS · 더존비즈온",
+        "reason": "해석. 미국 업무 소프트웨어와 생성형 AI 관련주 강세가 국내 주문이나 실적으로 이어지는지는 서비스 계약·이용량에서 따로 확인합니다. https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+      },
+      {
+        "theme": "희토류·영구자석",
+        "stocks": "포스코인터내셔널 · 성림첨단산업(비상장)",
+        "reason": "해석. 무역 휴전 연장과 수출통제 법안의 별도 절차를 감안해 실제 중국향·중국발 허가와 공급 물량을 확인합니다. https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/ https://www.marketscreener.com/news/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat-ce7959dbdb8dff23"
+      },
+      {
+        "theme": "증권·가상자산 연계",
+        "stocks": "카카오페이 · 우리기술투자",
+        "reason": "해석. 미국 연계주 상승은 투자심리 점검 자료입니다. 국내 관련 기업은 수수료·지분 등 직접 노출과 국내 규제 일정을 확인합니다. https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927"
+      }
+    ],
+    "watch": [
+      "미국 성탄절·주말 이후 다음 정규장 12/28 23:30~12/29 06:00 KST. https://www.nyse.com/trade/hours-calendars",
+      "12/31 04:00 KST(미국 12/30 14:00 ET) 12월 FOMC 의사록 공개 예정. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "S.6088 실제 서명 및 중국 대응 시행 여부. https://www.govinfo.gov/app/details/BILLS-119s6088enr https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/ https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261225_12086533.html",
+      "COMEX 금 2026년 12월물(GCZ26) 최종 거래일은 미국 현지 12/29. https://www.cmegroup.com/markets/metals/precious/gold/calendar",
+      "미 연준 다음 FOMC 미국 현지 2027/1/26~27 예정. https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    ],
+    "updatedAt": "2026-12-25T22:32:59.971Z"
   }
 ]
