@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-28",
+  "demo": false,
+  "eyebrow": "미국 거래 재개 전 · 연속거래 시장 점검",
+  "title": "BTC·ETH 소폭 반등,미국 거래 재개 뒤 수급 확인",
+  "summary": "07:33 KST Coinbase 공급자24시간 통계에서 BTC는+0.75%,ETH는+0.33% 반등했지만 XRP는−0.80%로 표본 방향이 갈렸습니다. 미국 최근 정규장·국채·ETF 자료는 여전히12/24입니다. 성탄절 전 ETF 하루 순유입과 주간 누계를 구분하며 재개 뒤 연속성을 확인합니다.",
+  "takeaway": "코인 반등의 폭은 제한적이고 표본은 혼조입니다. 휴장 전 금융지표와ETF를 현재의 새 자금 유입으로 읽지 않습니다.",
+  "metrics": [
+    {
+      "name": "BITCOIN",
+      "symbol": "BTC / USD",
+      "value": "$49,586.98",
+      "change": "+0.75% · 공급자24h · 07:33 KST",
+      "tone": "up",
+      "source": {
+        "title": "Coinbase Exchange · BTC-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+        "asOf": "2026-12-28 07:33:30 KST 수신 · 2026-12-27T22:33:30.386729+00:00 · 공급자 직전24시간 open 49219.96 → last 49586.98 USD · 정확한 창 끝 체결시각 미제공"
+      }
+    },
+    {
+      "name": "ETHEREUM",
+      "symbol": "ETH / USD",
+      "value": "$1,580.00",
+      "change": "+0.33% · 공급자24h · 07:33 KST",
+      "tone": "up",
+      "source": {
+        "title": "Coinbase Exchange · ETH-USD 24h stats",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+        "asOf": "2026-12-28 07:33:30 KST 수신 · 2026-12-27T22:33:30.446972+00:00 · 공급자 직전24시간 open 1574.76 → last 1580 USD · 정확한 창 끝 체결시각 미제공"
+      }
+    },
+    {
+      "name": "NASDAQ COMPOSITE",
+      "symbol": "COMP",
+      "value": "25,187.15",
+      "change": "+0.63% · +158.19p · 12/24 단축장",
+      "tone": "up",
+      "source": {
+        "title": "Nasdaq · Composite official overview",
+        "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+        "asOf": "12/28 07:33 KST 조회 · 최근 미국12/24 13:00 EST(12/25 03:00 KST) 단축장25,187.15,+158.19p,+0.63% · 12/23 대비;Previous Close는 당일값으로 이월돼 계산에 미사용"
+      }
+    },
+    {
+      "name": "US 2Y",
+      "symbol": "UST 2Y",
+      "value": "4.85%",
+      "change": "−1.0bp · 12/24 CMT",
+      "tone": "down",
+      "source": {
+        "title": "US Treasury · Daily Par Yield Curve XML",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "asOf": "12/28 07:34 KST 조회 · 최신12/24 CMT 2년4.85%,10년5.04%;12/23 4.86%,5.03% 대비−1bp,+1bp;12/25 새 행 없음;단축일 정확 호가시각 미확인;체결 종가 아님"
+      }
+    },
+    {
+      "name": "US 10Y",
+      "symbol": "UST 10Y",
+      "value": "5.04%",
+      "change": "+1.0bp · 12/24 CMT",
+      "tone": "up",
+      "source": {
+        "title": "US Treasury · Daily Par Yield Curve XML",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "asOf": "12/28 07:34 KST 조회 · 최신12/24 CMT 2년4.85%,10년5.04%;12/23 4.86%,5.03% 대비−1bp,+1bp;12/25 새 행 없음;단축일 정확 호가시각 미확인;체결 종가 아님"
+      }
+    },
+    {
+      "name": "DOLLAR INDEX",
+      "symbol": "DXY",
+      "value": "106.06",
+      "change": "−0.28% · 12/24 공급자 일별",
+      "tone": "down",
+      "source": {
+        "title": "Investing.com · DXY 일별 CFD",
+        "url": "https://kr.investing.com/indices/usdollar-historical-data",
+        "asOf": "12/28 07:33 KST 조회 · 최신12/24 일별106.06,공급자 표시−0.28%;12/23행106.37;정확 마감시각 미확인;ICE 결제값·롤링24시간 아님"
+      }
+    },
+    {
+      "name": "김치 프리미엄",
+      "symbol": "BTC KRW / USD",
+      "value": "+0.99%",
+      "change": "전일비 미집계 · 12/24 참고환율",
+      "tone": "neutral",
+      "source": {
+        "title": "Upbit · KRW-BTC ticker",
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+        "asOf": "체결2026-12-28 07:33:31.614 KST · 66,691,000KRW;수신07:33:32.553 KST"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "category": "거시 · 미국 재개 전 관측시차",
+      "title": "한국 월요일 아침,미국 최근 정규장은12/24",
+      "highlights": [
+        "나스닥25,187.15 · 12/24 단축장",
+        "2년CMT4.85% · 10년5.04% · DXY일별106.06"
+      ],
+      "fact": "미국12/25 성탄절 휴장과12/26~27 주말 이후 아직 새 정규장이 완료되지 않았습니다. 최신 지수·CMT·DXY 일별은12/24 자료입니다.",
+      "change": "나스닥+0.63%,2년−1bp·10년+1bp,DXY−0.28%는12/23 대비12/24 변화이며 이번24시간 움직임이 아닙니다.",
+      "impact": "해석: 기존 달러 약세·주가 상승 배경과 주말 코인 반응은 다른 관측 창입니다. 확인하지 않은 새 정책·금리 충격을 반등의 고유 원인으로 만들지 않습니다.",
+      "sources": [
+        4,
+        5,
+        6,
+        12
+      ]
+    },
+    {
+      "category": "크립토 · 소폭 반등과 혼조",
+      "title": "BTC·ETH 상승 전환,전 표본 동반 회복은 아냐",
+      "highlights": [
+        "BTC+0.75% · ETH+0.33% · 공급자24h",
+        "SOL+0.40% · XRP−0.80% · 동일 거래소 표본"
+      ],
+      "fact": "07:33 KST 수신 stats에서BTC49,586.98달러,ETH1,580.00달러입니다. ETH 수익률은BTC보다0.41%p 낮습니다.",
+      "change": "직전 실제 발행본의 네 표본 동반 하락에서 세 표본 상승·XRP 하락으로 바뀌었습니다. 수익률 창의 시작·끝은 전일과 다릅니다.",
+      "impact": "해석: 단일 관측 창의 상대수익률 차이는 실제 자금 이동이 아닙니다. 의미 있는 새 섹터 순환은 미확인으로,종목 표본을 알트·스테이블·밈 전체 순위로 확대하지 않습니다.",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "ETF · 하루와 주간의 차이",
+      "title": "12/24 순유입과 휴일 단축주 누계를 함께 보기",
+      "highlights": [
+        "12/24 BTC+281.7백만USD · ETH+36.4백만USD",
+        "12/21~24 합계BTC+7.6백만USD · ETH+16.8백만USD"
+      ],
+      "fact": "Farside 입력완료12/21~24 네 거래일을 합산하면BTC+7.6백만달러,ETH+16.8백만달러입니다. 최신12/24 순액은 직전 확인과 같습니다.",
+      "change": "성탄절 전 마지막 하루의 순유입 규모는 그 주 전체 순유입보다 큽니다. 미국12/25~27에는 새 거래일 집계가 없습니다.",
+      "impact": "해석: 하루 회복을 일주일 내내 지속된 순유입으로 표현하지 않습니다. 거래 재개 뒤 설정·환매가 이어지는지 확인해야 하며 현재 코인 반등과의 직접 인과는 미확인입니다.",
+      "sources": [
+        7,
+        8
+      ]
+    }
+  ],
+  "rotation": null,
+  "spotlight": null,
+  "story": [
+    {
+      "label": "MACRO & POLICY",
+      "title": "재개 전 시장,거시 기준은 최근 거래일",
+      "body": "미국 주식·국채·달러 일별 지표는 성탄절 전 관측을 유지합니다.2년 금리 하락과10년 상승의 조합도12/24 변화입니다. 새로운 미국 정규장 결과가 나오기 전 기존 금융여건을 오늘의 새 변화로 재표기하지 않았습니다.",
+      "note": "출처[4][5][6][12] · 미국 최근 정규장12/24 13:00 EST 단축장"
+    },
+    {
+      "label": "CRYPTO RESPONSE",
+      "title": "작은 반등과 실제 자금의 연속성",
+      "body": "BTC·ETH는 이번 공급자24시간 창에서 상승했지만 표본 전부가 오른 것은 아닙니다. 휴장 전 마지막ETF 순유입은 확인된 과거 수급이며,휴일 단축주 전체로는 훨씬 작은 순유입입니다. 새 섹터 순환과 현재 가격 반등의 고유 원인은 미확인입니다.",
+      "note": "출처[0][1][2][3][7][8] · 상대강도와 실제 설정·환매 구분"
+    }
+  ],
+  "checks": [
+    {
+      "title": "미국 재개 뒤 금융여건",
+      "text": "12/28 미국 정규장과 새CMT가 완료된 뒤 금리·달러·나스닥 방향을 확인합니다. 개장 전 가격을 당일 종가로 만들지 않습니다."
+    },
+    {
+      "title": "ETF 순유입의 연속성",
+      "text": "12/28 실제 설정·환매가 채워진 뒤 하루와 누계를 함께 확인합니다. 휴장일을 새 수급0 또는 추가 순유입으로 집계하지 않습니다."
+    },
+    {
+      "title": "혼조의 해소와 반등 지속성",
+      "text": "BTC·ETH·추가표본 방향이 여러 관측 창에서 확산되는지 점검합니다. 상대수익률만으로 추적된 자금 이동을 주장하지 않습니다."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coinbase Exchange · BTC-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/stats",
+      "asOf": "2026-12-28 07:33:30 KST 수신 · 2026-12-27T22:33:30.386729+00:00 · 공급자 직전24시간 open 49219.96 → last 49586.98 USD · 정확한 창 끝 체결시각 미제공"
+    },
+    {
+      "title": "Coinbase Exchange · ETH-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/stats",
+      "asOf": "2026-12-28 07:33:30 KST 수신 · 2026-12-27T22:33:30.446972+00:00 · 공급자 직전24시간 open 1574.76 → last 1580 USD · 정확한 창 끝 체결시각 미제공"
+    },
+    {
+      "title": "Coinbase Exchange · SOL-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/SOL-USD/stats",
+      "asOf": "2026-12-28 07:33:30 KST 수신 · 2026-12-27T22:33:30.393295+00:00 · 공급자 직전24시간 open 59.93 → last 60.17 USD · 정확한 창 끝 체결시각 미제공"
+    },
+    {
+      "title": "Coinbase Exchange · XRP-USD 24h stats",
+      "url": "https://api.exchange.coinbase.com/products/XRP-USD/stats",
+      "asOf": "2026-12-28 07:33:30 KST 수신 · 2026-12-27T22:33:30.426383+00:00 · 공급자 직전24시간 open 0.8036 → last 0.7972 USD · 정확한 창 끝 체결시각 미제공"
+    },
+    {
+      "title": "Nasdaq · Composite official overview",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+      "asOf": "12/28 07:33 KST 조회 · 최근 미국12/24 13:00 EST(12/25 03:00 KST) 단축장25,187.15,+158.19p,+0.63% · 12/23 대비;Previous Close는 당일값으로 이월돼 계산에 미사용"
+    },
+    {
+      "title": "US Treasury · Daily Par Yield Curve XML",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "asOf": "12/28 07:34 KST 조회 · 최신12/24 CMT 2년4.85%,10년5.04%;12/23 4.86%,5.03% 대비−1bp,+1bp;12/25 새 행 없음;단축일 정확 호가시각 미확인;체결 종가 아님"
+    },
+    {
+      "title": "Investing.com · DXY 일별 CFD",
+      "url": "https://kr.investing.com/indices/usdollar-historical-data",
+      "asOf": "12/28 07:33 KST 조회 · 최신12/24 일별106.06,공급자 표시−0.28%;12/23행106.37;정확 마감시각 미확인;ICE 결제값·롤링24시간 아님"
+    },
+    {
+      "title": "Farside Investors · 미국 BTC ETF flow",
+      "url": "https://farside.co.uk/btc/",
+      "asOf": "12/28 07:33 KST 조회 · 최신12/24 입력완료+281.7백만USD;12/21−216.6,12/22−77.3,12/23+19.8백만USD;12/21~24 합계+7.6백만USD 직접 합산;12/25~27 휴장·주말"
+    },
+    {
+      "title": "Farside Investors · 미국 ETH ETF flow",
+      "url": "https://farside.co.uk/eth/",
+      "asOf": "12/28 07:33 KST 조회 · 최신12/24 입력완료+36.4백만USD;12/21+26.6,12/22−32.5,12/23−13.7백만USD;12/21~24 합계+16.8백만USD 직접 합산;새 거래일 집계 없음"
+    },
+    {
+      "title": "Upbit · KRW-BTC ticker",
+      "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC",
+      "asOf": "체결2026-12-28 07:33:31.614 KST · 66,691,000KRW;수신07:33:32.553 KST"
+    },
+    {
+      "title": "Coinbase Exchange · BTC-USD ticker",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "asOf": "체결2026-12-28 07:33:29.846623947 KST · 49,477.50USD;수신07:33:30.427 KST;USD 현물"
+    },
+    {
+      "title": "Frankfurter · USD/KRW 일별 참고환율",
+      "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+      "asOf": "2026-12-24 기준1USD=1,334.75KRW;수신12/28 07:33:31.410 KST;주말 이후 최신 기준환율의 참고값,실시간 아님"
+    },
+    {
+      "title": "Nasdaq · Holiday Trading Hours",
+      "url": "https://www.nasdaq.com/holiday-trading-hours",
+      "asOf": "12/28 조회 · 12/24 13:00 ET 단축장;12/25 성탄절 휴장;12/26~27 주말;한국12/28 아침은 미국12/27 일요일 저녁"
+    }
+  ],
+  "publishedAt": "2026-12-27T22:35:18.723556+00:00",
+  "dataNote": "관측일2026-12-28 KST. 코인 네 표본은07:33:30 KST 수신 Coinbase USD stats의(last/open−1)×100,공급자 직전24시간 기준이며 정확한 창 끝 체결시각은 미제공입니다. 미국12/25 성탄절 휴장·12/26~27 주말,한국12/28 아침은 미국12/27 저녁이므로 최근 완료 정규장은12/24 13:00 EST(12/25 03:00 KST) 단축장입니다. 지수·CMT·DXY 변화는12/23 대비12/24 변화이며 직전 발행본 대비 새 거래일 변화가 아닙니다. CMT는체결 종가 아님·단축일 정확 호가시각 미확인. DXY는12/24 일별CFD106.06,공급자 표시−0.28%,정확 마감시각 미확인·롤링24시간 및ICE결제값 아님. 김치 프리미엄=66,691,000KRW/(49,477.50USD×1,334.75KRW/USD)−1=+0.99%: 국내체결07:33:31.614·해외USD체결07:33:29.846623947 KST,환율12/24 일별 기준. 주말 이후 최신 기준환율의 참고값이며 실시간 환율이 아닙니다. BTC 상단stats와김프용ticker는 별도 응답입니다. 전일 동일 기준값이 없어 전일비 미집계,과거 역산·자동 매매 판단 없음. ETF 최신거래일12/24;12/21~24 합계는 각 일별 순액 직접 합산,BTC−216.6−77.3+19.8+281.7=+7.6백만USD,ETH26.6−32.5−13.7+36.4=+16.8백만USD입니다.",
+  "limitations": [
+    "네 종목 표본은 시장 전체 섹터 순위나 추적된 자금 이동이 아닙니다.",
+    "Coinbase stats 창 끝 체결시각·DXY 일별 마감시각·단축일CMT 정확 호가시각은 미확인입니다.",
+    "Nasdaq Previous Close는 당일값으로 이월돼 차감에 미사용;공식12/24 표시변화+158.19p·+0.63%를 사용했습니다.",
+    "현재 코인 반등의 고유 원인·새 정책 발표의 직접 영향은 미확인입니다.",
+    "김프는 단일 국내외 거래소·12/24 참고환율 값으로 서로 다른 시점의 전일 값과 단순 차감하지 않습니다."
+  ]
+}
