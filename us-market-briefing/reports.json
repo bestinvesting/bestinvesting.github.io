@@ -19370,5 +19370,433 @@
       "S.6088의 법률 성립 및 미 상무부 후속 규정, 중국 대응 확인. https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/ https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261225_12086533.html"
     ],
     "updatedAt": "2026-12-27T22:32:04.072Z"
+  },
+  {
+    "date": "2026-12-29",
+    "session": "미국장 2026-12-28 정규장 종가(16:00 ET) · 작성 2026-12-29 07:33 KST",
+    "summary": "사실. 12월 28일 미국 정규장에서 S&P 500 −0.16%, 나스닥 종합 −0.38%, 다우 −0.11%로 마감했습니다. VIX는 15.43(+4.12%), 미 재무부 10년물은 5.04%(0bp)였습니다. 반도체지수 SOX는 +0.84%였고 장비주가 강한 가운데 마이크론은 −1.81%였습니다. 미국의 쿠바 공습 소식 이후 여행주가 하락했습니다. 금은 COMEX 최근월물인 2026년 12월물(GCZ26) 결제값 기준 3,588.20 USD/트로이온스(−1.18%)였습니다. 일간 변화는 직전 거래일인 12/24 대비입니다. 해석. 반도체 내 수익률 격차가 커서 SOX 반등을 국내 메모리 전반의 신호로 보기 어렵습니다. 미국 수출통제 법안의 입법 상태와 적용 품목, 한국시간 12/31 04:00 연준 의사록이 다음 확인 지점입니다. 테마는 확인된 ETF 또는 대표주 종가로 선별했으며 배열 순서는 수익률 순위가 아닙니다. https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/ https://ph.investing.com/indices/phlx-semiconductor-historical-data https://nz.finance.yahoo.com/quote/%5EVIX/history/ https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+Z26&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "archiveHighlights": [
+      "3대 지수 약세 · 나스닥 −0.38% · SOX +0.84%",
+      "쿠바 긴장에 여행주 하락 · 카니발 −1.93%",
+      "미국 AI칩 수출통제 법안 · 트럼프 무서명 성립 허용 방침"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,418.97",
+        "change": "−0.16%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "25,090.63",
+        "change": "−0.38%"
+      },
+      {
+        "name": "DOW",
+        "value": "50,481.92",
+        "change": "−0.11%"
+      },
+      {
+        "name": "VIX",
+        "value": "15.43",
+        "change": "+4.12%"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "5.04%",
+        "change": "0bp"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,825.0",
+        "change": "+0.84%"
+      },
+      {
+        "name": "금 선물 (COMEX 2026년 12월물 GCZ26)",
+        "value": "3,588.20 USD/트로이온스",
+        "change": "−1.18%"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "대형 기술주 하락 속 반도체 장비주 반등",
+        "highlight": {
+          "title": "지수·반도체 수익률",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−0.16%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−0.38%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "+0.84%",
+              "status": "neutral"
+            },
+            {
+              "label": "마이크론",
+              "value": "−1.81%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-28 정규장 종가 · AP와 Investing.com 및 Yahoo Finance 시장 자료 · 12/24 대비."
+        },
+        "summary": "세 지수가 하락했고 SOX는 상승했습니다. ASML +4.28%, 램리서치 +3.84%와 달리 마이크론은 −1.81%였습니다.",
+        "changed": "SOX는 직전 12/24의 하락에서 상승 전환했습니다. VIX는 14.82에서 15.43으로 0.61포인트 올랐습니다.",
+        "impact": "해석. 장비주와 메모리주의 주가가 엇갈려 같은 반도체 업종 내에서도 노출에 따라 국내 파급이 다를 수 있습니다.",
+        "follow": "12/29 뉴욕 정규장에서 장비주 강세가 메모리와 파운드리까지 확산되는지 확인합니다.",
+        "analysis": "SOX는 지수, 마이크론·ASML·램리서치는 개별주입니다. SOX는 마감 자료에 공통으로 확인되는 소수점 한 자리까지 표시했습니다. https://ph.investing.com/indices/phlx-semiconductor-historical-data https://nz.finance.yahoo.com/quote/%5EVIX/history/ https://finance.yahoo.com/quote/MU/history/ https://finance.yahoo.com/quote/ASML/history/ https://finance.yahoo.com/quote/LRCX/history/",
+        "source": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+        "sourceName": "AP · 12/28 정규장 지수 마감"
+      },
+      {
+        "category": "거시·금리",
+        "title": "연준 의사록 공개 앞두고 10년물 5.04%",
+        "highlight": {
+          "title": "금리와 의사록",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/9 금리 결정",
+              "value": "+25bp",
+              "status": "done"
+            },
+            {
+              "label": "현 목표 범위",
+              "value": "4.00–4.25%",
+              "status": "current"
+            },
+            {
+              "label": "미 국채 10년",
+              "value": "5.04% · 0bp",
+              "status": "current"
+            },
+            {
+              "label": "FOMC 의사록",
+              "value": "12/31 04:00 KST 예정",
+              "status": "pending"
+            }
+          ],
+          "note": "2026-12-28 기준 · 연준 결정문·공식 일정, 미 재무부 10년 일일 수익률 · 의사록 내용은 공개 전."
+        },
+        "summary": "연준은 12/9 금리를 25bp 올렸습니다. 12/28 미 재무부 10년 일일 수익률은 5.04%, 2년은 4.85%였습니다. 의사록은 12/31 04:00 KST에 공개될 예정입니다.",
+        "changed": "미 재무부 2년·10년 수익률은 모두 12/24와 같았습니다.",
+        "impact": "해석. 의사록에서 추가 인상 조건이 얼마나 구체적인지가 고평가 성장주에 중요합니다.",
+        "follow": "정책 판단을 바꿀 수 있는 물가·고용 조건과 공개 직후 국채 수익률을 확인합니다.",
+        "analysis": "금리 변화는 동일한 미 재무부 일일 수익률로 비교했습니다. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "sourceName": "연준 · 12월 공식 일정"
+      },
+      {
+        "category": "거시·금리",
+        "title": "텍사스 제조업 생산·신규주문 개선",
+        "highlight": {
+          "title": "댈러스 연은 제조업 조사",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "생산지수",
+              "value": "+20.2",
+              "status": "neutral"
+            },
+            {
+              "label": "신규주문",
+              "value": "+5.1",
+              "status": "neutral"
+            },
+            {
+              "label": "일반 경기",
+              "value": "−1.9",
+              "status": "neutral"
+            },
+            {
+              "label": "원재료 가격",
+              "value": "+45.8",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-28 발표 · 댈러스 연은 공식 지역 설문 · 지수 단위는 확산지수 포인트."
+        },
+        "summary": "12월 텍사스 제조업 생산지수는 +20.2, 신규주문은 +5.1이었습니다. 일반 경기지수는 −1.9였습니다.",
+        "changed": "신규주문은 −1.0에서 +5.1, 원재료 가격지수는 +41.7에서 +45.8로 올랐습니다.",
+        "impact": "해석. 지역 주문 개선과 원가 압력이 동시에 나타났습니다. 미국 제조업 전반으로 확산됐는지는 전국 지표에서 확인할 대목입니다.",
+        "follow": "다음 전국 제조업 지표의 신규주문과 지불가격을 비교합니다.",
+        "analysis": "설문 확산지수이므로 숫자는 생산량이나 원재료 가격의 상승률을 뜻하지 않습니다.",
+        "source": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+        "sourceName": "댈러스 연은 · 12/28 공식 발표"
+      },
+      {
+        "category": "거시·금리",
+        "title": "11월 미국 상품무역 적자 확대",
+        "highlight": {
+          "title": "상품무역 적자 속보",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "10월 비교치",
+              "value": "1,497억 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "11월 속보",
+              "value": "1,627억 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "적자 확대",
+              "value": "+8.7%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-28 발표 · 미 인구조사국 속보 · 11월 수치는 후속 발표에서 수정 가능."
+        },
+        "summary": "미국 11월 상품무역 적자 속보는 1,627억 달러였습니다.",
+        "changed": "같은 발표에 실린 10월 비교치 1,497억 달러보다 130억 달러 늘었습니다.",
+        "impact": "해석. 수입과 재고의 조합을 확인해야 성장률과 기업 주문에 주는 시사점을 구분할 수 있습니다.",
+        "follow": "후속 무역 통계에서 수출입 구성과 속보치 수정 여부를 점검합니다.",
+        "analysis": "상품 부문의 속보 기준입니다. 서비스 교역과 GDP 순수출에는 각 통계의 공표치가 따로 있습니다.",
+        "source": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+        "sourceName": "미 인구조사국 · 12/28 상품무역 및 재고 속보"
+      },
+      {
+        "category": "정책",
+        "title": "대중국 첨단 반도체 수출통제 법안 진행",
+        "highlight": {
+          "title": "S.6088 입법 단계",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "대통령 송부",
+              "value": "12/21 완료",
+              "status": "done"
+            },
+            {
+              "label": "대통령 방침",
+              "value": "12/27 무서명 성립 허용 표명",
+              "status": "current"
+            },
+            {
+              "label": "법률 성립·집행 세칙",
+              "value": "미확정",
+              "status": "pending"
+            }
+          ],
+          "note": "2026-12-28 미국 기준 · 의회 법안 이력·GovInfo 원문·Reuters 보도 · 법률 성립·집행 세칙 확인 전."
+        },
+        "summary": "대통령에게 송부된 S.6088은 일정 범위의 집적회로 거래에 수출 허가를 요구하는 내용을 담고 있습니다. 트럼프 대통령은 현지 12/27 서명 없이 법률이 되도록 두겠다는 방침을 밝혔습니다.",
+        "changed": "12/24 서명 의사에서 12/27 무서명 방침으로 바뀌었습니다. 작성 시점 의회 기록의 마지막 조치는 12/21 대통령 송부입니다.",
+        "impact": "해석. 국내 반도체에는 적용 사양, 예외와 유예기간에 따라 영향이 달라질 수 있습니다.",
+        "follow": "의회 공식 기록과 미 상무부 BIS 후속 공지에서 법률 성립, 대상 제품과 라이선스 범위를 확인합니다.",
+        "analysis": "보도에 나온 중국의 희토류 대응 검토는 공식 시행과 구분합니다. https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+        "source": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+        "sourceName": "GovInfo · 의회 송부 법안 원문"
+      },
+      {
+        "category": "기업·실적",
+        "title": "카리브해 긴장에 여행주 하락",
+        "highlight": {
+          "title": "크루즈·항공 종가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "카니발",
+              "value": "−1.93%",
+              "status": "neutral"
+            },
+            {
+              "label": "로열캐리비언",
+              "value": "−2.3%",
+              "status": "neutral"
+            },
+            {
+              "label": "노르웨이지안",
+              "value": "−3.0%",
+              "status": "neutral"
+            },
+            {
+              "label": "항공 ETF JETS",
+              "value": "−0.99%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-28 정규장 종가 · AP 보도와 Yahoo Finance 종가 · 개별주 및 ETF 수익률."
+        },
+        "summary": "미국의 쿠바 공습 소식 이후 크루즈와 항공 대표주가 떨어졌습니다. 아메리칸항공은 쿠바를 오가는 24편을 취소했다고 밝혔습니다.",
+        "changed": "카니발은 12/28 −1.93%였습니다. 직전 12/18 공시한 4분기 매출은 65억 달러, 조정 EPS는 0.24달러였습니다.",
+        "impact": "해석. 주가는 당일 노선 불확실성에 반응했습니다. 실적에 반영될 규모는 여행사·항공사 공지와 회사 전망에서 확인해야 합니다.",
+        "follow": "항공편 재개, 크루즈 일정 변경, 예약 취소율 및 회사의 전망 수정 여부를 확인합니다.",
+        "analysis": "카니발 실적은 12/18 공개 자료입니다. 주가 변동은 12/28 마감 기준입니다. https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL https://finance.yahoo.com/quote/CCL/history/ https://finance.yahoo.com/quote/JETS/history/",
+        "source": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
+        "sourceName": "AP · 12/28 증시 마감"
+      },
+      {
+        "category": "기업·실적",
+        "title": "Cadeler 유럽 해상풍력 설치 계약 체결",
+        "highlight": {
+          "title": "해상풍력 계약",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "운송·설치 계약",
+              "value": "12/28 체결",
+              "status": "done"
+            },
+            {
+              "label": "예상 계약가",
+              "value": "2억–3억 EUR",
+              "status": "current"
+            },
+            {
+              "label": "고객명",
+              "value": "비공개",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-28 회사 보도자료 · 계약 체결 확인 · 금액은 회사 추정 범위이며 고객명은 비공개."
+        },
+        "summary": "Cadeler(CDLR)는 유럽 해상풍력 기초 구조물 운송·설치 계약을 체결했다고 밝혔습니다.",
+        "changed": "회사가 공시한 신규 계약의 예상 가치는 2억~3억 유로입니다.",
+        "impact": "해석. 설치 서비스 발주 사례입니다. 국내 타워·하부구조물 업체 실적 연결에는 별도 고객 발주 공시가 필요합니다.",
+        "follow": "회사 수주잔고와 실제 착공 및 매출 인식 일정, 국내 공급업체 계약 공시를 확인합니다.",
+        "analysis": "회사가 발표한 계약가 범위와 실적에 인식되는 매출은 시점과 금액이 달라질 수 있습니다.",
+        "source": "https://www.cadeler.com/news/cadeler-secures-significant-foundation-transport-and-installation-contract-with-undisclosed-client",
+        "sourceName": "Cadeler · 12/28 계약 발표"
+      },
+      {
+        "category": "시장구조",
+        "title": "COMEX 금 12월물 결제값 하락",
+        "highlight": {
+          "title": "금 12월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/24 결제",
+              "value": "3,631.10 USD/oz t",
+              "status": "neutral"
+            },
+            {
+              "label": "12/28 결제",
+              "value": "3,588.20 USD/oz t",
+              "status": "neutral"
+            },
+            {
+              "label": "결제값 등락",
+              "value": "−1.18%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-28 뉴욕 결제 · eSignal 계약별 결제값 및 WSJ 최근월물 보도 · USD/트로이온스."
+        },
+        "summary": "COMEX 2026년 12월물(GCZ26) 결제값은 3,588.20달러였습니다. GDX 금광주 ETF는 정규장에서 1.36% 하락했습니다.",
+        "changed": "직전 거래일 동일 계약월 결제값 대비 42.90달러(−1.18%) 내렸습니다.",
+        "impact": "해석. 변동성이 올랐지만 금 결제값은 하락했습니다. 달러와 금리 기대의 변화를 함께 볼 필요가 있습니다.",
+        "follow": "12/29 현지 12월물 거래 종료 일정과 차근월물로 넘어갈 때 계약월 변경을 확인합니다.",
+        "analysis": "선물은 GCZ26 결제값, GDX는 ETF 종가입니다. https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c https://www.cmegroup.com/markets/metals/precious/gold/calendar https://finance.yahoo.com/quote/GDX/history/",
+        "source": "https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+Z26&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund",
+        "sourceName": "eSignal · 12/28 GCZ26 결제 데이터"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "반도체 제조장비",
+        "stocks": "ASML +4.28% · LRCX +3.84% · KLAC +2.28% · AMAT +2.17%",
+        "reason": "12/28 대표 개별주가 동반 상승했습니다. SOX 지수도 +0.84%였습니다. 해석. 장비주 매수세가 강했으며 타 반도체 세부 업종으로의 확산은 확인이 필요합니다. https://ph.investing.com/indices/phlx-semiconductor-historical-data https://finance.yahoo.com/quote/ASML/history/ https://finance.yahoo.com/quote/LRCX/history/ https://finance.yahoo.com/quote/KLAC/history/ https://finance.yahoo.com/quote/AMAT/history/"
+      },
+      {
+        "theme": "AI 네트워크·맞춤형 칩",
+        "stocks": "AVGO +1.44% · MRVL +0.81% · LITE +0.19%",
+        "reason": "12/28 대표 개별주가 상승했습니다. 해석. 네트워크와 광통신 수요에 대한 기대가 이어지는지는 고객사 투자·주문 공시에서 확인할 수 있습니다. https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/ https://finance.yahoo.com/quote/AVGO/history/ https://finance.yahoo.com/quote/MRVL/history/ https://finance.yahoo.com/quote/LITE/history/"
+      },
+      {
+        "theme": "대형 에너지",
+        "stocks": "XLE ETF +0.35% · CVX +1.66% · XOM +0.77% · COP +1.02%",
+        "reason": "12/28 ETF 종가 수익률은 S&P 500(−0.16%) 대비 +0.52%p입니다. 대형 에너지 대표주가 함께 올랐지만, 미 탐사·생산 대용 ETF XOP는 −0.32%였습니다. 해석. 같은 에너지 안에서도 대형주 중심의 강세였습니다. https://finance.yahoo.com/quote/XLE/history/ https://finance.yahoo.com/quote/XOP/history/ https://finance.yahoo.com/quote/CVX/history/ https://finance.yahoo.com/quote/XOM/history/ https://finance.yahoo.com/quote/COP/history/"
+      },
+      {
+        "theme": "필수소비재",
+        "stocks": "XLP ETF +0.31% · KO +0.84% · PG −0.65% · WMT −0.30%",
+        "reason": "12/28 ETF 종가 수익률은 S&P 500(−0.16%) 대비 +0.48%p입니다. 업종 대용 ETF는 상승했습니다. 코카콜라는 올랐고 P&G와 월마트는 하락했습니다. 해석. 업종 내 종목별 차이가 커 일부 대표주 강세로 봅니다. https://finance.yahoo.com/quote/XLP/history/ https://finance.yahoo.com/quote/KO/history/ https://finance.yahoo.com/quote/PG/history/ https://finance.yahoo.com/quote/WMT/history/"
+      },
+      {
+        "theme": "비중국 희토류 공급망",
+        "stocks": "CRML +19.39% · USAR +13.13% · MP +1.28%",
+        "reason": "12/28 대표 개별주 수익률입니다. Reuters는 대중 수출통제와 중국의 희토류 대응 검토 보도 이후 관련 주식이 올랐다고 전했습니다. 중국의 새 조치 시행은 확인 전입니다. https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/ https://finance.yahoo.com/quote/CRML/history/ https://finance.yahoo.com/quote/USAR/history/ https://finance.yahoo.com/quote/MP/history/"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "인터넷·통신서비스",
+        "stocks": "XLC ETF −0.87% · META −1.06% · GOOGL −0.94% · NFLX −1.51%",
+        "reason": "12/28 ETF 종가 수익률은 S&P 500(−0.16%) 대비 −0.71%p입니다. 대표주도 함께 하락했습니다. 해석. 대형 플랫폼 약세가 나스닥 종합의 낙폭과 함께 나타났습니다. https://finance.yahoo.com/quote/XLC/history/ https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe https://finance.yahoo.com/quote/META/history/ https://finance.yahoo.com/quote/GOOGL/history/ https://finance.yahoo.com/quote/NFLX/history/"
+      },
+      {
+        "theme": "크루즈",
+        "stocks": "CCL −1.93% · RCL −2.3% · NCLH −3.0%",
+        "reason": "12/28 대표 개별주 종가입니다. 쿠바 관련 긴장 이후 카리브해 여행 일정이 차질을 빚을 수 있다는 우려가 보도됐습니다. https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+      },
+      {
+        "theme": "항공",
+        "stocks": "JETS ETF −0.99% · AAL −0.57% · DAL −0.80% · UAL −0.18%",
+        "reason": "12/28 ETF 종가 수익률은 S&P 500(−0.16%) 대비 −0.83%p입니다. 항공 ETF와 대표 항공주가 모두 하락했습니다. 아메리칸항공의 쿠바 노선 취소가 보도됐습니다. https://finance.yahoo.com/quote/JETS/history/ https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL https://finance.yahoo.com/quote/AAL/history/ https://finance.yahoo.com/quote/DAL/history/ https://finance.yahoo.com/quote/UAL/history/"
+      },
+      {
+        "theme": "가상자산 거래·보유주",
+        "stocks": "COIN −3.58% · MSTR −3.49%",
+        "reason": "12/28 대표 개별주 종가입니다. Reuters는 비트코인 약세와 함께 관련 주식이 하락했다고 전했습니다. https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/ https://finance.yahoo.com/quote/COIN/history/ https://finance.yahoo.com/quote/MSTR/history/"
+      },
+      {
+        "theme": "금광주",
+        "stocks": "GDX ETF −1.36% · AEM −0.91% · NEM −0.65%",
+        "reason": "12/28 ETF 종가 수익률은 S&P 500(−0.16%) 대비 −1.20%p입니다. ETF와 대표 금광주가 모두 하락했습니다. COMEX 12월물 금의 결제값 변화는 −1.18%였습니다. https://finance.yahoo.com/quote/GDX/history/ https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+Z26&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund https://finance.yahoo.com/quote/AEM/history/ https://finance.yahoo.com/quote/NEM/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·HBM",
+        "stocks": "삼성전자 · SK하이닉스",
+        "reason": "해석. SOX 상승과 마이크론 하락이 공존했습니다. 국내 대형 메모리의 반응은 HBM 주문과 고객 노출, 수출 허가 범위에 따라 달라질 수 있습니다. https://finance.yahoo.com/quote/MU/history/ https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+      },
+      {
+        "theme": "반도체 공정 장비",
+        "stocks": "주성엔지니어링 · 원익IPS",
+        "reason": "해석. 미국 장비주 상승은 비교 지표입니다. 국내는 메모리·파운드리 설비투자와 중국 매출 비중을 함께 확인합니다. https://finance.yahoo.com/quote/LRCX/history/ https://finance.yahoo.com/quote/AMAT/history/ https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+      },
+      {
+        "theme": "데이터센터 기판·광통신",
+        "stocks": "삼성전기 · 이수페타시스 · 오이솔루션",
+        "reason": "해석. 맞춤형 칩과 네트워크 업체 강세가 국내 공급망에 연결되는지는 고객사 투자 집행과 업체별 수주로 확인합니다. https://finance.yahoo.com/quote/AVGO/history/ https://finance.yahoo.com/quote/MRVL/history/ https://finance.yahoo.com/quote/LITE/history/"
+      },
+      {
+        "theme": "항공·여행",
+        "stocks": "대한항공 · 제주항공 · 하나투어",
+        "reason": "해석. 카리브해 노선 차질의 국내 직접 노출은 확인되지 않았습니다. 국제선 예약과 유가·원달러가 국내 항공·여행에 미치는 영향을 각각 점검합니다. https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+      },
+      {
+        "theme": "희토류·영구자석 공급망",
+        "stocks": "성림첨단산업 등 국내 영구자석 공급망 · 현대모비스",
+        "reason": "해석. 비중국 조달처 확대는 공급 안정에 영향을 줄 수 있지만 자석 원가 변화는 수요 업체에 별도 변수입니다. 중국 공식 조치와 대체 조달 계약을 확인합니다. https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      },
+      {
+        "theme": "해상풍력 하부구조물·타워",
+        "stocks": "SK오션플랜트 · 씨에스윈드",
+        "reason": "해석. 유럽 설치 계약과 국내 공급사 수주 사이에는 별도 발주가 필요합니다. 사업별 발주 일정과 국내 회사의 계약 공시를 점검합니다. https://www.cadeler.com/news/cadeler-secures-significant-foundation-transport-and-installation-contract-with-undisclosed-client"
+      }
+    ],
+    "watch": [
+      "12/29 23:00 KST 미국 케이스실러 주택가격지수 발표 예정. https://fred.stlouisfed.org/releases/calendar?ob=rd&od=desc&rid=199&ve=2026-12-31&view=week&vs=2026-01-01",
+      "12/29 23:30~12/30 06:00 KST 다음 미국 주식 정규장(12/29 현지). https://www.nyse.com/trade/hours-calendars",
+      "12/29 미국 현지 COMEX 금 12월물(GCZ26) 거래 종료 예정. 후속 비교에서는 계약월과 각 계약의 결제값을 명시합니다. https://www.cmegroup.com/markets/metals/precious/gold/calendar",
+      "12/31 04:00 KST 12/8~9 FOMC 의사록 공개 예정. https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "미국 현지 2027/01/01 신정으로 NYSE 휴장. 이후 정규장은 현지 01/04, KST 01/04 23:30 재개 예정. https://www.nyse.com/trade/hours-calendars",
+      "S.6088 법률 성립 여부와 BIS 집행 공지를 확인합니다. https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+    ],
+    "updatedAt": "2026-12-28T22:33:40.478Z"
   }
 ]
