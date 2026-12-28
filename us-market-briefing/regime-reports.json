@@ -1597,5 +1597,70 @@
     ],
     "createdAt": "2026-12-24T20:31:18.099Z",
     "updatedAt": "2026-12-24T20:31:18.099Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261229-0529-kst-cuba-chip-flow",
+    "date": "2026-12-29",
+    "title": "워시 이후 시장 추적 — 2026년 12월 29일 지정학 위험 추가·한국 수급과 반도체 괴리",
+    "summary": "고금리·하방 위험 경계 유지. 미국의 쿠바 군사행동과 반도체 규제 법률 성립 전망으로 위험 프리미엄 확대 가능성. 한국 외국인·기관 동반 매수에도 반도체 약세가 심화돼 수급 방어력의 한계 확인.",
+    "asOf": "2026-12-29 05:29 KST 작성·관측 기준(미국 12/28 15:29 ET 이전 장중, 한국 12/28 정규장 및 15:30 환율; 일부 파생 수급은 장 종료 후 보조 집계).",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 29일\n\n**판정: 고금리·하방 위험 경계 유지, 지정학 위험 추가 및 국내 수급 완충력 약화.** 12월 25일 저장 보고서 대비 새로운 판단 근거는 미국의 쿠바 군사행동과 달러 강세, 미국의 반도체 수출규제에 대한 대통령의 입장 변경, 한국 외국인·기관 동반 순매수에도 반도체 대형주가 지수보다 크게 하락한 점이다. 금리 경로 자체의 급변은 확인되지 않았다.\n\n## 이전 대비 주요 관측\n\n| 지표 | 12/24 직전 기록 | 12/28 관측 |\n|---|---:|---:|\n| 미국 2년물 | 4.85% CMT | 약 4.85% 시장 호가 |\n| 미국 10년물 | 5.04% CMT | 약 5.02~5.03% 시장 호가 |\n| Fed 1월 인상 기대 | 인상 우세 | 83% (Reuters), 다른 보도 85%; 우세 유지 |\n| S&P 500 | +0.71% | -0.23% 장중 |\n| Nasdaq | +0.63% | -0.55% 장중 |\n| Dow | +0.86% | -0.02% 장중 |\n| SOX | -0.90% | 약 -1% 장중(공급자 페이지 관측 시각 차이) |\n| KOSPI | 5,246.43 (+0.44%) | 5,139.09 (-2.05%) |\n| KOSDAQ | 737.23 (-0.45%) | 737.70 (+0.06%) |\n| 삼성전자 | +1.60% | 178,700원 (-2.72%) |\n| SK하이닉스 | +0.08% | 1,134,000원 (-3.74%) |\n| 외국인 KOSPI 현물 | -3,930억원 | +5,503억원(후속 언론 집계) |\n| 기관 KOSPI 현물 | +15,442억원 | +17,013억원(후속 언론 집계) |\n| 외국인 KOSPI200 선물 | -2,470억원 | +1,214계약(보조 집계, 미니 -6,441계약 별도) |\n| 달러/원 15:30 | 1,335.4원(기존 기록) | 1,335.8원(언론 보도 전일 대비 +1.7원) |\n\n미국은 정규장 마감 전이므로 확정 종가가 아니다. [미국 주가지수](https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/), [국채 시장 호가](https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180), [Fed 기대](https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/), [SOX](https://indexes.nasdaq.com/index/Overview/SOX) 참조. 12/28 공식 CMT 원표의 수치가 조회되지 않아 직전 CMT와 장중 호가를 구분했다. SOX 공급자 페이지별 값은 -1.12%, -0.85%, -0.02%로 달라 정확한 동시점 상대수익률 및 확정치는 보류한다. 12/28 한국 주간 환율 보도의 전일 기준은 1,334.1원으로 기존 기록의 1,335.4원과 불일치해 차분 계산은 유보한다. [한국 후속 수급](https://www.hankyung.com/article/2026122860626), [초기 집계](https://www.newspim.com/news/view/20261228000911), [선물 보조 자료](https://longnshort.kr/blog/20261228_EQD_4), [주가·환율](https://www.ytn.co.kr/_ln/0102_202612281539242711) 참조.\n\n## 구조적 변화: 확인된 사실과 해석\n\n1. **미국 반도체 규제와 무역휴전의 분리 심화.** 대통령은 12/27 법안에 서명하지 않되 법률이 되도록 하겠다고 밝혀 기존 서명 의향을 바꿨다. 거부권 행사가 아닌 만큼 규제 철회로 해석할 근거는 없다. 첨단 칩 추적과 동맹국 장비 수출통제의 구체적 시행 범위, 중국 보복 여부는 미확정이다. [Reuters 정책 보도](https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/).\n2. **새 지정학 위험.** 12/28 미국의 쿠바 군사행동 이후 위험선호가 약해지고 달러지수가 106.40으로 약 0.25% 상승한 장중 관측이 나왔다. 다만 국채금리는 큰 폭으로 하락하지 않았고 유가 역시 지속적인 급등으로 이어지지 않아 전면적인 안전자산 쏠림이나 새로운 물가 충격으로 단정할 수 없다. [Reuters 글로벌 시장](https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/), [AP 시장 보도](https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe).\n3. **한국 수급과 가격의 괴리.** 외국인 현물은 매도에서 매수로 전환했고 기관도 1.7조원가량 순매수했지만 코스피는 2.05% 하락했다. 삼성전자·SK하이닉스는 지수보다 각각 0.67%p, 1.69%p 더 하락했다. 초기 언론 수급은 외국인 +3,483억원·기관 +19,415억원으로 후속치와 차이가 있으나 양 주체 순매수라는 방향은 일치한다. 일반 선물과 미니 선물의 방향이 상반되고 집계 단위도 직전과 달라 외국인의 확정적인 방향 전환으로 보지 않는다. 배당 관련 거래, 종가 집중 및 낮은 연말 유동성의 영향을 분리해야 한다. KRX 원본 확정 투자자별 수급은 미확인.\n4. **통화정책 부담 지속.** Reuters 선물시장 보도는 1월 인상 83%, 3월 추가 인상 62%를 제시했다. 기존 긴축 기대와 실질적으로 유사하며 10년물도 5% 부근이다. 금리 급등이 이번 하락의 새 원인이라고 보기 어렵다.\n\n## 미국·한국 영향\n\n미국: 기술주 정책 위험과 지정학적 불확실성이 동시에 존재하나 주요 지수 낙폭은 제한적이다. 고금리 환경에서 반도체의 상대약세와 가치주 중심의 업종 차별화가 지속될 수 있다. 새로운 전면적 약세장 진입은 확인되지 않았다.\n\n한국: 원화가 큰 폭으로 약해진 상황은 아니며 외국인 현물 매수는 완충 요인이다. 그러나 대형 반도체와 지수 하락이 동반된 만큼 정책 위험과 연말 수급 왜곡의 영향을 우선 분리해야 한다. KOSPI200은 기존 하방 위험 경계를 유지하고 반도체·배당락 전후의 수급 변동 위험을 높여 평가한다.\n\n## 후속 확인\n- 미국 12/28 정규장 확정 종가·SOX 확정치와 공식 CMT.\n- 12/29 배당락 이후 KRX 현선물 확정 수급, 일반·미니 선물 환산 및 삼성전자/SK하이닉스 상대수익률.\n- 미국 10년물 5% 지속 여부와 12/30 14:00 ET (12/31 04:00 KST) FOMC 의사록: [연준 공식 일정](https://www.federalreserve.gov/newsevents/2026-december.htm).\n- 반도체 법안 성립·시행 및 예외 범위, 중국의 실제 대응, 지정학 위험의 달러·유가·신용시장 전이 여부.\n\n검증 범위: 현재 수치와 기존 저장 보고서 비교. 출처별 시간차·수급 차이를 명시했고 미확인 수치는 추정 확정하지 않았다.",
+    "sources": [
+      {
+        "label": "Reuters 12/27 반도체 법안 및 대통령 입장",
+        "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+      },
+      {
+        "label": "Reuters 12/28 미국 증시 장중",
+        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      },
+      {
+        "label": "Reuters 12/28 글로벌 금융시장",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+      },
+      {
+        "label": "WSJ 미국 국채금리 시장 호가",
+        "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180"
+      },
+      {
+        "label": "Reuters Fed 선물 기대",
+        "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/"
+      },
+      {
+        "label": "Nasdaq 공식 SOX 장중 지표",
+        "url": "https://indexes.nasdaq.com/index/Overview/SOX"
+      },
+      {
+        "label": "한국경제 한국 증시 후속 집계",
+        "url": "https://www.hankyung.com/article/2026122860626"
+      },
+      {
+        "label": "뉴스핌 한국 증시 초기 집계",
+        "url": "https://www.newspim.com/news/view/20261228000911"
+      },
+      {
+        "label": "YTN 주가·주간 환율 마감",
+        "url": "https://www.ytn.co.kr/_ln/0102_202612281539242711"
+      },
+      {
+        "label": "롱앤숏 파생 수급 보조 집계",
+        "url": "https://longnshort.kr/blog/20261228_EQD_4"
+      },
+      {
+        "label": "연준 공식 12월 일정",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "label": "AP 미국 시장·지정학 위험",
+        "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+      },
+      {
+        "label": "미 재무부 CMT 조회",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      }
+    ],
+    "createdAt": "2026-12-28T20:32:06.235Z",
+    "updatedAt": "2026-12-28T20:32:06.235Z"
   }
 ]
