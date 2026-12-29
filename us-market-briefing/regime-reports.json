@@ -1662,5 +1662,74 @@
     ],
     "createdAt": "2026-12-28T20:32:06.235Z",
     "updatedAt": "2026-12-28T20:32:06.235Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20261230-0529-kst-auction-duration",
+    "date": "2026-12-30",
+    "title": "워시 이후 시장 추적 — 2026년 12월 30일 국채 입찰 수요 약화·장기 할인율 위험 확대",
+    "summary": "고금리·하방 위험 경계 유지, 국채 수급에 따른 장기 할인율 위험 상향. Fed 경로는 큰 변화가 없으나 7년물 입찰 부진과 10년물 장중 5.105% 도달이 새로운 근거. 한국은 배당락 후 반등·원화 강세에도 외국인 현물 매도 재개.",
+    "asOf": "2026-12-30 05:29 KST 점검 기준. 미국 12/29 15:29 ET 이전 장중 및 13:00 ET 입찰, 한국 12/29 정규장 종가·15:30 환율, 수급 언론 후속 집계.",
+    "body": "# 워시 이후 시장 추적 — 2026년 12월 30일\n\n**판정: 고금리·하방 위험 경계 유지, 국채 수급·장기 할인율 위험 상향.** 직전 보고서에서는 지정학·반도체 정책 위험이 중심이었으나 이번에는 2·5·7년물 입찰의 연속적인 수요 부진이 확인됐다. Fed 금리 경로의 큰 변화 없이 장기금리가 장중 5.1%를 넘었다는 점이 새 판단 근거다. 다만 장중 고점에서 되돌림이 있었고 연말 유동성의 영향을 배제할 수 없다.\n\n## 직전 대비 관측\n\n| 지표 | 12/28 | 12/29 |\n|---|---:|---:|\n| 미국 2년물 | 4.85% 공식 CMT | 4.881% (08:34 ET 시장 호가) |\n| 미국 10년물 | 5.04% 공식 CMT | 5.061% (08:34 ET), 장중 5.105% (Reuters), 입찰 직후 되돌림 5.062% |\n| Fed 2027년 1월 인상 확률 | 83% | 85% |\n| Fed 3월 추가 인상 확률 | 62% | 64% |\n| S&P 500 | -0.2% 종가 | -0.43% 장중 |\n| Nasdaq | -0.4% 종가 | -0.66% 장중 |\n| Dow | -0.1% 종가 | -0.11% 장중 |\n| SOX | +0.84% 보조 종가 | -2.01% Nasdaq 장중 |\n| KOSPI | 5,139.09 (-2.05%) | 5,238.44 (+1.93%) |\n| KOSDAQ | 737.70 (+0.06%) | 761.80 (+3.27%) |\n| 삼성전자 | -2.72% | +1.34% |\n| SK하이닉스 | -3.74% | +2.03% |\n| 외국인 KOSPI 현물 | +5,503억원 | -4,150억원 |\n| 기관 KOSPI 현물 | +17,013억원 | -918억원 |\n| 외국인 KOSPI200 선물 | +1,214계약(일반) | +7,598억원(금액 집계) |\n| 달러/원 15:30 | 1,335.8원 | 1,330.3원 (-5.5원) |\n\n미국 12/28 주가지수는 [AP 확정 마감](https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be), 금리는 [미 재무부 CMT](https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve)로 갱신했다. 12/28 SOX는 [보조 일별 집계](https://www.investing.com/indices/phlx-semiconductor-historical-data)에서 +0.84%로, 직전 보고서 장중 약 -1%와 달리 반등 마감했다. 12/29 미국은 [Reuters 장중 지수](https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/), [Nasdaq SOX](https://indexes.nasdaq.com/index/Overview/SOX), [연합인포맥스 오전 금리](https://en.infomaxai.com/news/articleView.html?idxno=155132), [MarketWatch 입찰 후 금리](https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-rise-after-the-latest-auction-then-quickly-give-up-those-gains-Xk6GCb9ZfAZADFKeVaql) 기준이며 동시점·확정 종가가 아니다. Fed 기대는 [Reuters 선물시장 인용](https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/)이다. 한국은 [이데일리 마감](https://marketin.edaily.co.kr/News/ReadE?newsId=04113126645683440), [현선물 수급](https://www.theonetv.kr/news/articleView.html?idxno=258642), [주간 환율](https://biz.chosun.com/policy/policy_sub/2026/12/29/XEHVQRRFTJGH5JPUCPNQ6JHHHE/?outputType=amp) 기준이다. KRX 확정 원표·선물 OI와 12/29 공식 CMT는 미확인.\n\n## 새 사실과 해석\n\n1. **국채 수급 위험:** 12/29 440억 달러 규모 7년물 입찰 낙찰금리 4.985%, 응찰률 2.30배(직전 2.43배), 간접 낙찰 비중 50.5%(직전 58.2%)로 수요가 약했다. 직전 2·5년물 입찰도 부진했다. [WSJ 입찰 결과](https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32), [Reuters 12/28 채권시장](https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries/amp-11798488358408.html). 7년물 입찰 후 금리는 상승분 일부를 반납했으므로 지속적인 5.1% 안착은 확인되지 않았다. 공급·기간 프리미엄 위험이 늘었다는 해석이며 실제 기간 프리미엄 분해 수치는 확인하지 못했다. 공식 입찰 결과 원표는 별도 검증 대상이다.\n2. **Fed 경로는 대체로 유지:** 1월·3월 인상 기대가 각각 약 2%p 높아졌으나 급격한 정책 재가격화는 아니다. 긴축 기대에 국채 소화 부담이 더해졌다는 점이 중요하다.\n3. **미국 반도체 약세 재개:** SOX는 장중 약 2% 하락해 나스닥보다 약 1.35%p 부진했다(비동시점 비교). AI 투자 회수 불확실성 및 수출통제 위험과 할인율 부담이 병존한다. 직전 SOX의 마감 반등을 감안하면 연속 하락으로 단정하지 않는다.\n4. **한국 반등과 수급 엇갈림:** 배당락일 코스피·코스닥 반등과 원화 강세는 단기 완충 신호다. 그러나 코스피 현물은 외국인 순매도로 돌아섰고 기관도 순매도했다. 외국인 선물 매수는 기존 포지션 청산·헤지일 수 있다. 삼성전자와 SK하이닉스의 코스피 대비 상대수익률은 각각 -0.59%p, +0.10%p로 반도체 주도 추세 반전까지 확인된 것은 아니다. 배당·연말 결산 영향과 추세적 수급을 분리해야 한다.\n\n## 미국·한국 영향 및 후속 확인\n\n- 미국: 장기금리 상승이 지속되면 고평가 성장주와 차입 의존적 AI 인프라에 부담이 커진다. Fed 긴축 자체의 급변보다 국채 수급 악화가 추가 위험 요인이다.\n- 한국: 원화 강세와 배당락 후 반등은 긍정적이나 미국 반도체 약세 및 높은 할인율의 전이 가능성, 현물 외국인 매도 재개를 감안해 KOSPI200 하방 위험 경계를 유지한다.\n- 후속: 12/29 미국 확정 종가·CMT, 12/31 04:00 KST FOMC 의사록([연준 일정](https://www.federalreserve.gov/newsevents/2026-december.htm)), 10년물 5.1% 재돌파 및 연초 입찰 수요, 한국 연말 마지막 거래일 이후 외국인 현선물 및 OI, 반도체 수출통제 시행 범위. 연말 거래 왜곡이 사라진 뒤에도 신호가 지속되는지 확인한다.\n\n기존 보고서는 보존하고 이번 기록에서 관측치 갱신을 명시했다.",
+    "sources": [
+      {
+        "label": "미 재무부 공식 CMT",
+        "url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      {
+        "label": "AP 12/28 미국 확정 마감",
+        "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
+      },
+      {
+        "label": "Reuters 12/29 미국 장중",
+        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      },
+      {
+        "label": "Reuters Fed 기대",
+        "url": "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/"
+      },
+      {
+        "label": "WSJ 7년물 입찰",
+        "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32"
+      },
+      {
+        "label": "Reuters 2·5년물 입찰",
+        "url": "https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries/amp-11798488358408.html"
+      },
+      {
+        "label": "MarketWatch 입찰 후 금리",
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-rise-after-the-latest-auction-then-quickly-give-up-those-gains-Xk6GCb9ZfAZADFKeVaql"
+      },
+      {
+        "label": "연합인포맥스 국채 호가",
+        "url": "https://en.infomaxai.com/news/articleView.html?idxno=155132"
+      },
+      {
+        "label": "Nasdaq SOX",
+        "url": "https://indexes.nasdaq.com/index/Overview/SOX"
+      },
+      {
+        "label": "SOX 보조 일별 집계",
+        "url": "https://www.investing.com/indices/phlx-semiconductor-historical-data"
+      },
+      {
+        "label": "이데일리 한국 마감",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04113126645683440"
+      },
+      {
+        "label": "한국 현선물 수급",
+        "url": "https://www.theonetv.kr/news/articleView.html?idxno=258642"
+      },
+      {
+        "label": "조선비즈 주간 환율",
+        "url": "https://biz.chosun.com/policy/policy_sub/2026/12/29/XEHVQRRFTJGH5JPUCPNQ6JHHHE/?outputType=amp"
+      },
+      {
+        "label": "연준 일정",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      }
+    ],
+    "createdAt": "2026-12-29T20:31:23.798Z",
+    "updatedAt": "2026-12-29T20:31:23.798Z"
   }
 ]
