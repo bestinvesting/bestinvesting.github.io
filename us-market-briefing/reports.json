@@ -20249,5 +20249,428 @@
       "미국 S.6088 공식 법률 성립과 BIS 시행 관련 공지를 확인합니다. https://www.govinfo.gov/app/details/BILLS-119s6088enr https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
     ],
     "updatedAt": "2026-12-29T22:36:19.616Z"
+  },
+  {
+    "date": "2026-12-31",
+    "session": "미국장 2026-12-30 정규장 종가(16:00 ET) · 작성 2026-12-31 07:39 KST",
+    "summary": "사실. 12/30 미국 정규장에서 S&P 500 −0.84%, 나스닥 종합 −0.83%, 다우 −0.98%로 3대 지수가 3거래일 연속 하락했습니다. SOX는 −1.49%, VIX는 16.82(+8.17%)였습니다. 미 재무부 10년물은 5.06%(−1bp)였습니다. 12월 연준 의사록은 거의 모든 참가자가 기본 전망에서 추가 인상이 적절할 가능성이 크다고 판단했다고 전했습니다. 보안 ETF CIBR는 +3.03%였습니다. COMEX 최근월물은 2027년 1월물(GCF27)로 바뀌었으며 3,520.60 USD/트로이온스, 같은 계약의 직전 결제 대비 −0.86%였습니다. 달러인덱스(DXY)는 마지막 완료분인 12/29 미국 동부 19:15 기준 106.81(+0.39%)입니다. 같은 출처의 12/28 일별 종가 106.40을 사용했으며, 12/30 ICE 마감은 한국시간 12/31 09:15입니다. 해석. 지수 전반의 하락 속에서 보안·항공 등 일부 업종은 상승했습니다. 다음 거래일에는 연말 거래량과 반도체 하락 종목의 확산 여부를 봅니다. 테마는 ETF 또는 복수의 대표주 종가로 선정했습니다. 배열은 수익률 순위가 아닙니다. https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4 https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/ https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf#page=11 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+F27&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund https://ca.finance.yahoo.com/quote/%5ENYICDX/history/ https://www.theice.com/publicdocs/data/ICE_FX_Indexes_Methodology.pdf#page=8",
+    "archiveHighlights": [
+      "3거래일 연속 하락 · 다우 −0.98% · SOX −1.49%",
+      "연준 의사록 · 거의 모든 참가자가 기본 전망에서 추가 인상 가능성 판단",
+      "보안주 강세 · CIBR ETF +3.03% · 오크타 +4.76%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,331.44",
+        "change": "−0.84%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,729.82",
+        "change": "−0.83%"
+      },
+      {
+        "name": "DOW",
+        "value": "49,962.51",
+        "change": "−0.98%"
+      },
+      {
+        "name": "VIX",
+        "value": "16.82",
+        "change": "+8.17%"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "5.06%",
+        "change": "−1bp"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,491.35",
+        "change": "−1.49%"
+      },
+      {
+        "name": "금 선물 (COMEX 2027년 1월물 GCF27)",
+        "value": "3,520.60 USD/트로이온스",
+        "change": "−0.86%"
+      },
+      {
+        "name": "달러인덱스 (DXY)",
+        "value": "106.81",
+        "change": "+0.39%"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "3대 지수 3거래일 연속 하락",
+        "highlight": {
+          "title": "주요 지수 마감",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−0.84%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−0.83%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−0.98%",
+              "status": "neutral"
+            },
+            {
+              "label": "VIX",
+              "value": "+8.17%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-30 미국 마감 · AP, Reuters 및 Cboe 시세 재전송 · 12/29 대비."
+        },
+        "summary": "AP 집계로 S&P 500 구성종목 약 86%가 하락했습니다. VIX는 15.55에서 16.82로 올랐습니다.",
+        "changed": "SOX는 1.49% 하락했습니다. Reuters에 따르면 미국 거래소 거래량은 150.6억 주로 최근 20거래일 평균 181억 주보다 적었습니다.",
+        "impact": "해석. 대형주뿐 아니라 시장 전반으로 매도가 번졌습니다. 연말 거래량이 적었으므로 연초 정상 거래량에서도 약세가 지속되는지 살펴봅니다.",
+        "follow": "12/31 정규장에서 상승·하락 종목 수, 반도체 상대수익률과 VIX를 확인합니다.",
+        "analysis": "미국 지수와 VIX는 각 지표의 당일 종가입니다. https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/ https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1mo&interval=1d",
+        "source": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4",
+        "sourceName": "AP · 12/30 정규장 마감"
+      },
+      {
+        "category": "거시·금리",
+        "title": "연준 의사록에서 추가 인상 가능성 확인",
+        "highlight": {
+          "title": "12월 FOMC",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/9 인상",
+              "value": "+25bp",
+              "status": "done"
+            },
+            {
+              "label": "정책금리",
+              "value": "4.00–4.25%",
+              "status": "current"
+            },
+            {
+              "label": "의사록 공개",
+              "value": "12/31 04:00 KST",
+              "status": "done"
+            },
+            {
+              "label": "다음 금리 결정",
+              "value": "1/26~27 미국 현지",
+              "status": "pending"
+            }
+          ],
+          "note": "2026-12-30 미국 공개 · 연준 공식 의사록 · 다음 회의 금리 결정은 미정."
+        },
+        "summary": "12/8~9 회의 의사록은 거의 모든 참가자가 기본 전망에서 추가 인상이 적절할 가능성이 크다고 판단했다고 전했습니다. 향후 결정은 새 데이터와 전망에 달렸다고 명시했습니다.",
+        "changed": "12/30 미 재무부 일일 수익률은 10년물 5.06%(−1bp), 2년물 4.83%(−2bp)였습니다.",
+        "impact": "해석. 긴축 전망을 확인했지만 일일 국채 수익률은 소폭 하락했습니다. 의사록의 정책 신호와 당일 채권 가격 반응을 함께 봐야 합니다.",
+        "follow": "다음 물가·고용 데이터와 1/26~27 FOMC에서 실제 정책 경로를 확인합니다.",
+        "analysis": "수익률은 재무부 일일 파 수익률이며 장중 고점과 구분합니다. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "source": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf#page=11",
+        "sourceName": "연준 · 12/30 공식 의사록"
+      },
+      {
+        "category": "거시·금리",
+        "title": "시카고 기업활동 확장 속도 둔화",
+        "highlight": {
+          "title": "시카고 기업활동지수",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "11월",
+              "value": "57.4",
+              "status": "neutral"
+            },
+            {
+              "label": "12월",
+              "value": "53.9",
+              "status": "neutral"
+            },
+            {
+              "label": "전월 대비",
+              "value": "−3.5p",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-30 발표 · MNI 공식 지역 설문 · 지수 포인트."
+        },
+        "summary": "12월 시카고 기업활동지수는 53.9로, 기준선 50을 4개월 연속 웃돌았습니다.",
+        "changed": "11월 57.4에서 3.5포인트 하락했습니다.",
+        "impact": "해석. 지역 기업활동은 확장 구간에 있으나 속도는 낮아졌습니다. 미국 전체 제조업 흐름은 전국 ISM에서 확인합니다.",
+        "follow": "전국 제조업 PMI의 생산·신규주문을 비교합니다.",
+        "analysis": "시카고 지수와 전국 ISM 지수는 조사 범위가 다릅니다.",
+        "source": "https://www.mnimarkets.com/articles/chicago-business-barometertm-softened-to-539-in-december-1798641900391",
+        "sourceName": "MNI · 12/30 시카고 기업활동 발표"
+      },
+      {
+        "category": "정책",
+        "title": "중국, 2027년 신에너지차 보조금 기준 공개",
+        "highlight": {
+          "title": "중국 소비 지원 정책",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "공식 발표",
+              "value": "12/29 완료",
+              "status": "done"
+            },
+            {
+              "label": "신차 구매 지원",
+              "value": "최대 13,000위안",
+              "status": "current"
+            },
+            {
+              "label": "최대 지원율",
+              "value": "구매가의 6%",
+              "status": "current"
+            }
+          ],
+          "note": "2026-12-29 중국 당국 기준표 · 첫 구매 등에 적용되는 구매 항목 · 교체 보조금은 별도 조건."
+        },
+        "summary": "중국 국가발전개혁위원회와 재정부가 공개한 2027년 소비 지원 기준에 따르면 해당 신에너지차 신차 구매에는 가격의 6%, 최대 13,000위안을 지원합니다.",
+        "changed": "미국 정규장에서 중국 전기차 ADR의 주가 반응은 엇갈렸습니다. 리오토 +0.25%, 샤오펑 −1.72%, 니오 −1.19%였습니다.",
+        "impact": "해석. 중국의 판매 지원이 한국 배터리 기업 주문에 미치는 영향은 적용 차종, 현지 공급사와 배터리 조달 구조에 달렸습니다.",
+        "follow": "2027년 지원 신청·시행과 자동차 등록, 배터리 출하를 확인합니다.",
+        "analysis": "구매 항목의 한도와 차량 교체 항목의 한도는 별개입니다. https://www.wsj.com/business/autos/china-unveils-fresh-subsidies-for-electric-vehicle-buyers-b6e8b14a https://query2.finance.yahoo.com/v8/finance/chart/LI?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/XPEV?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NIO?range=1mo&interval=1d",
+        "source": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1",
+        "sourceName": "중국 국가발전개혁위원회 · 2027년 보조금 기준표"
+      },
+      {
+        "category": "기업·실적",
+        "title": "신원·네트워크 보안주 동반 상승",
+        "highlight": {
+          "title": "보안 종가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "CIBR ETF",
+              "value": "+3.03%",
+              "status": "neutral"
+            },
+            {
+              "label": "오크타",
+              "value": "+4.76%",
+              "status": "neutral"
+            },
+            {
+              "label": "크라우드스트라이크",
+              "value": "+3.41%",
+              "status": "neutral"
+            },
+            {
+              "label": "포티넷",
+              "value": "+3.27%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-30 미국 정규장 · AP와 시장 시세 · ETF 및 개별주 구분."
+        },
+        "summary": "AP와 Reuters는 주요 기업들의 보안 사고 공개 이후 보안주가 강세를 보였다고 보도했습니다. CIBR와 대표주가 상승했습니다.",
+        "changed": "오크타와 크라우드스트라이크는 전 거래일에 이어 올랐습니다.",
+        "impact": "해석. 보안 수요 기대가 가격에 반영됐을 가능성이 있습니다. 실제 수주·매출 증가는 회사 공시에서 확인할 문제입니다.",
+        "follow": "보안업체 신규 계약, 반복 매출과 전망 수정 여부를 확인합니다.",
+        "analysis": "CIBR는 ETF 수익률입니다. 개별주 수익률과 섞어 업종지수 수익률을 만들지 않았습니다. https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ https://query2.finance.yahoo.com/v8/finance/chart/CIBR?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CRWD?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/OKTA?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/FTNT?range=1mo&interval=1d",
+        "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+        "sourceName": "Reuters · 12/30 보안주 시황"
+      },
+      {
+        "category": "기업·실적",
+        "title": "아나벡스 실적 공개 다음 거래일 주가 하락",
+        "highlight": {
+          "title": "실적과 주가",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "4분기 순손실",
+              "value": "1,830만 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "전년 동기 손실",
+              "value": "980만 USD",
+              "status": "neutral"
+            },
+            {
+              "label": "12/30 주가",
+              "value": "−20.31%",
+              "status": "neutral"
+            }
+          ],
+          "note": "실적 2026-12-29 발표 · SEC 제출 회사 자료 · 주가는 12/30 미국 정규장 종가."
+        },
+        "summary": "12/29 마감 무렵 공개된 아나벡스의 회계 4분기 순손실은 1,830만 달러로 전년 동기 980만 달러보다 컸습니다.",
+        "changed": "다음 거래일인 12/30 아나벡스는 20.31% 하락했습니다.",
+        "impact": "해석. 실적 공개와 종가 움직임의 시간 순서는 확인되지만 주가 변동을 설명하는 요인은 여럿일 수 있습니다.",
+        "follow": "후속 공시에서 개발 일정, 운영비와 현금 소진율을 확인합니다.",
+        "analysis": "실적 날짜와 주가 기준일을 구분합니다. https://query2.finance.yahoo.com/v8/finance/chart/AVXL?range=1mo&interval=1d",
+        "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
+        "sourceName": "SEC · 아나벡스 12/29 실적 자료"
+      },
+      {
+        "category": "시장구조",
+        "title": "COMEX 금 최근월물이 2027년 1월물로 교체",
+        "highlight": {
+          "title": "1월물 동일 계약 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/29 GCF27",
+              "value": "3,551.30 USD/oz t",
+              "status": "neutral"
+            },
+            {
+              "label": "12/30 GCF27",
+              "value": "3,520.60 USD/oz t",
+              "status": "neutral"
+            },
+            {
+              "label": "동일 계약 등락",
+              "value": "−0.86%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-30 미국 결제 · CME 만기 달력, eSignal 월물 결제란 및 WSJ · USD/트로이온스."
+        },
+        "summary": "CME 달력상 GCZ26의 최종 거래일은 12/29였습니다. 12/30 최근월물 GCF27의 결제값은 3,520.60달러입니다.",
+        "changed": "GCF27의 12/29 결제 3,551.30달러 대비 30.70달러 하락했습니다.",
+        "impact": "해석. 이 변화에는 월물 교체에 따른 가격 간격이 들어가지 않습니다.",
+        "follow": "이후에도 같은 계약월의 직전 결제값과 비교합니다.",
+        "analysis": "CME 결제 페이지는 제공 링크이며 비교 숫자는 eSignal의 계약별 New Settle·Old Settle과 WSJ의 당일 결제 보도를 확인했습니다. https://www.cmegroup.com/markets/metals/precious/gold/calendar?gtmlinkcontext=main&gtmlinkname=contract+specs&videoId=6390790035112 https://www.cmegroup.com/markets/metals/precious/gold/settlements?videoId=6390435045112 https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0",
+        "source": "https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+F27&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund",
+        "sourceName": "eSignal · COMEX GCF27 계약별 결제"
+      },
+      {
+        "category": "거시·금리",
+        "title": "달러인덱스는 직전 완료 거래일 기준",
+        "highlight": {
+          "title": "ICE 달러인덱스",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/28 ET 종가",
+              "value": "106.40",
+              "status": "neutral"
+            },
+            {
+              "label": "12/29 ET 종가",
+              "value": "106.81",
+              "status": "neutral"
+            },
+            {
+              "label": "동일 출처 등락",
+              "value": "+0.39%",
+              "status": "neutral"
+            }
+          ],
+          "note": "최근 완료 기준 2026-12-29 19:15 ET · ICE U.S. Dollar Index 일별 종가 제공처 · 12/30 ICE 마감 전."
+        },
+        "summary": "ICE U.S. Dollar Index(^NYICDX)의 마지막 완료 거래일인 12/29 종가는 106.81입니다. ICE 방법론에 따르면 통상 월~목 19:15 ET에 마감합니다. 공식 예외인 성탄절·신정은 이 비교 날짜에 해당하지 않습니다.",
+        "changed": "같은 제공처의 12/28 종가 106.40을 사용해 표시 소수점 기준 +0.39%를 계산했습니다.",
+        "impact": "해석. 12/30 미국 주식 세션과 달러 카드의 거래일은 다릅니다. 따라서 이 달러 수치로 12/30 주식·금 가격의 당일 원인을 판단하지 않습니다.",
+        "follow": "12/31 09:15 KST 이후 12/30 ET 완료 종가를 확인할 수 있습니다.",
+        "analysis": "ICE U.S. Dollar Index의 일별 종가 자료를 사용했습니다. https://www.theice.com/publicdocs/data/ICE_FX_Indexes_Methodology.pdf#page=8",
+        "source": "https://ca.finance.yahoo.com/quote/%5ENYICDX/history/",
+        "sourceName": "Yahoo Finance · ICE U.S. Dollar Index 일별 종가"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "사이버보안",
+        "stocks": "CIBR ETF +3.03% · OKTA +4.76% · CRWD +3.41% · FTNT +3.27% · PANW +3.00%",
+        "reason": "12/30 ETF 종가는 S&P 500(−0.84%) 대비 +3.87%p였습니다. AP·Reuters 종가 보도와 주요 대표주 상승이 일치했습니다. https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad https://query2.finance.yahoo.com/v8/finance/chart/CIBR?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/OKTA?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CRWD?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/FTNT?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/PANW?range=1mo&interval=1d"
+      },
+      {
+        "theme": "기업용 소프트웨어",
+        "stocks": "IGV ETF +0.89% · PLTR +2.11% · NOW +0.96% · MSFT +0.07%",
+        "reason": "12/30 ETF 종가는 S&P 500(−0.84%) 대비 +1.73%p였습니다. 소프트웨어 ETF와 세 개별주가 상승했습니다. ETF 구성상 보안주와 일부 중첩될 수 있습니다. https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/ https://query2.finance.yahoo.com/v8/finance/chart/IGV?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/PLTR?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NOW?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MSFT?range=1mo&interval=1d"
+      },
+      {
+        "theme": "항공",
+        "stocks": "JETS ETF +1.19% · UAL +1.91% · AAL +1.64% · DAL +1.60%",
+        "reason": "12/30 ETF 종가는 S&P 500(−0.84%) 대비 +2.03%p였습니다. 직전 세션 하락했던 대표 항공주가 반등했습니다. 해석. 유가 하락은 연료비 변수이지만 노선·수요 요인도 함께 확인해야 합니다. https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4 https://query2.finance.yahoo.com/v8/finance/chart/JETS?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/UAL?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/AAL?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/DAL?range=1mo&interval=1d"
+      },
+      {
+        "theme": "크루즈",
+        "stocks": "NCLH +2.04% · CCL +1.27% · RCL +1.16%",
+        "reason": "12/30 대표 개별주 종가. 세 대표주가 상승했습니다. 항공과 구분해 예약·운항 일정의 영향을 받는 크루즈 사업을 따로 봅니다. https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad https://query2.finance.yahoo.com/v8/finance/chart/NCLH?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/CCL?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/RCL?range=1mo&interval=1d"
+      },
+      {
+        "theme": "대형 방산 원청",
+        "stocks": "LMT +1.11% · NOC +0.86% · GD +0.63%",
+        "reason": "12/30 대표 개별주 종가. 세 개별주는 상승했습니다. 폭넓은 항공우주·방산 ETF XAR는 −0.37%로 S&P 500 대비 +0.46%p였습니다. https://query2.finance.yahoo.com/v8/finance/chart/XAR?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LMT?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NOC?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GD?range=1mo&interval=1d"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "반도체",
+        "stocks": "SOX 지수 −1.49% · LRCX −2.97% · NVDA −2.46% · MU −1.98%",
+        "reason": "SOX는 S&P 500 대비 −0.65%p였습니다. 장비·AI 칩·메모리 대표주가 함께 내렸습니다. https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/ https://query2.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LRCX?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MU?range=1mo&interval=1d"
+      },
+      {
+        "theme": "인터넷·통신서비스",
+        "stocks": "XLC ETF −1.31% · META −2.34% · GOOGL −1.23% · NFLX −1.19%",
+        "reason": "12/30 ETF 종가는 S&P 500(−0.84%) 대비 −0.47%p였습니다. 대형 플랫폼 대표주가 동반 하락했습니다. https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/META?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/NFLX?range=1mo&interval=1d"
+      },
+      {
+        "theme": "주택건설",
+        "stocks": "ITB ETF −2.37% ·  · DHI −2.60% · LEN −4.20% · PHM −2.57%",
+        "reason": "12/30 ETF 종가는 S&P 500(−0.84%) 대비 −1.53%p였습니다. 주택건설 ETF를 업종 대용으로 사용했습니다. 주택 판매·모기지 금리의 후속 방향을 확인합니다. https://query2.finance.yahoo.com/v8/finance/chart/ITB?range=1mo&interval=1d https://finance.yahoo.com/quote/DHI/history/ https://finance.yahoo.com/quote/LEN/history/ https://finance.yahoo.com/quote/PHM/history/"
+      },
+      {
+        "theme": "지역은행",
+        "stocks": "KRE ETF −1.77% ·  · KEY −1.38% · HBAN −1.34% · RF −1.47%",
+        "reason": "12/30 ETF 종가는 S&P 500(−0.84%) 대비 −0.93%p였습니다. 미국 지역은행 ETF 종가 기준입니다. 예대마진과 조달 비용의 실제 영향은 개별 은행 실적에서 확인합니다. https://query2.finance.yahoo.com/v8/finance/chart/KRE?range=1mo&interval=1d https://finance.yahoo.com/quote/KEY/history/ https://finance.yahoo.com/quote/HBAN/history/ https://finance.yahoo.com/quote/RF/history/"
+      },
+      {
+        "theme": "비중국 희토류 공급망",
+        "stocks": "CRML −13.16% · USAR −8.43% · MP −1.68%",
+        "reason": "12/30 대표 개별주 종가. 직전 장 상승이 되돌려졌습니다. 정책 시행 여부는 별도 당국 공지에서 확인합니다. https://query2.finance.yahoo.com/v8/finance/chart/CRML?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/USAR?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/MP?range=1mo&interval=1d"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 원익IPS",
+        "reason": "해석. 마이크론과 램리서치 약세는 업종 비교 신호입니다. 국내에서는 HBM 주문과 장비 발주를 별도로 확인합니다. https://query2.finance.yahoo.com/v8/finance/chart/MU?range=1mo&interval=1d https://query2.finance.yahoo.com/v8/finance/chart/LRCX?range=1mo&interval=1d"
+      },
+      {
+        "theme": "정보보안",
+        "stocks": "안랩 · 지니언스",
+        "reason": "해석. 미국 보안주 상승과 국내 계약 증가의 연결은 신규 수주 공시로 확인합니다. https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+      },
+      {
+        "theme": "항공·여행",
+        "stocks": "대한항공 · 제주항공 · 하나투어",
+        "reason": "해석. 미국 항공·크루즈 반등은 비교 지표입니다. 국내는 항공유, 환율과 국제선 예약을 봅니다. https://query2.finance.yahoo.com/v8/finance/chart/JETS?range=1mo&interval=1d https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+      },
+      {
+        "theme": "배터리·모터 소재",
+        "stocks": "LG에너지솔루션 · 삼성SDI · 현대모비스",
+        "reason": "해석. 중국 신에너지차 보조금은 판매량에 영향을 줄 수 있습니다. 국내 업체 실적에는 현지 공급사와 계약이 따로 중요합니다. https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1"
+      },
+      {
+        "theme": "항공우주·방산",
+        "stocks": "한화에어로스페이스 · 한국항공우주",
+        "reason": "해석. 미국 대형 원청 일부의 강세가 국내 수주를 의미하지는 않습니다. 신규 발주·인도 일정을 확인합니다. https://query2.finance.yahoo.com/v8/finance/chart/LMT?range=1mo&interval=1d"
+      }
+    ],
+    "watch": [
+      "12/31 09:15 KST 12/30 미국 거래일 ICE 달러인덱스 일별 마감 기준. https://www.theice.com/publicdocs/data/ICE_FX_Indexes_Methodology.pdf#page=8",
+      "12/31 23:30~1/1 06:00 KST 미국의 2026년 마지막 주식 정규장. https://www.nyse.com/trade/hours-calendars",
+      "미국 현지 2027/01/01 신정 NYSE 휴장. 다음 정규장은 현지 01/04, KST 01/04 23:30입니다. https://www.nyse.com/trade/hours-calendars",
+      "2027/01/04 미국 개장 전 IonQ S&P MidCap 400 편입 예정. https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+      "2027/01/05 미국 제조업 ISM 발표 예정. 발표 시각과 세부 일정은 공식 달력을 확인합니다. https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+      "2027/01/26~27 미국 현지 FOMC 예정. https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    ],
+    "updatedAt": "2026-12-30T22:39:43.341Z"
   }
 ]
