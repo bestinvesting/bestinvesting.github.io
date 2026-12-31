@@ -20672,5 +20672,432 @@
       "2027/01/26~27 미국 현지 FOMC 예정. https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     ],
     "updatedAt": "2026-12-30T22:41:43.513Z"
+  },
+  {
+    "date": "2027-01-01",
+    "session": "미국장 2026-12-31 정규장 종가(16:00 ET) · 1/1 미국 신정 휴장 · 작성 2027-01-01 07:31 KST",
+    "summary": "사실. 2026년 마지막 미국 정규장에서 S&P 500 −0.90%, 나스닥 종합 −0.96%, 다우 −0.88%로 3대 지수가 4거래일 연속 하락했습니다. 연간으로는 각각 +6.14%, +5.38%, +3.03%였습니다. SOX는 −1.60%, VIX는 17.69(+5.17%), 미국채 10년은 5.21%(+15bp)였습니다. 정제 구리 관세 발표와 함께 구리 광산주가 강세였고 WTI 선물은 5.9% 올랐습니다. COMEX 금 1월물은 3,584.70 USD/트로이온스(+1.82%)에 결제됐습니다. 달러인덱스(DXY)는 마지막으로 검증한 12/30 미국 동부 19:15 완료분 107.00(+0.18%)을 사용했습니다. 해석. 원자재와 장기금리가 동시에 상승한 가운데 반도체와 여행주가 약했습니다. 연초 거래 재개 후 유가와 채권금리가 같은 방향으로 움직이는지 확인합니다. 테마는 확인된 ETF 또는 대표주 수익률로 골랐으며 배열은 수익률 순위가 아닙니다. 미국 현지 1/1은 신정 휴장이고 다음 정규장은 1/4 23:30 KST에 시작합니다.",
+    "archiveHighlights": [
+      "신정 휴장 · 12/31 미국 마감 기준 · 3대 지수 4거래일 연속 하락",
+      "미 국채 10년 5.21%(+15bp) · WTI +5.9%",
+      "미국 정제 구리 관세 15% · Freeport-McMoRan +12.53%"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,265.61",
+        "change": "−0.90%"
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,493.17",
+        "change": "−0.96%"
+      },
+      {
+        "name": "DOW",
+        "value": "49,520.78",
+        "change": "−0.88%"
+      },
+      {
+        "name": "VIX",
+        "value": "17.69",
+        "change": "+5.17%"
+      },
+      {
+        "name": "미 국채 10년",
+        "value": "5.21%",
+        "change": "+15bp"
+      },
+      {
+        "name": "필라델피아 반도체 (SOX)",
+        "value": "9,339.92",
+        "change": "−1.60%"
+      },
+      {
+        "name": "금 선물 (COMEX 2027년 1월물 GCF27)",
+        "value": "3,584.70 USD/트로이온스",
+        "change": "+1.82%"
+      },
+      {
+        "name": "달러인덱스 (DXY)",
+        "value": "107.00",
+        "change": "+0.18%"
+      }
+    ],
+    "issues": [
+      {
+        "category": "시장구조",
+        "title": "미국 3대 지수, 4거래일 연속 하락으로 2026년 마감",
+        "highlight": {
+          "title": "마지막 정규장",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "−0.90%",
+              "status": "neutral"
+            },
+            {
+              "label": "나스닥",
+              "value": "−0.96%",
+              "status": "neutral"
+            },
+            {
+              "label": "다우",
+              "value": "−0.88%",
+              "status": "neutral"
+            },
+            {
+              "label": "SOX",
+              "value": "−1.60%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-31 미국 정규장 · AP·Reuters와 Nasdaq 시세 재전송 · 직전 거래일 대비."
+        },
+        "summary": "2026년 마지막 정규장에서 3대 지수가 동반 하락했습니다. VIX는 17.69였고 S&P 500은 2026년 가격수익률 +6.14%로 마감했습니다.",
+        "changed": "VIX는 16.82에서 17.69로 올랐습니다. SOX는 종가 기준 S&P 500 대비 약 0.70%p 낮았습니다.",
+        "impact": "해석. 위험자산 매도가 연말까지 이어졌습니다. 연초 거래량 회복 이후에도 반도체 약세가 유지되는지 살펴봅니다.",
+        "follow": "1/4 미국 정규장에서 반도체·시장 비교, VIX와 거래량을 확인합니다.",
+        "analysis": "2026년 지수 등락률은 가격지수 기준입니다. https://www.streetinsider.com/Reuters/US%2Bstocks%2Bstumble%2Bto%2Bend%2B2026%2C%2Bdown%2Bfor%2Bfourth%2Bstraight%2Bday/27529225.html https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://finance.yahoo.com/quote/%5EVIX/history/",
+        "source": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+        "sourceName": "AP · 12/31 미국 증시 마감"
+      },
+      {
+        "category": "거시·금리",
+        "title": "유가 급등과 미 국채 수익률 상승",
+        "highlight": {
+          "title": "유가·채권",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "WTI 선물",
+              "value": "80.87 USD/bbl",
+              "status": "neutral"
+            },
+            {
+              "label": "WTI 등락",
+              "value": "+5.9%",
+              "status": "neutral"
+            },
+            {
+              "label": "미 10년물",
+              "value": "5.21% · +15bp",
+              "status": "neutral"
+            },
+            {
+              "label": "미 2년물",
+              "value": "4.98% · +15bp",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-31 미국 · 미 재무부 일일 파 수익률, Reuters 선물 결제 보도 · 12/30 대비."
+        },
+        "summary": "중동 공급 우려가 부각된 가운데 Reuters 기준 WTI 선물은 배럴당 80.87달러에 결제됐습니다. 미 재무부 일일 10년물은 5.21%였습니다.",
+        "changed": "WTI 선물은 5.9% 올랐고, 미 2년물과 10년물 일일 수익률은 각각 15bp 올랐습니다.",
+        "impact": "해석. 유가 상승이 이어지면 운송 비용과 인플레이션 기대에 압력을 줄 수 있습니다.",
+        "follow": "연초 유가 결제와 국채 일일 수익률을 함께 점검합니다.",
+        "analysis": "유가는 선물 결제 보도, 금리는 미 재무부 일일 수익률입니다. https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "sourceName": "미 재무부 · 12/31 일일 수익률"
+      },
+      {
+        "category": "거시·금리",
+        "title": "신규 실업수당 18.8만 건",
+        "highlight": {
+          "title": "미국 실업수당 청구",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "직전 주 수정치",
+              "value": "18.2만 건",
+              "status": "neutral"
+            },
+            {
+              "label": "신규 청구",
+              "value": "18.8만 건",
+              "status": "neutral"
+            },
+            {
+              "label": "4주 이동평균",
+              "value": "18만 6,250건",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-31 발표 · 미국 노동부 주간 보고 · 12/26 종료 주간, 계절조정 잠정치."
+        },
+        "summary": "미국 노동부 발표에서 12/26까지 주간 신규 실업수당 청구는 18.8만 건이었습니다.",
+        "changed": "직전 주 수정치 18.2만 건보다 6천 건 늘었습니다.",
+        "impact": "해석. 일부 지역에서 접수 차질과 추정치가 포함됐다는 Reuters 보도를 감안하면 이번 주 수치만으로 전국 고용 방향을 판단하기 어렵습니다.",
+        "follow": "1/8 고용보고서의 비농업 신규 고용과 실업률을 함께 확인합니다.",
+        "analysis": "4주 평균과 표본 집계 영향을 같이 확인합니다. https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/ https://www.bls.gov/schedule/news_release/empsit.htm",
+        "source": "https://www.dol.gov/index.php/newsroom/releases/?page=0",
+        "sourceName": "미국 노동부 · 12/31 주간 청구"
+      },
+      {
+        "category": "거시·금리",
+        "title": "연준 추가 인상 가능성에 연초 지표 주목",
+        "highlight": {
+          "title": "12월 FOMC 이후",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "12/9 인상",
+              "value": "+25bp",
+              "status": "done"
+            },
+            {
+              "label": "정책금리",
+              "value": "4.00–4.25%",
+              "status": "current"
+            },
+            {
+              "label": "12월 고용",
+              "value": "1/8 발표",
+              "status": "pending"
+            },
+            {
+              "label": "다음 FOMC",
+              "value": "1/26~27 미국 현지",
+              "status": "pending"
+            }
+          ],
+          "note": "2026-12-31 기준 · 연준 의사록 및 공식 일정 · 다음 결정은 미정."
+        },
+        "summary": "12/30 공개된 의사록에서 거의 모든 참가자는 기본 전망 아래 추가 인상이 적절할 가능성이 크다고 봤습니다. 결정은 향후 데이터에 의존합니다.",
+        "changed": "의사록 공개 다음 거래일에 미 10년물 일일 수익률은 5.06%에서 5.21%로 상승했습니다.",
+        "impact": "해석. 물가와 고용 지표가 정책 경로 기대를 바꿀 수 있습니다. 당일 유가도 금리에 영향을 줄 수 있는 변수입니다.",
+        "follow": "미국 고용과 CPI, 1/26~27 FOMC 결과를 확인합니다.",
+        "analysis": "12/30 발표 의사록의 후속 점검입니다. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://www.bls.gov/schedule/news_release/empsit.htm https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "source": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf#page=11",
+        "sourceName": "연준 · 12월 회의 의사록"
+      },
+      {
+        "category": "정책",
+        "title": "미국, 정제 구리 수입에 15% 관세",
+        "highlight": {
+          "title": "정제 구리 관세",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "포고문 공개",
+              "value": "12/30 미국 현지",
+              "status": "done"
+            },
+            {
+              "label": "정제 구리 세율",
+              "value": "15%",
+              "status": "neutral"
+            },
+            {
+              "label": "적용 개시",
+              "value": "1/1 14:01 KST",
+              "status": "pending"
+            },
+            {
+              "label": "Freeport-McMoRan",
+              "value": "+12.53%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-31 정규장 반응 · 백악관 포고문과 종가 · 공표된 예외 및 대상 품목 적용."
+        },
+        "summary": "백악관 포고문은 별도 예외를 제외하고 부속서의 정제 구리 제품 수입에 15% 관세를 부과합니다. 미국 동부 1/1 00:01 이후 소비용 통관분부터 적용 예정입니다.",
+        "changed": "당일 구리 광산주 ETF COPX +7.29%, Freeport-McMoRan +12.53%, Southern Copper +4.53%였습니다.",
+        "impact": "해석. 미국 내 가격과 해외 가격의 차이가 커질 수 있습니다. 국내 사용업체의 실제 원가 영향은 조달·판가 계약에 달렸습니다.",
+        "follow": "부속서 품목, 예외 적용, 미국과 해외 구리 가격 차이를 확인합니다.",
+        "analysis": "ETF와 개별주 종가를 구분했습니다. https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/ https://finance.yahoo.com/quote/COPX/history/ https://finance.yahoo.com/quote/FCX/history/ https://finance.yahoo.com/quote/SCCO/history/",
+        "source": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "sourceName": "백악관 · 정제 구리 수입 포고문"
+      },
+      {
+        "category": "기업·실적",
+        "title": "코나그라, 1월 6일 분기 실적 발표 예정",
+        "highlight": {
+          "title": "식품업체 실적 일정",
+          "kind": "steps",
+          "items": [
+            {
+              "label": "직전 분기 조정 EPS",
+              "value": "0.41 USD",
+              "status": "done"
+            },
+            {
+              "label": "직전 분기 유기적 매출",
+              "value": "−1.1% YoY",
+              "status": "done"
+            },
+            {
+              "label": "Q2 실적",
+              "value": "1/6 미국 개장 전",
+              "status": "pending"
+            }
+          ],
+          "note": "2026-12-31 기준 · 회사 IR · 직전 분기 실적과 다음 공시 일정, 다음 실적은 미공개."
+        },
+        "summary": "코나그라는 2027회계연도 2분기 실적을 미국 1/6 개장 전에 공개할 예정입니다. 직전 분기 조정 EPS는 0.41달러였습니다.",
+        "changed": "코나그라는 12/31 1.05% 상승했고 같은 날 필수소비재 ETF XLP는 0.25% 내렸습니다.",
+        "impact": "해석. 식품업체의 판매량과 원가 전가 여부가 이익률을 설명할 수 있습니다. 당일 주가가 실적 결과를 확인해 주지는 않습니다.",
+        "follow": "1/6 23:30 KST 질의응답에서 판매량·마진과 연간 전망을 확인합니다.",
+        "analysis": "직전 분기 유기적 매출은 전년비 −1.1%였습니다. https://www.conagrabrands.com/news-room/news-conagra-brands-reports-first-quarter-results-prn-122968 https://finance.yahoo.com/quote/CAG/history/ https://finance.yahoo.com/quote/XLP/history/",
+        "source": "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975",
+        "sourceName": "코나그라 IR · 분기 일정"
+      },
+      {
+        "category": "시장구조",
+        "title": "COMEX 금 1월물 3,584.70달러에 결제",
+        "highlight": {
+          "title": "금 1월물 결제",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/30 GCF27",
+              "value": "3,520.60 USD/oz t",
+              "status": "neutral"
+            },
+            {
+              "label": "12/31 GCF27",
+              "value": "3,584.70 USD/oz t",
+              "status": "neutral"
+            },
+            {
+              "label": "동일 계약 변동",
+              "value": "+1.82%",
+              "status": "neutral"
+            }
+          ],
+          "note": "2026-12-31 미국 결제 · CME 만기 달력 및 eSignal 결제란, Dow Jones 보도 · USD/트로이온스."
+        },
+        "summary": "COMEX 최근월물인 2027년 1월물(GCF27)은 3,584.70달러에 결제됐습니다. CME 달력상 최종 거래일은 1/27입니다.",
+        "changed": "동일 월물의 12/30 결제 3,520.60달러에서 64.10달러 올랐습니다.",
+        "impact": "해석. 금값과 금광주가 함께 올랐지만 주식시장 위험 선호의 반전을 의미하지는 않습니다.",
+        "follow": "다음 거래일에도 최근월물 동일 계약의 결제값을 비교합니다.",
+        "analysis": "계약별 결제란과 Dow Jones 보도로 교차 확인했습니다. https://www.cmegroup.com/markets/metals/precious/gold/calendar?videoId=6384958944112 https://www.cmegroup.com/markets/metals/precious/gold/settlements?gtmlinkcontext=main&gtmlinkname=contract+specs&videoId=6401140426112 https://www.wsj.com/business/basic-materials-roundup-market-talk-6926a429",
+        "source": "https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+F27&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund",
+        "sourceName": "eSignal · COMEX GCF27 신규·직전 결제"
+      },
+      {
+        "category": "거시·금리",
+        "title": "DXY는 12월 30일 완료 종가 적용",
+        "highlight": {
+          "title": "ICE 현물 달러인덱스",
+          "kind": "metrics",
+          "items": [
+            {
+              "label": "12/29 종가",
+              "value": "106.81",
+              "status": "neutral"
+            },
+            {
+              "label": "12/30 종가",
+              "value": "107.00",
+              "status": "neutral"
+            },
+            {
+              "label": "동일 출처 등락",
+              "value": "+0.18%",
+              "status": "neutral"
+            }
+          ],
+          "note": "최근 완료 2026-12-30 19:15 ET · ICE 지수 일별 제공처 · 12/31 확정값 확인 전."
+        },
+        "summary": "ICE U.S. Dollar Index의 마지막 검증 완료치는 미국 12/30 19:15 ET의 107.00입니다.",
+        "changed": "같은 출처의 12/29 일별 종가 106.81과 비교한 등락률은 +0.18%입니다.",
+        "impact": "해석. DXY와 주식 카드의 기준일이 다르므로 DXY 수치를 12/31 주식 가격의 당일 변동 요인으로 해석하지 않습니다.",
+        "follow": "ICE 현물 지수의 12/31 마감이 검증되면 다음 발행에서 사용합니다. 1/1은 ICE 지수 신정 휴장일입니다.",
+        "analysis": "ICE 연말 선물 조기 종료 공지는 선물 계약 일정입니다. 현물 지수의 12/31 별도 조기 마감 공지는 확인되지 않았으며 통상 목요일 마감은 19:15 ET(1/1 09:15 KST)입니다. https://www.theice.com/publicdocs/data/ICE_FX_Indexes_Methodology.pdf#page=8 https://www.ice.com/publicdocs/futures_us/exchange_notices/ICE_Futures_US_2027_NewYearHoliday_20261124.pdf https://www.investing.com/indices/usdollar-historical-data",
+        "source": "https://uk.finance.yahoo.com/quote/%5ENYICDX/history/",
+        "sourceName": "Yahoo Finance · ICE U.S. Dollar Index (^NYICDX)"
+      }
+    ],
+    "winners": [
+      {
+        "theme": "구리 광산",
+        "stocks": "COPX ETF +7.29% · FCX +12.53% · HBM +13.05% · SCCO +4.53% · ERO +4.99%",
+        "reason": "12/31 ETF 종가 기준으로 S&P 500(−0.90%) 대비 +8.18%p였습니다. 정제 구리 수입 관세 발표 뒤 대표 광산주와 ETF가 올랐습니다. https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/ https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/ https://finance.yahoo.com/quote/COPX/history/ https://finance.yahoo.com/quote/FCX/history/ https://finance.yahoo.com/quote/HBM/history/ https://finance.yahoo.com/quote/SCCO/history/ https://finance.yahoo.com/quote/ERO/history/"
+      },
+      {
+        "theme": "정유·석유가스 대형주",
+        "stocks": "XLE ETF +0.11% · CVX +1.29% · XOM +1.19% · COP +0.74%",
+        "reason": "12/31 ETF 종가 기준으로 S&P 500(−0.90%) 대비 +1.01%p였습니다. 대표주와 ETF가 상승했습니다. WTI 선물 상승률과 주식 수익률은 각각의 수치입니다. https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/ https://finance.yahoo.com/quote/XLE/history/ https://finance.yahoo.com/quote/CVX/history/ https://finance.yahoo.com/quote/XOM/history/ https://finance.yahoo.com/quote/COP/history/"
+      },
+      {
+        "theme": "금광주",
+        "stocks": "GDX ETF +1.32% · AEM +1.18% · NEM +1.13%",
+        "reason": "12/31 ETF 종가 기준으로 S&P 500(−0.90%) 대비 +2.22%p였습니다. 대표주와 금광 ETF가 동반 상승했습니다. COMEX 1월물 결제값도 상승했습니다. https://quotes.esignal.com/esignalprod/quote.action?symbol=GC+F27&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund https://finance.yahoo.com/quote/GDX/history/ https://finance.yahoo.com/quote/AEM/history/ https://finance.yahoo.com/quote/NEM/history/"
+      },
+      {
+        "theme": "중국 전기차 ADR",
+        "stocks": "LI +2.39% · XPEV +1.64% · NIO +1.20%",
+        "reason": "12/31 대표 개별주 정규장 종가. 세 종목이 동반 상승했습니다. 중국의 신에너지차 지원은 전일 공표된 정책으로, 당일 업종 전체의 상승을 뜻하지는 않습니다. https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1 https://finance.yahoo.com/quote/LI/history/ https://finance.yahoo.com/quote/XPEV/history/ https://finance.yahoo.com/quote/NIO/history/"
+      },
+      {
+        "theme": "가상자산 거래·보유 종목",
+        "stocks": "COIN +1.24% · MSTR +2.69%",
+        "reason": "12/31 대표 개별주 정규장 종가. 거래 플랫폼과 비트코인 보유 기업의 주가 수익률입니다. 가상자산 현물 수익률과 구분합니다. https://finance.yahoo.com/quote/COIN/history/ https://finance.yahoo.com/quote/MSTR/history/"
+      }
+    ],
+    "losers": [
+      {
+        "theme": "반도체",
+        "stocks": "SOX 지수 −1.60% · MU −2.61% · KLAC −2.22% · NVDA −1.33%",
+        "reason": "SOX는 S&P 500보다 −0.70%p 낮았습니다. 메모리, 검사장비, AI 칩 대표주가 동반 하락했습니다. https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://finance.yahoo.com/quote/MU/history/ https://finance.yahoo.com/quote/KLAC/history/ https://finance.yahoo.com/quote/NVDA/history/"
+      },
+      {
+        "theme": "항공",
+        "stocks": "JETS ETF −3.56% · UAL −4.21% · AAL −3.72% · DAL −3.27%",
+        "reason": "12/31 ETF 종가 기준으로 S&P 500(−0.90%) 대비 −2.66%p였습니다. 항공 ETF와 대표주가 하락했습니다. 해석. 유가 급등은 항공유 비용에 부담이 될 수 있습니다. https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/ https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 https://finance.yahoo.com/quote/JETS/history/ https://finance.yahoo.com/quote/UAL/history/ https://finance.yahoo.com/quote/AAL/history/ https://finance.yahoo.com/quote/DAL/history/"
+      },
+      {
+        "theme": "크루즈",
+        "stocks": "NCLH −5.06% · CCL −4.00% · RCL −3.20%",
+        "reason": "12/31 대표 개별주 정규장 종가. 세 대표주가 하락했습니다. 크루즈는 항공과 달리 선박 연료·예약·운항 일정에 직접 노출됩니다. https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 https://finance.yahoo.com/quote/NCLH/history/ https://finance.yahoo.com/quote/CCL/history/ https://finance.yahoo.com/quote/RCL/history/"
+      },
+      {
+        "theme": "양자컴퓨팅 하드웨어",
+        "stocks": "RGTI −5.44% · IONQ −4.22% · QBTS −4.09%",
+        "reason": "12/31 대표 개별주 정규장 종가. 세 대표주가 동반 하락했습니다. IonQ의 지수 편입은 미국 현지 1/4 개장 전 예정입니다. https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices https://finance.yahoo.com/quote/RGTI/history/ https://finance.yahoo.com/quote/IONQ/history/ https://finance.yahoo.com/quote/QBTS/history/"
+      },
+      {
+        "theme": "상장 부동산·리츠",
+        "stocks": "XLRE ETF −1.33% · O −2.09% · PLD −1.34% · AMT −0.47%",
+        "reason": "12/31 ETF 종가 기준으로 S&P 500(−0.90%) 대비 −0.43%p였습니다. ETF와 대표 리츠가 하락했습니다. 해석. 장기금리 상승은 재융자 비용과 상대 배당 매력의 변수입니다. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612 https://finance.yahoo.com/quote/XLRE/history/ https://finance.yahoo.com/quote/O/history/ https://finance.yahoo.com/quote/PLD/history/ https://finance.yahoo.com/quote/AMT/history/"
+      }
+    ],
+    "korea": [
+      {
+        "theme": "구리·전선",
+        "stocks": "풍산 · 대한전선 · LS",
+        "reason": "해석. 미국 정제 구리 관세의 영향은 수출 품목, 현지 조달, 계약의 원가 전가 구조에 따라 달라집니다. https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      },
+      {
+        "theme": "정유·항공",
+        "stocks": "S-Oil · SK이노베이션 · 대한항공",
+        "reason": "해석. 유가 상승은 정제마진과 항공유 비용에 서로 다른 경로로 영향을 줍니다. 실제 영향은 제품 스프레드와 환율을 함께 확인합니다. https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+      },
+      {
+        "theme": "메모리·반도체 장비",
+        "stocks": "삼성전자 · SK하이닉스 · 원익IPS",
+        "reason": "해석. 미국 메모리와 장비주 약세를 비교하되 국내 수요는 HBM 주문과 설비투자 계획에서 확인합니다. https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/ https://finance.yahoo.com/quote/MU/history/"
+      },
+      {
+        "theme": "전기차·배터리",
+        "stocks": "현대차 · LG에너지솔루션 · 삼성SDI",
+        "reason": "해석. 중국 지원으로 판매가 늘어도 국내 기업 수혜 여부는 적용 차종과 현지 공급 관계에 달려 있습니다. https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1"
+      },
+      {
+        "theme": "상장 리츠",
+        "stocks": "SK리츠 · 롯데리츠",
+        "reason": "해석. 미국 금리와 함께 국내 차환 금리·만기 구조를 확인합니다. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      }
+    ],
+    "watch": [
+      "미국 현지 1/1은 신정 휴장. 1/4 23:30 KST에 다음 미국 주식 정규장이 열립니다. https://www.nyse.com/trade/hours-calendars",
+      "DXY 107.00(+0.18%)은 12/30 19:15 ET 완료 종가 기준입니다. 출처에서 거래일별 종가를 확인할 수 있습니다. https://uk.finance.yahoo.com/quote/%5ENYICDX/history/ https://www.theice.com/publicdocs/data/ICE_FX_Indexes_Methodology.pdf#page=8",
+      "1/1 14:01 KST부터 미국 정제 구리 관세 적용 예정입니다. 포고문의 적용 품목과 예외를 확인합니다. https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "1/4 미국 개장 전 IonQ의 S&P MidCap 400 편입 예정입니다. https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+      "1/5 미국 제조업 ISM, 1/6 23:30 KST 코나그라 실적 질의응답, 1/8 22:30 KST 미국 고용보고서가 예정돼 있습니다. https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975 https://www.bls.gov/schedule/news_release/empsit.htm"
+    ],
+    "updatedAt": "2026-12-31T22:31:33.330Z"
   }
 ]
