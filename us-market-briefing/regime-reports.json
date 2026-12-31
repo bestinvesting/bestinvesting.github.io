@@ -1788,5 +1788,78 @@
     ],
     "createdAt": "2026-12-30T20:32:09.381Z",
     "updatedAt": "2026-12-30T20:32:09.381Z"
+  },
+  {
+    "reportType": "market-regime",
+    "id": "warsh-20270101-0529-kst-oil-copper-yields",
+    "date": "2027-01-01",
+    "title": "워시 이후 시장 추적 — 2027년 1월 1일 원자재발 인플레이션·할인율 위험 확대",
+    "summary": "고금리·하방 위험 경계 유지, 공급 충격 위험 상향. 2년물 장중 4.991%, 10년물 5.18~5.19%, 유가 급등 및 미국 정제 구리 관세 확정. 원화 강세는 연말 네고 영향, 한국 증시 휴장으로 새 수급 미관측.",
+    "asOf": "2027-01-01 05:29 KST 작성·관측 기준. 미국 2026-12-31 15:29 ET 이전 장중, 한국 12/30 증권·파생 정규장 폐장 및 12/31 15:30 서울 외환시장.",
+    "body": "# 워시 이후 시장 추적 — 2027년 1월 1일\n\n**판정: 고금리·하방 위험 경계 유지, 원자재 공급 충격과 할인율 위험 상향.** 직전 보고서는 FOMC 의사록의 긴축 꼬리 위험에도 시장 금리의 급격한 재가격화가 없다는 판단이었다. 이번에는 이란 관련 유가 급등과 미국 정제 구리 관세 확정이 겹치며 2년물·10년물 금리가 동반 상승했다. 10년물은 직전 경계선 5.1%를 넘어 5.18~5.19% 수준에 도달했다. 새로운 완화 국면이 아니라 기존 긴축 환경에서 비용 인플레이션 위험이 강화된 것으로 해석한다.\n\n## 직전 대비 관측\n\n| 지표 | 12/30 | 12/31 |\n|---|---:|---:|\n| 미국 2년물 | 4.862% 마감 보도 | 장중 고점 4.991% |\n| 미국 10년물 | 5.078% 마감 보도 | 약 5.18~5.19% 시장 호가 |\n| Fed 1월 인상 확률 | 85% 직전 보고 | 약 87.3% 언론 인용 |\n| Fed 2027년 경로 | 약 60bp 긴축 | 최소 두 차례 인상 가격 반영 보도; 총 bp 최신치 미확인 |\n| S&P 500 | -0.84% 종가 | -0.98% (15:02 ET 게재) |\n| Dow | -0.98% 종가 | -0.94% (15:02 ET 게재) |\n| Nasdaq 종합 | -0.83% 종가 | -1.41% (11:31 ET) |\n| Nasdaq 100 | — | -1.23% (15:02 ET 게재) |\n| SOX | -1.49% 종가(보조 집계) | -1.97% (13:41 ET, 9,304.10) |\n| 달러/원 15:30 | 1,333.0원 | 1,325.9원 (-7.1원) |\n| 달러인덱스 | 106.92 직전 기록 | 107.46 Reuters 관측 |\n| KOSPI / KOSDAQ | 5,177.80 / 779.11 | 휴장 |\n| 삼성전자 / SK하이닉스 | 176,100원(-2.76%) / 1,124,000원(-2.85%) | 휴장 |\n| 외국인 현물 / 선물 | 약 -2,444억원 / -10,480억원(직전 보조 집계) | 신규 정규장 수급 없음 |\n\n[연합인포맥스 전일 마감](https://en.infomaxai.com/news/articleView.html?idxno=155362), [AP 전일 종가](https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4), [MarketWatch 2년물 고점](https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/2-year-treasury-yield-climbs-to-highest-intraday-level-since-2024-as-traders-brace-for-fed-rate-hikes-in-2027-zxoPQWr3MmLpdcPsNspZ), [Fed 기대 보도](https://m.economictimes.com/world/business/us-bond-market-today-10-year-30-year-2-year-treasuries-yields-saw-historic-jump-ahead-of-new-year/articleshow/137206715.cms), [Nasdaq 게재 장중 시장](https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields), [나스닥 종합 장중](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/), [SOX 보조 시세](https://ycharts.com/indices/%5ESOX/level), [Reuters 달러](https://www.reuters.com/business/global-forex-global-forex-2026-12-31/). 미국 주식은 아직 정규장 종료 전이며 각 지표의 시각은 비동시점이다. 12/30 종가는 이번 기록에서 갱신했으며 12/31 공식 CMT 수치는 재무부 페이지에서 확인되지 않았다. Fed 확률 역시 거래소 동일 시각 직접 조회가 아닌 언론 인용이다.\n\n## 새 사실과 해석\n1. **비용 인플레이션 위험:** [백악관 포고문](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/)은 정제 구리 수입에 2027년 1월 1일부터 15%, 2028년 1월 1일부터 30% 관세를 규정했다. [Reuters 시장 보도](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/)에 따르면 미국의 이란 추가 공격 검토 보도에 브렌트유가 약 6% 상승해 90달러에 접근했고 구리 가격도 급등했다. 추가 공격 결정이나 실제 공급 중단이 확정된 것은 아니다. 에너지와 전력망·데이터센터 등 원재료 비용 부담이 겹치는 위험이며 실제 소비자물가 전가율은 미확인이다.\n2. **할인율 위험 현실화:** 2년물은 5%에 근접하고 10년물은 5.1%를 재돌파했다. 금리 상승 폭은 직전 마감 보도 대비 약 10~13bp 수준(장중 고점/호가 기준)이다. 1월 인상 기대는 85%에서 약 87.3%로 상승했지만 새로운 대폭 인상 경로를 확정할 정도의 변화는 아니다. 연말 유동성에 의한 과장 가능성을 고려한다.\n3. **원화의 일시적 완충과 한국 휴장:** [연합뉴스](https://www.yna.co.kr/amp/view/AKR20261231126600002) 및 [무역보험공사 게재 외환 마감](https://real.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261231164022571)에 따르면 달러 강세에도 수출업체 네고가 원화 강세를 이끌었다. 추세적 외국인 유입으로 해석하지 않는다. [KRX 시장 일정](https://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371144&nodeid=402)상 12/31 증권·파생 정규장은 휴장이고 1/4 현물 10:00, 파생 09:45 개장한다. 12/30 외국인 현선물 및 삼성전자·SK하이닉스 수치는 직전 관찰의 이월치이며 KRX 확정 투자자 원표 재검증은 미완료다.\n\n## 미국·한국 영향 및 후속 확인\n- 미국: 에너지·구리 가격 상승이 지속될 경우 물가 안정 지연과 높은 자본비용이 성장주·반도체·AI 인프라에 부담이다. 주가 하락과 채권금리 상승이 동반된 점을 중시한다. 경기침체나 스태그플레이션 확정으로 해석하지 않는다.\n- 한국: 원화 강세가 수입 비용 일부를 완충할 수 있으나 유가 상승은 에너지 순수입 경제에 부담이고 미국 반도체 상대약세는 KOSPI200에 전이될 가능성이 있다. 국내 휴장 중이므로 실제 수급 반응은 미확인이다.\n- 후속: 미국 12/31 확정 주가지수와 CMT, 2년물 5% 및 10년물 5.2% 부근 지속 여부, 유가와 관세 비용 전가, Fed 선물 1월·3월 경로, 1/4 외국인 현선물·OI·베이시스 및 삼성전자·SK하이닉스 상대강도, 연말 네고 소멸 후 환율 방향.",
+    "sources": [
+      {
+        "label": "백악관 정제 구리 관세 포고문",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      },
+      {
+        "label": "Reuters 12/31 글로벌 시장·유가·금리",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+      },
+      {
+        "label": "MarketWatch 2년물 장중 고점",
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/2-year-treasury-yield-climbs-to-highest-intraday-level-since-2024-as-traders-brace-for-fed-rate-hikes-in-2027-zxoPQWr3MmLpdcPsNspZ"
+      },
+      {
+        "label": "Economic Times 금리·Fed 선물 확률",
+        "url": "https://m.economictimes.com/world/business/us-bond-market-today-10-year-30-year-2-year-treasuries-yields-saw-historic-jump-ahead-of-new-year/articleshow/137206715.cms"
+      },
+      {
+        "label": "AP 12/30 확정 주가지수",
+        "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+      },
+      {
+        "label": "Nasdaq 게재 Barchart 15:02 ET 장중 지수·금리",
+        "url": "https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields"
+      },
+      {
+        "label": "Motley Fool 11:31 ET 나스닥 종합지수",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+      },
+      {
+        "label": "YCharts SOX 일별 종가·13:41 ET 호가",
+        "url": "https://ycharts.com/indices/%5ESOX/level"
+      },
+      {
+        "label": "Reuters 달러지수",
+        "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/"
+      },
+      {
+        "label": "연합뉴스 서울 외환 15:30 마감",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261231126600002"
+      },
+      {
+        "label": "무역보험공사 게재 연합인포맥스 환율",
+        "url": "https://real.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261231164022571"
+      },
+      {
+        "label": "한국거래소 연말연시 시장 일정(금융연구원 게시)",
+        "url": "https://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371144&nodeid=402"
+      },
+      {
+        "label": "연합인포맥스 12/30 미국 마감·한국 폐장",
+        "url": "https://en.infomaxai.com/news/articleView.html?idxno=155362"
+      },
+      {
+        "label": "한국경제TV 12/30 폐장 및 반도체",
+        "url": "https://m.wowtv.co.kr/NewsCenter/AMP/Read?articleId=A202612300160"
+      },
+      {
+        "label": "미 재무부 CMT 공식 페이지(수치 미표시)",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+      }
+    ],
+    "createdAt": "2026-12-31T20:31:03.531Z",
+    "updatedAt": "2026-12-31T20:31:03.531Z"
   }
 ]
